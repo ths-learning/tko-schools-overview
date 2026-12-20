@@ -7,9 +7,9 @@
     "failed_or_scanned_count": 4,
     "year_distribution": {
       "2024-2025": 1,
-      "2025-2026": 36,
+      "2025-2026": 37,
       "2026-2027": 35,
-      "其他／未標明": 2
+      "其他／未標明": 1
     },
     "doc_type_distribution": {
       "學校周年計劃": 28,
@@ -26,27 +26,32 @@
       {
         "topic": "生涯規劃",
         "school_count": 18,
-        "mentions": 1111
+        "mentions": 1142
       },
       {
         "topic": "AI／人工智能",
         "school_count": 18,
-        "mentions": 639
+        "mentions": 694
       },
       {
         "topic": "全方位學習",
         "school_count": 18,
-        "mentions": 502
+        "mentions": 521
       },
       {
         "topic": "精神健康／身心靈",
         "school_count": 18,
-        "mentions": 481
+        "mentions": 512
       },
       {
         "topic": "姊妹學校",
         "school_count": 18,
-        "mentions": 473
+        "mentions": 493
+      },
+      {
+        "topic": "電子學習",
+        "school_count": 18,
+        "mentions": 471
       },
       {
         "topic": "STEAM／創科",
@@ -56,47 +61,42 @@
       {
         "topic": "英語／兩文三語",
         "school_count": 17,
-        "mentions": 1609
+        "mentions": 1627
       },
       {
         "topic": "閱讀推廣",
         "school_count": 17,
-        "mentions": 1360
+        "mentions": 1386
       },
       {
         "topic": "國民教育／國安",
         "school_count": 17,
-        "mentions": 1132
+        "mentions": 1210
       },
       {
         "topic": "價值觀教育",
         "school_count": 17,
-        "mentions": 689
-      },
-      {
-        "topic": "電子學習",
-        "school_count": 17,
-        "mentions": 437
+        "mentions": 731
       },
       {
         "topic": "照顧學習多樣性",
         "school_count": 16,
-        "mentions": 364
+        "mentions": 370
       },
       {
         "topic": "自主學習",
         "school_count": 16,
-        "mentions": 177
+        "mentions": 196
       },
       {
         "topic": "家長教育／家校",
         "school_count": 15,
-        "mentions": 216
+        "mentions": 227
       },
       {
         "topic": "可持續發展／環保",
         "school_count": 10,
-        "mentions": 194
+        "mentions": 214
       },
       {
         "topic": "非華語支援",
@@ -156,7 +156,7 @@
       "top_topics": [
         {
           "topic": "生涯規劃",
-          "count": 81
+          "count": 82
         },
         {
           "topic": "英語／兩文三語",
@@ -165,6 +165,10 @@
         {
           "topic": "國民教育／國安",
           "count": 49
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 44
         },
         {
           "topic": "閱讀推廣",
@@ -180,24 +184,20 @@
         },
         {
           "topic": "價值觀教育",
-          "count": 33
-        },
-        {
-          "topic": "姊妹學校",
-          "count": 32
+          "count": 35
         }
       ],
       "all_topics": {
-        "STEAM／創科": 28,
+        "STEAM／創科": 29,
         "電子學習": 25,
-        "價值觀教育": 33,
+        "價值觀教育": 35,
         "國民教育／國安": 49,
         "精神健康／身心靈": 37,
         "全方位學習": 23,
         "姊妹學校": 32,
-        "生涯規劃": 81,
+        "生涯規劃": 82,
         "英語／兩文三語": 71,
-        "AI／人工智能": 23,
+        "AI／人工智能": 44,
         "自主學習": 5,
         "閱讀推廣": 43,
         "照顧學習多樣性": 39,
@@ -258,7 +258,7 @@
           "filename": "Plan_LWLSSG.pdf",
           "title": "全方位學習及姊妹學校津貼計劃書",
           "doc_type": "全方位學習及姊妹學校津貼計劃",
-          "year": "其他／未標明",
+          "year": "2025-2026",
           "pages": 4,
           "size_kb": 4257.0,
           "status": "ok",
@@ -281,45 +281,31 @@
       ],
       "concerns": [
         {
-          "concern": "關注事項1： 邁向有效學習Leading to effective learning",
-          "goal": "—",
-          "strategies": "—",
-          "evaluation": "—",
-          "source_file": "202526年度學校報告.pdf"
-        },
-        {
-          "concern": "關注事項2： 營造正向文化Cultivating positive culture",
-          "goal": "—",
-          "strategies": "—",
-          "evaluation": "—",
-          "source_file": "202526年度學校報告.pdf"
-        },
-        {
-          "concern": "關注事項3： 追求卓越成就Pursuing outstanding achievements",
-          "goal": "環境及關愛的校園文化，以提升學生學術水平，促進自學能力",
-          "strategies": "署「全校園健康計劃」，並在749 間參與學校中晉升為26 間優",
-          "evaluation": "附錄3： 照顧有特殊教育需要的學生年終檢討報告(2025/26)",
+          "concern": "關注事項3： 追求卓越成就Pursuing outstanding achievements 頁10-13 (3) 學生表現頁14-15 (4) 財務報告頁16 (5) 附錄",
+          "goal": "使命：本校秉承仁濟醫院「尊仁濟世」的辦學精神，致力營造優良的學習環境及關愛的校園文化，以提升學生學術水平，促進自學能力；培養學生良好品格及積極人生觀；發展學生創意思維及解難應變的能力；培養學生服務社會，貢獻國家的精神。",
+          "strategies": "靚中亦參與衛生署「全校園健康計劃」，並在749 間參與學校中晉升為26 間優秀的「行動學校」，進一步營造「健康校園」。",
+          "evaluation": "附錄3： 照顧有特殊教育需要的學生年終檢討報告(2025/26) 頁19-20",
           "source_file": "202526年度學校報告.pdf"
         },
         {
           "concern": "關注事項三：追求卓越成就 Pursuing outstanding achievements",
           "goal": "深化本地與國際交流 [數] [共] [寬]",
           "strategies": "專業交流、工作坊及設計新QTN 計",
-          "evaluation": "3.2.2 推進專業評估機制，搭建多元",
+          "evaluation": "—",
           "source_file": "202627年度學校周年計劃.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "透過校內種植活動，讓學生認識植物生長的",
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用報告上載至學校網頁。",
           "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "科學原理，結合理論與實踐，培養學生的觀",
+          "text": "透過校內種植活動，讓學生認識植物生長的科學原理，結合理論與實踐，培養學生的觀察能力",
           "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "透過實地觀察，認識不同生物的特徵、生境",
+          "text": "種植工作坊 2025年11月至2026 年5月",
           "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
@@ -327,54 +313,54 @@
           "source_file": "202526年度學校報告.pdf"
         },
         {
-          "text": "課程 18.5%，比去年有所提升，顯示教師團隊在照顧學習差異方面的",
+          "text": "課程 18.5%，比去年有所提升，顯示教師團隊在照顧學習差異方面的專業能力逐步增強。",
           "source_file": "202526年度學校報告.pdf"
         },
         {
-          "text": " 各科組透過共同備課、觀課及公開課分享經驗，教師能更有效地因應",
+          "text": "各科組透過共同備課、觀課及公開課分享經驗，教師能更有效地因應",
           "source_file": "202526年度學校報告.pdf"
         },
         {
-          "text": " 推動跨科AI 課程設計，擴展人工智能於各學科的應用",
+          "text": "推動跨科AI 課程設計，擴展人工智能於各學科的應用。",
           "source_file": "202627年度學校周年計劃.pdf"
         },
         {
-          "text": " 透過推動閱讀獎勵計劃及跨學科閱讀活動，持續培養及改善學生的閱讀習慣",
+          "text": "透過推動閱讀獎勵計劃及跨學科閱讀活動，持續培養及改善學生的閱讀習慣。",
           "source_file": "202627年度學校周年計劃.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "$180,998.01 梧州高級中學",
+          "text": "德育組班際德育比賽獎勵、壁報比賽及德育活動全學年營造學生對學校的向心力；培養學生正確的價值觀；增強學生的家國情懷",
           "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "關注事項3： 追求卓越成就Pursuing outstanding achievements",
+          "text": "$0.00 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支",
+          "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "本校確認已按教育局所發出的通告、指引及其他文件的有關規定運用此津貼，所有支出均符合津貼用途及運用原則，包括但不限於本報告第4項中設有上限與內地姊妹學校在香港進行交流活動時的餐飲招待開支 $0.00",
+          "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "關注事項3： 追求卓越成就Pursuing outstanding achievements 頁10-13 (3) 學生表現頁14-15 (4) 財務報告頁16 (5) 附錄",
           "source_file": "202526年度學校報告.pdf"
         },
         {
-          "text": "附錄4： 靚中師生本學年獲獎資料",
+          "text": "附錄4： 靚中師生本學年獲獎資料頁21-30",
           "source_file": "202526年度學校報告.pdf"
         },
         {
-          "text": "愛校園」及「20 周年持續關愛大獎」的榮譽",
+          "text": "本校亦已連續二十年獲得「關愛校園」及「20 周年持續關愛大獎」的榮譽。",
           "source_file": "202526年度學校報告.pdf"
         },
         {
-          "text": "3. 追求卓越成就 Pursuing outstanding achievements",
+          "text": "透過推動閱讀獎勵計劃及跨學科閱讀活動，持續培養及改善學生的閱讀習慣。",
           "source_file": "202627年度學校周年計劃.pdf"
         },
         {
-          "text": " 透過推動閱讀獎勵計劃及跨學科閱讀活動，持續培養及改善學生的閱讀習慣",
+          "text": "關注事項： 追求卓越成就 Pursuing outstanding achievements",
           "source_file": "202627年度學校周年計劃.pdf"
-        },
-        {
-          "text": "推行優化版「獎勵」及「自善」計",
-          "source_file": "202627年度學校周年計劃.pdf"
-        },
-        {
-          "text": "德育組班際德育比賽獎勵、壁報比賽及德",
-          "source_file": "Plan_LWLSSG.pdf"
         }
       ],
       "grants": [
@@ -386,9 +372,9 @@
         },
         {
           "doc_type": "全方位學習及姊妹學校津貼計劃",
-          "year": "其他／未標明",
+          "year": "2025-2026",
           "filename": "Plan_LWLSSG.pdf",
-          "summary": "身份的認同。 全校 500 2 1 $80,000 由上年度 的姊妹學校津貼 盈餘支付"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "學校周年計劃",
@@ -416,27 +402,27 @@
       "top_topics": [
         {
           "topic": "英語／兩文三語",
-          "count": 346
+          "count": 352
         },
         {
           "topic": "閱讀推廣",
-          "count": 305
+          "count": 315
         },
         {
           "topic": "生涯規劃",
-          "count": 165
+          "count": 166
         },
         {
           "topic": "國民教育／國安",
-          "count": 108
+          "count": 114
         },
         {
           "topic": "價值觀教育",
-          "count": 87
+          "count": 95
         },
         {
           "topic": "精神健康／身心靈",
-          "count": 70
+          "count": 75
         },
         {
           "topic": "STEAM／創科",
@@ -444,25 +430,25 @@
         },
         {
           "topic": "AI／人工智能",
-          "count": 55
+          "count": 56
         }
       ],
       "all_topics": {
-        "AI／人工智能": 55,
+        "AI／人工智能": 56,
         "STEAM／創科": 58,
-        "電子學習": 52,
-        "自主學習": 44,
-        "價值觀教育": 87,
-        "國民教育／國安": 108,
-        "精神健康／身心靈": 70,
-        "全方位學習": 46,
-        "姊妹學校": 36,
-        "閱讀推廣": 305,
-        "照顧學習多樣性": 49,
-        "生涯規劃": 165,
-        "英語／兩文三語": 346,
-        "家長教育／家校": 41,
-        "可持續發展／環保": 28
+        "電子學習": 53,
+        "自主學習": 47,
+        "價值觀教育": 95,
+        "國民教育／國安": 114,
+        "精神健康／身心靈": 75,
+        "全方位學習": 47,
+        "姊妹學校": 41,
+        "閱讀推廣": 315,
+        "照顧學習多樣性": 50,
+        "生涯規劃": 166,
+        "英語／兩文三語": 352,
+        "家長教育／家校": 43,
+        "可持續發展／環保": 29
       },
       "docs": [
         {
@@ -504,99 +490,92 @@
       ],
       "concerns": [
         {
-          "concern": "Major Concern 1: Nurturing SMART Learners",
-          "goal": "7 Learning Goals",
-          "strategies": "1.1.3 Enrich Learning Experiences through Co-curricular Activities",
-          "evaluation": "S – Study; M – Methodology; A – Aim; R – Reflection; T – Technology",
-          "source_file": "2026-2027 Annual Plan.pdf"
-        },
-        {
           "concern": "Major Concern 2: Developing HYCers (Healthy, Youthful, Confident)",
-          "goal": "7 Learning Goals",
-          "strategies": "2.3.2 Participate in school activities to build up stronger support to",
+          "goal": "學校發展(三年)計劃 (26/27-28/29)",
+          "strategies": "—",
           "evaluation": "—",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
-          "concern": "關注事項1： 培育 SMART 學習者",
-          "goal": "S – 學習, M – 方法, A – 目標, R – 反思, T – 科技",
-          "strategies": "1.2.2 推行跨課程語文計劃",
+          "concern": "關注事項1： 培育 SMART 學習者 S – 學習, M – 方法, A – 目標, R – 反思, T – 科技",
+          "goal": "培養學生 SMART 及有效的學習習慣",
+          "strategies": "分階段在學科層面推行 AI 應用於學、教、評 ✔ ✔ 1.3.3 在學生層面推行 AI 輔助自主學習 ✔ ✔",
           "evaluation": "—",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
           "concern": "關注事項二：培養 HYC（健康、活力、自信）學生",
-          "goal": "2.1 幫助學生建立以核心正確價值",
-          "strategies": "2.1.1 價值觀課程規劃",
-          "evaluation": "2.2.2 推廣「最佳自我」及「從經驗中反思學習」",
+          "goal": "幫助學生建立以核心正確價值觀為基礎的健康、活力的生活",
+          "strategies": "價值觀課程規劃 ✔ ✔ ✔ 健康的生活方式 寬闊的知識基礎 國民身份認同及世界視野 共通能力 數字素養 生涯規劃 語文能力",
+          "evaluation": "推廣「最佳自我」及「從經驗中反思學習」 ✔ ✔ ✔",
           "source_file": "2026-2027 Annual Plan.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "高中學生的多元學習津貼－其他語言及其他課程",
+          "text": "發展後設認知與規劃能力 ✔ ✔ ✔ 1.1.3 透過聯課活動豐富學習經歷 ✔ ✔ ✔",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
-          "text": "1.3 AI for empowering",
+          "text": "AI 賦能學與教 1.3.1 教師培訓與專業協作 ✔ ✔",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
-          "text": "1.3.2 Phased Implementation of AI in Learning, Teaching and Assessment",
+          "text": "分階段在學科層面推行 AI 應用於學、教、評 ✔ ✔ 1.3.3 在學生層面推行 AI 輔助自主學習 ✔ ✔",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
-          "text": "21. 支援推行高中公民與社會發展科的一筆過津貼",
+          "text": "本校在一九九四年創辦，為一所政府津貼男女中學，本校秉承保良局優良之辦學傳統，以學生為本，提供多元化課程，培育學生獨立思考及創意，發掘其興趣及潛能，並建立自尊、自信及愛人如己之素質，讓莘莘學子在德、智、體、群、美、靈各方面獲得全面發展，以貢獻社會及國家。",
           "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
         },
         {
-          "text": "26. 推廣中華文化體驗活動一筆過津貼",
+          "text": "透過學校改善工程計劃，一座樓高五層之新翼大樓於二零零三年九月落成並正式啟用。",
           "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
         },
         {
-          "text": "以學生為本，提供多元化課程，培育學生獨立思考及創意，發掘其興趣及潛能，並建立自",
+          "text": "學與教委員會為學生舉辦摘錄筆記、自主學習技能、運用圖表組織工作坊、安排學習分享會、教導學生訂立目標及適時作檢視。",
           "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
         },
         {
-          "text": "以學生為本，提供多元化課程，培育學生獨立思考及創意，發掘其興趣及潛能，並建立自尊",
+          "text": "本校現有兩個籃球場、兩個有蓋操場、甲子農莊、大小禮堂各一、兩間多用途活動室、數碼LED WALL 、一間面積特大的圖書館、兩間電腦室及十三間特別專室，包括Technology Learning Center(科技研習中心)、STEAM 創客教室、English Corner(英語閣)、Careers Corner(升學就業資源角)、生物實驗室、化學實驗室、物理實驗室、茶軒、美術室、音樂室、體育健身室、沙畫室及由賽馬會幸福校園實踐計劃資助設立的「悅心天地」等。",
           "source_file": "全份_2025-2026_School Report-呈文.pdf"
         },
         {
-          "text": "透過學校改善工程計劃，一座樓高五層之",
+          "text": "本學年初中的學習技巧工作坊由本校老師主講，教導學生摘錄筆記及如何運用圖表組織，輔以科目資料作展示。",
           "source_file": "全份_2025-2026_School Report-呈文.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "mindset to nurture",
+          "text": "Promote \"Best-Self\" Mindset and Reflective Learning from Experience Recognise effort and progress, focusing on self-improvement and personal bests.",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
-          "text": "2.2.2 Promote \"Best-Self\" Mindset and Reflective Learning from",
+          "text": "2026-2027 學年學習支援津貼報告上學年結餘 $ 263,012.50 本學年撥款 $ 891,844.00 減：本學年支出 $1,074,000.00 本學年結餘 $ 80,856.5",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
-          "text": "2.2.2 Promote \"Best-Self\" Mindset and",
+          "text": "機構—待定 4 - 4 - - 學生出席率達90%或以上 - 參予同學表現積極",
           "source_file": "2026-2027 Annual Plan.pdf"
         },
         {
-          "text": "設獎助學金、資助學生交流學習計劃及教師專業發展等等",
+          "text": "二零一三年，本校獲何玉清女士命名捐款港幣壹仟又伍拾萬元正，以增繕本校設施、增設獎助學金、資助學生交流學習計劃及教師專業發展等等。",
           "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
         },
         {
-          "text": "學組榮獲一等獎、亞軍及「帶路先鋒大使」名譽",
+          "text": "本校學生在第十四屆全港學生中國國情知識大賽中學組個人賽榮獲冠軍；在第八屆「一帶一路．與我何干」綜合能力比賽 2025 校際中學組榮獲一等獎、亞軍及「帶路先鋒大使」名譽；在「走到社區學理財」2025 網上問答比賽一位同學榮獲一等獎、五位獲三等獎、十位獲特別獎；在「化學家在線」自學奬勵計劃2024 一位同學獲鑽石獎、三位獲銀獎、二十四位獲銅獎；於eSTEAM@Home 獎勵",
           "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
         },
         {
-          "text": "理財」2025 網上問答比賽一位同學榮獲一等獎、五位獲三等獎",
+          "text": "計劃十四位同學獲金獎、二十九位獲銀獎、三十五位獲銅獎，推動自主學習漸見成果。",
           "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
         },
         {
-          "text": "際中學組榮獲二等獎：絲路獎，在2026 全港學界「超前部署你想",
+          "text": "核心科目合格率達99%，中國語文99%，英國語文97%，數學100%及公民與社會發展科 100%，另外13 科選修科合格率超越全港水平。",
           "source_file": "全份_2025-2026_School Report-呈文.pdf"
         },
         {
-          "text": "人生」網上問答比賽五位同學榮獲一等獎、十五位獲二等獎、四",
+          "text": "在第九屆「一帶一路．與我何干」綜合能力比賽 2026 校際中學組榮獲二等獎：絲路獎，在2026 全港學界「超前部署你想人生」網上問答比賽五位同學榮獲一等獎、十五位獲二等獎、四十位獲三等獎。",
           "source_file": "全份_2025-2026_School Report-呈文.pdf"
         }
       ],
@@ -623,7 +602,7 @@
         },
         {
           "topic": "AI／人工智能",
-          "count": 165
+          "count": 159
         },
         {
           "topic": "閱讀推廣",
@@ -635,7 +614,7 @@
         },
         {
           "topic": "電子學習",
-          "count": 52
+          "count": 61
         },
         {
           "topic": "國民教育／國安",
@@ -647,17 +626,17 @@
         },
         {
           "topic": "精神健康／身心靈",
-          "count": 30
+          "count": 32
         }
       ],
       "all_topics": {
-        "AI／人工智能": 165,
+        "AI／人工智能": 159,
         "STEAM／創科": 26,
-        "電子學習": 52,
-        "自主學習": 22,
-        "價值觀教育": 28,
+        "電子學習": 61,
+        "自主學習": 23,
+        "價值觀教育": 29,
         "國民教育／國安": 46,
-        "精神健康／身心靈": 30,
+        "精神健康／身心靈": 32,
         "全方位學習": 17,
         "姊妹學校": 2,
         "閱讀推廣": 89,
@@ -695,90 +674,90 @@
       ],
       "concerns": [
         {
-          "concern": "Major concern 1: To cultivate students’ awareness and habits of self-reflective learning b…",
-          "goal": "leveraging AI-powered tools to facilitate goal-setting, monitor learning progress, and provide",
-          "strategies": "activities and competitions, enriching their learning opportunities and knowledge base",
-          "evaluation": "personalized feedback",
+          "concern": "Major concern 1: To cultivate students’ awareness and habits of self-reflective learning by lever",
+          "goal": "Students obtained a total of 111 Level 5* and Level 5**.",
+          "strategies": "5*/5** results, or three or more Level 5/5*/5** results.",
+          "evaluation": "—",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "concern": "Major Concern 2: To empower teachers to develop reflective practices in the use of AI for",
-          "goal": "fostering teaching effectiveness",
-          "strategies": "Workshops were organized during staff development sessions to introduce teachers to the use of AI",
-          "evaluation": "Achievements",
+          "concern": "Major Concern 2: To empower teachers to develop reflective practices in the use of AI for fosteri",
+          "goal": "Our school is committed to fostering a culture of professional learning in which teachers learn, collaborate and grow together.",
+          "strategies": "Workshops were organized during staff development sessions to introduce teachers to the use of AI tools in classroom teaching.",
+          "evaluation": "Feedback from the teacher survey indicated a very positive response to the sharing session, with teachers valuing the opportunities for professional sharing and learning from colleagues across different subject areas.",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "concern": "Major concern 3: To cultivate a positive school culture and strengthen national education",
-          "goal": "through holistic student development",
-          "strategies": "Force, workshops on law-abiding citizenship and social responsibility were conducted",
-          "evaluation": "Achievements",
+          "concern": "Major concern 3: To cultivate a positive school culture and strengthen national education through",
+          "goal": "To improve student behavior and responsibility Significant progress was made in fostering students' sense of responsibility and law-abiding awareness through structured programs and cross-departmental collaboration.",
+          "strategies": "Collaboration with the Hong Kong Police Force: In partnership with the Hong Kong Police Force, workshops on law-abiding citizenship and social responsibility were conducted, covering topics such as cyber safety and anti-bullying.",
+          "evaluation": "—",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "concern": "Major concern 1: To further develop students’ capacity for self-directed and reflective le…",
-          "goal": "with strengthened AI literacy and effective use",
-          "strategies": "—",
-          "evaluation": "Method of Evaluation",
+          "concern": "Major concern 1: To further develop students’ capacity for self-directed and reflective learning",
+          "goal": "In alignment with the Education Bureau’s Blueprint for Digital Education Development in Primary and Secondary Schools, the school will uphold the principles of nurturing people as the core, prioritizing literacy, being application-oriented and harnessing AI for good.",
+          "strategies": "To broaden students’ learning experiences and knowledge through active participation in diverse and enriching academic activities and competitions.",
+          "evaluation": "—",
           "source_file": "2627 Annual School Plan.pdf"
         },
         {
-          "concern": "Major Concern 2: To further enhance teaching effectiveness through the application, refine…",
-          "goal": "development programmes. The establishment of the AI Education Committee facilitated the coordination of AI-related initiatives and the exchange of",
-          "strategies": "programmes on",
-          "evaluation": "To enrich professional learning through lesson observation, reflection and professional dialogue on effective teaching practices, including the use",
+          "concern": "Major Concern 2: To further enhance teaching effectiveness through the application, refinement an",
+          "goal": "In the past academic year, the use of artificial intelligence (AI) and digital technologies in learning and teaching was explored through staff development programmes.",
+          "strategies": "The establishment of the AI Education Committee facilitated the coordination of AI-related initiatives and the exchange of relevant developments.",
+          "evaluation": "—",
           "source_file": "2627 Annual School Plan.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "servers to facilitate learning and teaching. To promote e-learning and STEAM education, new",
+          "text": "To promote e-learning and STEAM education, new facilities such as 3D printing and VR technologies are provided to arouse students’ interest in learning and engage them with more “hands-on” investigations.",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "text": "STEAM education.",
+          "text": "In addition, the studio provides a platform for collaborative learning and STEAM education.",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "text": "leveraging AI-powered tools to facilitate goal-setting, monitor learning progress, and provide",
+          "text": "Swift Coding with AR App, AI and Machine Learning, AR Game Creation and iOS App Design.",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "text": "learning with strengthened AI literacy and effective use of AI and digital",
+          "text": "In alignment with the Education Bureau’s Blueprint for Digital Education Development in Primary and Secondary Schools, the school will uphold the principles of nurturing people as the core, prioritizing literacy, being application-oriented and harnessing AI for good.",
           "source_file": "2627 Annual School Plan.pdf"
         },
         {
-          "text": "of AI and digital technologies",
+          "text": "To enhance students’ self-directed and reflective learning through AI-supported goal-setting and progress monitoring, thereby improving learning effectiveness and classroom engagement through digital learning platforms and enhance students’ innovation and technology capabilities.",
           "source_file": "2627 Annual School Plan.pdf"
         },
         {
-          "text": "Major concern 1: To further develop students’ capacity for self-directed and reflective learning with strengthened AI literacy and effective use",
+          "text": "To establish a whole-school culture of AI-supported learning and provide enriched pathways for students to apply AI, innovation and entrepreneurship.",
           "source_file": "2627 Annual School Plan.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "郭愛克院士 (中國科學院院士、中國科學院腦科學與智慧技術卓越創新中心研究員、中",
+          "text": "School Advisors Our school advisors are: 郭愛克院士 (中國科學院院士、中國科學院腦科學與智慧技術卓越創新中心研究員、中國科學院神經科學研究所研究員、中國科學院生物物理研究所研究員、中國科學院大學生命科學學院榮譽講席教授、中國科學院上海微系統與資訊技術研究所研究員)",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "text": "High credit-to-distinction rate in the HKDSE 2026",
+          "text": "Students obtained a total of 111 Level 5* and Level 5**.",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "text": "Examination 2026. Students obtained a total of 111 Level 5* and Level 5**. Among the",
+          "text": "5*/5** results, or three or more Level 5/5*/5** results.",
           "source_file": "2526 School Report.pdf"
         },
         {
-          "text": "credit-to-distinction",
+          "text": "Students achieve a high credit-to-distinction rate in the HKDSE.",
           "source_file": "2627 Annual School Plan.pdf"
         },
         {
-          "text": "rate in the HKDSE.",
+          "text": "Exploration Week with Growth Mindset Focus: Redesign Exploration Week activities for S1-S3 to priorities collaborative play and socialemotional learning with a focus on Growth Mindset (成長型思維)",
           "source_file": "2627 Annual School Plan.pdf"
         },
         {
-          "text": "Evaluation of DSE",
+          "text": "Po Leung Kuk Positive Education Program: Deepen the implementation of the Po Leung Kuk Positive Education Program with a focus on Growth Mindset.",
           "source_file": "2627 Annual School Plan.pdf"
         }
       ],
@@ -806,11 +785,11 @@
         },
         {
           "topic": "閱讀推廣",
-          "count": 40
+          "count": 41
         },
         {
           "topic": "AI／人工智能",
-          "count": 27
+          "count": 33
         },
         {
           "topic": "國民教育／國安",
@@ -822,7 +801,7 @@
         },
         {
           "topic": "姊妹學校",
-          "count": 17
+          "count": 18
         },
         {
           "topic": "精神健康／身心靈",
@@ -830,19 +809,19 @@
         },
         {
           "topic": "自主學習",
-          "count": 9
+          "count": 10
         }
       ],
       "all_topics": {
-        "AI／人工智能": 27,
+        "AI／人工智能": 33,
         "STEAM／創科": 4,
         "電子學習": 19,
-        "自主學習": 9,
-        "價值觀教育": 7,
+        "自主學習": 10,
+        "價值觀教育": 8,
         "國民教育／國安": 23,
         "精神健康／身心靈": 11,
-        "姊妹學校": 17,
-        "閱讀推廣": 40,
+        "姊妹學校": 18,
+        "閱讀推廣": 41,
         "照顧學習多樣性": 7,
         "生涯規劃": 2,
         "英語／兩文三語": 62,
@@ -889,92 +868,88 @@
       ],
       "concerns": [
         {
-          "concern": "Major Concern 1 Instill whole person education and strengthen a strong sense of national i…",
-          "goal": "To instill whole person education and strengthen a strong sense of national identity, values",
-          "strategies": "beyond the classroom through targeted English activities aligned with National Day, traditional",
-          "evaluation": "Achievements",
+          "concern": "核心發展主題：英語／兩文三語",
+          "goal": "文件高頻提及「英語／兩文三語」（共 62 次）",
+          "strategies": "Departments will modernize traditional learning materials, such as Chinese Language developing AI-interactive versions of the \"12 Set Texts Fun Guide\".",
+          "evaluation": "Also, Art teachers guided students to explore local history and cultural themes in their artistic creations, culminating in regional award-winning artworks that demonstrated strong cultural appreciation and community identity.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "concern": "Major Concern 2 Foster a positive and caring school environment for whole person developme…",
-          "goal": "description writing tasks, \"Positive Peer Review Sentence Stems\" were introduced to fostering",
-          "strategies": "Education's Literary Walks and EdUHK's Nature Writing Author Workshop, broadening their",
-          "evaluation": "Achievements",
+          "concern": "核心發展主題：閱讀推廣",
+          "goal": "文件高頻提及「閱讀推廣」（共 41 次）",
+          "strategies": "Departments will modernize traditional learning materials, such as Chinese Language developing AI-interactive versions of the \"12 Set Texts Fun Guide\".",
+          "evaluation": "Also, Art teachers guided students to explore local history and cultural themes in their artistic creations, culminating in regional award-winning artworks that demonstrated strong cultural appreciation and community identity.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "concern": "Major Concern 3 Enhance students’ personalized learning experience to maximize learning ou…",
-          "goal": "feedback mechanisms were adopted to enhance students’ personalized learning in Chinese",
-          "strategies": "Differentiated instructional strategies, self-directed digital learning resources, and personalized",
-          "evaluation": "Achievements",
+          "concern": "核心發展主題：AI／人工智能",
+          "goal": "文件高頻提及「AI／人工智能」（共 33 次）",
+          "strategies": "Departments will modernize traditional learning materials, such as Chinese Language developing AI-interactive versions of the \"12 Set Texts Fun Guide\".",
+          "evaluation": "Also, Art teachers guided students to explore local history and cultural themes in their artistic creations, culminating in regional award-winning artworks that demonstrated strong cultural appreciation and community identity.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "developing AI-interactive versions of the \"12 Set Texts Fun Guide\". Moral values will be added",
+          "text": "Departments will modernize traditional learning materials, such as Chinese Language developing AI-interactive versions of the \"12 Set Texts Fun Guide\".",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "text": "learning (SDL). Besides, AI-Interactive Learning Resources: Cantonese/Putonghua bilingual",
+          "text": "Besides, AI-Interactive Learning Resources: Cantonese/Putonghua bilingual and AI-interactive versions of the \"12 Set Texts Fun Guide\" was developed to deliver personalized, adaptive, and gamified literature learning.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "text": "and AI-interactive versions of the \"12 Set Texts Fun Guide\" was developed to deliver",
+          "text": "Besides, self-directed learning habits was fostered through AI platforms, structured vocabulary building, extensive reading programs (G7–G12), and independent revision logs.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "text": "modernizing traditional learning materials—such as developing AI-interactive versions of teaching materials and embedding core moral values into",
+          "text": "Building upon previous achievements in curriculum development, the school will further elevate personalized learning by deepening digital and AI integration, refining mastery-based feedback frameworks, and expanding data-driven instruction.",
           "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
         },
         {
-          "text": "Building upon previous achievements in curriculum development, the school will further elevate personalized learning by deepening digital and AI",
+          "text": "To optimize learning efficacy and alleviate teacher administrative workload, AI platforms will be harnessed for automated material differentiation and lesson preparation.",
           "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
         },
         {
-          "text": "administrative workload, AI platforms will be harnessed for automated material differentiation and lesson preparation. Across subjects, digital",
+          "text": "Across subjects, digital repositories—comprising strategy video modules, digitalized question banks, and interactive AI language tools—will be developed alongside SDL workshops to nurture junior secondary students' self-regulation and goal-setting skills.",
           "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
         },
         {
-          "text": "内地姊妹學校交流體驗B2 校內會議及討論",
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁。",
           "source_file": "Plan_LWLSSG_TC_May2025.pdf"
         },
         {
-          "text": "内地姊妹學校交流體驗B1 問卷調查",
+          "text": "A7 數字數育、人工智能、STEAM教育 A9 其他",
           "source_file": "Plan_LWLSSG_TC_May2025.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "achieving a Merit Award in the Hong Kong Region of the \"Guangdong-Hong Kong Sister",
+          "text": "Also, Art teachers guided students to explore local history and cultural themes in their artistic creations, culminating in regional award-winning artworks that demonstrated strong cultural appreciation and community identity.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "text": "culminating in regional award-winning artworks that demonstrated strong cultural appreciation",
+          "text": "To scaffolded learning & whole-person growth, over 10 \"5** Exemplar Essays\" and comparative analyses of student writing samples were integrated into Chinese Language writing instruction, helping students identify their strengths and growth areas.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "text": "To scaffolded learning & whole-person growth, over 10 \"5** Exemplar Essays\" and",
+          "text": "Students showcased their talents, built self-confidence, and won multiple regional awards and medals.",
           "source_file": "2025-26-School-Report-compressed.pdf"
         },
         {
-          "text": "analyses will be sustained in school to reinforce a \"Learning from Assessment\" mindset, guiding students to view mistakes as growth opportunities and",
+          "text": "Systematic post-assessment diagnostic analyses will be sustained in school to reinforce a \"Learning from Assessment\" mindset, guiding students to view mistakes as growth opportunities and build emotional resilience toward academic challenges.",
           "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
         },
         {
-          "text": "focused mindset.",
-          "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
-        },
-        {
-          "text": "$4,000.00 北京理工大學附屬中",
+          "text": "17位中四學生 3位 4位 0 $500.00 杭州余杭中學",
           "source_file": "Plan_LWLSSG_TC_May2025.pdf"
         },
         {
-          "text": "$11,000.00 深圳南山外國語（集",
+          "text": "20位中五學生 2位 4位 0 $4,000.00 北京理工大學附屬中",
           "source_file": "Plan_LWLSSG_TC_May2025.pdf"
         },
         {
-          "text": "$4,000.00 深圳南山外國語（集",
+          "text": "45位中五學生 6位 4位 $11,000.00 深圳南山外國語（集",
           "source_file": "Plan_LWLSSG_TC_May2025.pdf"
         }
       ],
@@ -1020,7 +995,7 @@
         },
         {
           "topic": "價值觀教育",
-          "count": 12
+          "count": 11
         },
         {
           "topic": "精神健康／身心靈",
@@ -1031,15 +1006,15 @@
           "count": 8
         },
         {
-          "topic": "照顧學習多樣性",
+          "topic": "自主學習",
           "count": 3
         }
       ],
       "all_topics": {
         "AI／人工智能": 46,
         "電子學習": 16,
-        "自主學習": 1,
-        "價值觀教育": 12,
+        "自主學習": 3,
+        "價值觀教育": 11,
         "精神健康／身心靈": 11,
         "閱讀推廣": 24,
         "照顧學習多樣性": 3,
@@ -1081,21 +1056,21 @@
           "concern": "核心發展主題：AI／人工智能",
           "goal": "文件高頻提及「AI／人工智能」（共 46 次）",
           "strategies": "透過校內和校外廣闊而多元的體驗，學生茁壯成長，成為充滿自信、樂觀、仁",
-          "evaluation": "$439 The objective of this Art Basel Visit is to broaden F",
+          "evaluation": "—",
           "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
         },
         {
           "concern": "核心發展主題：英語／兩文三語",
           "goal": "文件高頻提及「英語／兩文三語」（共 36 次）",
           "strategies": "透過校內和校外廣闊而多元的體驗，學生茁壯成長，成為充滿自信、樂觀、仁",
-          "evaluation": "$439 The objective of this Art Basel Visit is to broaden F",
+          "evaluation": "—",
           "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
         },
         {
           "concern": "核心發展主題：閱讀推廣",
           "goal": "文件高頻提及「閱讀推廣」（共 24 次）",
           "strategies": "透過校內和校外廣闊而多元的體驗，學生茁壯成長，成為充滿自信、樂觀、仁",
-          "evaluation": "$439 The objective of this Art Basel Visit is to broaden F",
+          "evaluation": "—",
           "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
         }
       ],
@@ -1105,20 +1080,15 @@
           "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
         },
         {
-          "text": "for upgrading our hardware and working with an AI platform provider to infuse AI as a",
+          "text": "Provide science-backed methods to help parents achieve optimal learning conditions beyond campus (AI facilitated).",
           "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
         },
         {
-          "text": "while planning and evaluating on all of the strategies listed. The term ‘AI facilitated’",
+          "text": "Explore different means of making the learning progress across all areas in school more ‘visible’ (AI facilitated).",
           "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
         }
       ],
-      "highlights": [
-        {
-          "text": "$439 The objective of this Art Basel Visit is to broaden F",
-          "source_file": "611a22_816bd994a0d14287a54d5f645daaec5e.pdf"
-        }
-      ],
+      "highlights": [],
       "grants": [
         {
           "doc_type": "全方位學習及姊妹學校津貼計劃",
@@ -1147,7 +1117,7 @@
         },
         {
           "topic": "AI／人工智能",
-          "count": 35
+          "count": 33
         },
         {
           "topic": "閱讀推廣",
@@ -1155,7 +1125,7 @@
         },
         {
           "topic": "電子學習",
-          "count": 24
+          "count": 29
         },
         {
           "topic": "國民教育／國安",
@@ -1175,10 +1145,10 @@
         }
       ],
       "all_topics": {
-        "AI／人工智能": 35,
-        "STEAM／創科": 6,
-        "電子學習": 24,
-        "自主學習": 3,
+        "AI／人工智能": 33,
+        "STEAM／創科": 5,
+        "電子學習": 29,
+        "自主學習": 5,
         "國民教育／國安": 13,
         "精神健康／身心靈": 11,
         "全方位學習": 2,
@@ -1205,45 +1175,38 @@
       ],
       "concerns": [
         {
-          "concern": "Major Concern 1: Enhance students’ self-efficacy; Inspire",
-          "goal": "students to pursue excellence in learning",
-          "strategies": "—",
-          "evaluation": "—",
-          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
-        },
-        {
-          "concern": "Major Concern 2: Cultivate a growth mindset; Strengthen",
-          "goal": "Plan on the Use of the Enhanced School-based Learning",
-          "strategies": "Programme Proposal for Diversity Learning Grant - funded",
+          "concern": "Major Concern 2: Cultivate a growth mindset; Strengthen students’ core competencies to navigate f",
+          "goal": "Alliance Church Union of Hong Kong and was officially opened in September, 1999.",
+          "strategies": "We exalt biblical truth, and act on Christian benevolent spirit.",
           "evaluation": "—",
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "12. 「推廣中華文化體驗活動一筆過津貼」運用建議及財務",
+          "text": "AI Learning Guidelines are printed in the Code of Student Conduct – Academic for students’ use. 3.",
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
         },
         {
-          "text": "16.. Proposal on the Use of AI for Empowering Learning and",
+          "text": "Implement AI-assisted teaching in at least three subjects/KLAs, and develop at least six teaching examples or sets of learning and teaching resources with the application of AI.",
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
         },
         {
-          "text": "encouraging communicative engagement, and introducing AI tools to inspire students to pursue excellence.",
+          "text": "Conduct at least three open classes or classroom demonstrations on AI-assisted teaching in at least three different subjects/KLAs. 5.",
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "Major Concern 2: Cultivate a growth mindset; Strengthen",
+          "text": "The school introduces award opportunities for students, such as “Academic Award Scheme: mortar board sticker”. 2.",
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
         },
         {
-          "text": "⚫ Cultivate a growth mindset; Strengthen students’ core competencies to navigate future",
+          "text": "The school successfully hosts the FirstTerm and End-of-Term Prize-Giving Ceremonies, reinforcing a school-wide culture of learning excellence and motivating peer emulation. 3.",
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
         },
         {
-          "text": "1. The school introduces award",
+          "text": "Major Concern： Cultivate a growth mindset; Strengthen students’ core competencies to navigate future challenges Briefly list the feedback and follow-up actions from the previous school year: 1.",
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
         }
       ],
@@ -1267,7 +1230,7 @@
       "top_topics": [
         {
           "topic": "全方位學習",
-          "count": 40
+          "count": 44
         },
         {
           "topic": "姊妹學校",
@@ -1275,19 +1238,19 @@
         },
         {
           "topic": "生涯規劃",
-          "count": 32
+          "count": 33
         },
         {
           "topic": "國民教育／國安",
           "count": 14
         },
         {
-          "topic": "英語／兩文三語",
+          "topic": "精神健康／身心靈",
           "count": 13
         },
         {
-          "topic": "精神健康／身心靈",
-          "count": 11
+          "topic": "英語／兩文三語",
+          "count": 13
         },
         {
           "topic": "價值觀教育",
@@ -1299,13 +1262,13 @@
         }
       ],
       "all_topics": {
-        "AI／人工智能": 2,
+        "AI／人工智能": 5,
         "國民教育／國安": 14,
-        "精神健康／身心靈": 11,
-        "全方位學習": 40,
+        "精神健康／身心靈": 13,
+        "全方位學習": 44,
         "姊妹學校": 36,
         "閱讀推廣": 1,
-        "生涯規劃": 32,
+        "生涯規劃": 33,
         "英語／兩文三語": 13,
         "STEAM／創科": 8,
         "價值觀教育": 10,
@@ -1378,61 +1341,94 @@
       "concerns": [
         {
           "concern": "核心發展主題：全方位學習",
-          "goal": "文件高頻提及「全方位學習」（共 40 次）",
-          "strategies": "A7 數字數育、人工智能、STEAM教育",
-          "evaluation": "—",
+          "goal": "文件高頻提及「全方位學習」（共 44 次）",
+          "strategies": "活動類別： A1 價值觀教A2 智能發展 A3 社會服務 A4 體藝發展 A5 與工作有關的經驗 A6 愛國主義教育 A7 數字數育、人工智能、STEAM教育 A8 學生精神健康 A9 其他 （請於L欄註明詳情）評估方法： B1 問卷調查B2 校內會議及討論 B3 校內專業分享 B4 面談、訪問 B5 觀察 B6 書面報告及記錄 B7 其他 （請於N欄註明詳情）",
+          "evaluation": "/ $32,000.00 / A2 智能發展語文能力 (中文科)",
           "source_file": "20251121024208_47736.pdf"
         },
         {
           "concern": "核心發展主題：姊妹學校",
           "goal": "文件高頻提及「姊妹學校」（共 36 次）",
-          "strategies": "A7 數字數育、人工智能、STEAM教育",
-          "evaluation": "—",
+          "strategies": "活動類別： A1 價值觀教A2 智能發展 A3 社會服務 A4 體藝發展 A5 與工作有關的經驗 A6 愛國主義教育 A7 數字數育、人工智能、STEAM教育 A8 學生精神健康 A9 其他 （請於L欄註明詳情）評估方法： B1 問卷調查B2 校內會議及討論 B3 校內專業分享 B4 面談、訪問 B5 觀察 B6 書面報告及記錄 B7 其他 （請於N欄註明詳情）",
+          "evaluation": "/ $32,000.00 / A2 智能發展語文能力 (中文科)",
           "source_file": "20251121024208_47736.pdf"
         },
         {
           "concern": "核心發展主題：生涯規劃",
-          "goal": "文件高頻提及「生涯規劃」（共 32 次）",
-          "strategies": "A7 數字數育、人工智能、STEAM教育",
-          "evaluation": "—",
+          "goal": "文件高頻提及「生涯規劃」（共 33 次）",
+          "strategies": "活動類別： A1 價值觀教A2 智能發展 A3 社會服務 A4 體藝發展 A5 與工作有關的經驗 A6 愛國主義教育 A7 數字數育、人工智能、STEAM教育 A8 學生精神健康 A9 其他 （請於L欄註明詳情）評估方法： B1 問卷調查B2 校內會議及討論 B3 校內專業分享 B4 面談、訪問 B5 觀察 B6 書面報告及記錄 B7 其他 （請於N欄註明詳情）",
+          "evaluation": "/ $32,000.00 / A2 智能發展語文能力 (中文科)",
           "source_file": "20251121024208_47736.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "A7 數字數育、人工智能、STEAM教育",
+          "text": "活動類別： A1 價值觀教A2 智能發展 A3 社會服務 A4 體藝發展 A5 與工作有關的經驗 A6 愛國主義教育 A7 數字數育、人工智能、STEAM教育 A8 學生精神健康 A9 其他 （請於L欄註明詳情）評估方法： B1 問卷調查B2 校內會議及討論 B3 校內專業分享 B4 面談、訪問 B5 觀察 B6 書面報告及記錄 B7 其他 （請於N欄註明詳情）",
           "source_file": "20251121024208_47736.pdf"
         },
         {
-          "text": "透過鼓勵學生參加中文閱讀比賽、寫作比賽、書法比賽及",
+          "text": "本地活動︰在不同學科／跨學科／課程範疇組織全方位學習活動，提升學習效能，或按學生的興趣和能力，組織多元化全方位學習活動，發展學生潛能，建立正面價值觀和態度",
           "source_file": "20251121024208_47736.pdf"
         },
         {
-          "text": "辯論比賽等，進階實踐語文知識的運用",
+          "text": "配合中學學習宗旨及課程目標，提供更多知識學習的經歷，讓學生可以深化所學得的知識提供擴闊學習視野及運用學科知識的延展機會提升學習自信心，促使學生成為追求知識的學習者，培養終身學習的能力。",
           "source_file": "20251121024208_47736.pdf"
         },
         {
-          "text": "透過舉行跨學科 / 跨年級 / 誇課程的學術活動，營造課餘",
+          "text": "學術知識參觀活動、實地考察、校外比賽",
           "source_file": "20251122002013_71042.pdf"
         },
         {
-          "text": "體育、音樂、藝術及文化活動及校外比賽",
+          "text": "透過舉行跨學科 / 跨年級 / 誇課程的學術活動，營造課餘學習的環境。",
           "source_file": "20251122002013_71042.pdf"
         },
         {
-          "text": "透過鼓勵學生參加校外田徑運動比賽、體育學界比賽及體",
+          "text": "提供學科知識以外的學習經歷；配合學生心智發展階段的成長，提供適時的體驗學習活動，促進學生全人發展；培養學生正面的價值觀和態度。",
           "source_file": "20251122002013_71042.pdf"
         },
         {
-          "text": "目標: 透過鼓勵學生參加活動及比賽，進階實踐語文知識",
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的全方位學習津貼運用報告或載有全方位學習津貼運用報告的學校報告上載至學校網頁。",
           "source_file": "20261028031532_39391.pdf"
         },
         {
-          "text": "目標: 透過舉辦英語主題活動及比賽，加強營造英語運用",
+          "text": "第1項：舉辦／參加全方位學習活動",
           "source_file": "20261028031532_39391.pdf"
         }
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "text": "/ $32,000.00 / A2 智能發展語文能力 (中文科)",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "text": "文科主任 / $21,000.00 / A2 智能發展語文能力 (英文科)",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "text": "學科主任 / $41,000.00 / A2 智能發展寬廣的知識基礎 (數學科)",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "text": "650人全校老師副校長及學術推廣組長 / $3,000.00 /",
+          "source_file": "20251122002013_71042.pdf"
+        },
+        {
+          "text": "副校長及各委員會主任 / $9,000.00 / A1 價值觀教育 A8 學生精神健康健康的生活方式",
+          "source_file": "20251122002013_71042.pdf"
+        },
+        {
+          "text": "育科主任 / $1,000.00 / A4 體藝發展體育",
+          "source_file": "20251122002013_71042.pdf"
+        },
+        {
+          "text": "全年 817 $37,036.42 E1,E2 體育獲得不同獎項，體育運動才能得到肯定，提昇自信心。",
+          "source_file": "20261028031532_39391.pdf"
+        },
+        {
+          "text": "$0.00 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）",
+          "source_file": "20261028031642_53090.pdf"
+        }
+      ],
       "grants": [
         {
           "doc_type": "全方位學習津貼計劃",
@@ -1456,7 +1452,7 @@
           "doc_type": "姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "20261028031642_53090.pdf",
-          "summary": "入新行。） $616,959.40 $824,132.75 第1.1項總開支 第1.2項總開支"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "姊妹學校津貼報告",
@@ -1483,53 +1479,53 @@
       "top_topics": [
         {
           "topic": "國民教育／國安",
-          "count": 236
+          "count": 268
         },
         {
           "topic": "閱讀推廣",
-          "count": 165
+          "count": 168
         },
         {
           "topic": "英語／兩文三語",
-          "count": 96
-        },
-        {
-          "topic": "家長教育／家校",
-          "count": 62
-        },
-        {
-          "topic": "生涯規劃",
-          "count": 59
+          "count": 102
         },
         {
           "topic": "精神健康／身心靈",
-          "count": 58
+          "count": 68
+        },
+        {
+          "topic": "家長教育／家校",
+          "count": 66
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 63
         },
         {
           "topic": "價值觀教育",
-          "count": 41
+          "count": 48
         },
         {
-          "topic": "電子學習",
-          "count": 37
+          "topic": "姊妹學校",
+          "count": 42
         }
       ],
       "all_topics": {
-        "AI／人工智能": 35,
+        "AI／人工智能": 40,
         "STEAM／創科": 6,
-        "電子學習": 37,
-        "自主學習": 25,
-        "價值觀教育": 41,
-        "國民教育／國安": 236,
-        "精神健康／身心靈": 58,
-        "全方位學習": 37,
-        "姊妹學校": 36,
-        "閱讀推廣": 165,
+        "電子學習": 40,
+        "自主學習": 28,
+        "價值觀教育": 48,
+        "國民教育／國安": 268,
+        "精神健康／身心靈": 68,
+        "全方位學習": 39,
+        "姊妹學校": 42,
+        "閱讀推廣": 168,
         "照顧學習多樣性": 25,
-        "生涯規劃": 59,
-        "英語／兩文三語": 96,
+        "生涯規劃": 63,
+        "英語／兩文三語": 102,
         "非華語支援": 22,
-        "家長教育／家校": 62
+        "家長教育／家校": 66
       },
       "docs": [
         {
@@ -1583,69 +1579,69 @@
       ],
       "concerns": [
         {
-          "concern": "關注事項一：培養學生成為自主學習者，樂於反思，善用策略。",
-          "goal": "—",
-          "strategies": "—",
-          "evaluation": "—",
+          "concern": "關注事項二：培養學生具備成長型思維，擁抱挑戰，持續努力。",
+          "goal": "寶覺學校乃何東爵士夫人張蓮覺居士創立，以弘揚佛法、利濟群生為目的。",
+          "strategies": "附件二︰ 推行「全校參與」模式融合教育的政策、資源及支援措施 20-23",
+          "evaluation": "我們喜見學校的辦學理念受教師、學生及家長認同，學生表現持續進步。",
           "source_file": "周年校務報告(25-26年度).pdf"
         },
         {
-          "concern": "關注事項二：培養學生具備成長型思維，擁抱挑戰，持續努力。",
-          "goal": "附件一︰ 「學校發展津貼」工作報告",
-          "strategies": "附件二︰ 推行「全校參與」模式融合教育的政策、資源及支援措施",
-          "evaluation": "(2) 學生的參與和成就",
-          "source_file": "周年校務報告(25-26年度).pdf"
+          "concern": "關注事項一： 培養學生成為自主學習者，樂於反思，善用策略。",
+          "goal": "簡列上學年的回饋與跟進：1.1 深化學生的反思能力 1 來年度繼續以「自主學習3.0：培育學生成為自學主導者」為重點關注項目，並精進各項目標與執行策略。",
+          "strategies": "具體措施包括：將合作學習推展至中三級，逐年落實；編訂「合作學習操作指南」，統一慣用語彙、分組方式及活動步驟，務求師生對合作學習的認知達成一致。",
+          "evaluation": "教師對「適異性教學」理念已有充分掌握，將進一步強化課堂教學與作業設計中的個別化學習，藉此培養學生自我反省、進度監控、目標調整、自主探究及學習成效評估等後設認知能力。",
+          "source_file": "周年校務計劃(26-27年度).pdf"
         }
       ],
       "strategies": [
         {
-          "text": "附件十二：「推廣中華文化體驗活動一筆過津貼」工作報告",
+          "text": "學校無論在學與教、課程發展、德育及公民教育、訓導、輔導、課外活動、教師專業發展、家校合作等各方面均能落實「學校發展計劃」的目標。",
           "source_file": "周年校務報告(25-26年度).pdf"
         },
         {
-          "text": "學校無論在學與教、課程發展、德育及公民教育、訓導、輔導、課外活動、教師專業發",
+          "text": "展望未來，學校繼續發揚校訓「慈悲博愛」的精神，致力在不同範疇提供優質教育，為學生提供理想的學習環境，全面推行各類教學計劃及活動，落實辦學宗旨。",
           "source_file": "周年校務報告(25-26年度).pdf"
         },
         {
-          "text": "學生提供理想的學習環境，全面推行各類教學計劃及活動，落實辦學宗旨",
+          "text": "策略／工作： 1 深化學生的反思能力 1.1 自主學習3.0 計劃：通過中一學習策略課程，規劃各主題室學習資源，善用各種學習工具、合適的課業設計，引導學生自我反思，編定個人學習目標及計劃，為學生提供口頭表達/討論/匯報的機會等，讓學生自我完善，自主學習。",
           "source_file": "周年校務報告(25-26年度).pdf"
         },
         {
-          "text": "附件二：「推行全校參與模式融合教育」計劃書",
+          "text": "各學科須檢視現有課程在「核心、延展、挑戰」三層架構下的縱向銜接與螺旋式進階安排，確保學習內容的深度與廣度能循序漸進提升。",
           "source_file": "周年校務計劃(26-27年度).pdf"
         },
         {
-          "text": "附件四：「多元學習津貼(其他課程)」計劃書",
+          "text": "透過「我的反思日誌」等活動，增加學生進行反思的實踐機會。",
           "source_file": "周年校務計劃(26-27年度).pdf"
         },
         {
-          "text": "附件五：「初中其他語言先導計劃」推行計劃書",
+          "text": "⚫ 自主學習3.0 計劃：通過中一學習策略課程，規劃各主題室學習資源，善用各種學習工具、合適的課業設計，引導學生自我反思，編定個人學習目標及計劃，為學生提供口頭表達/討論/匯報的機會等，讓學生自我完善，自主學習。",
           "source_file": "周年校務計劃(26-27年度).pdf"
         }
       ],
       "highlights": [
         {
-          "text": "評問卷，當中25 項選擇同意或十分同意的學生達75%或以上",
+          "text": "根據課程後問卷顯示，中一級學生於28 項自主學習策略自評問卷，當中25 項選擇同意或十分同意的學生達75%或以上。",
           "source_file": "周年校務報告(25-26年度).pdf"
         },
         {
-          "text": "2.2 多元化閱讀獎勵計劃：中一學生參與由愛閱讀行動協會主辦的「閱讀分享獎勵計劃」",
+          "text": "多元化閱讀獎勵計劃：中一學生參與由愛閱讀行動協會主辦的「閱讀分享獎勵計劃」；中一及中二學生參與由公共圖書館舉辦的「青少年閱讀計劃」及「每月之星」計劃。",
           "source_file": "周年校務報告(25-26年度).pdf"
         },
         {
-          "text": "一至中六學生參加本校舉辦的「寶覺閱讀獎勵計劃」",
+          "text": "中一至中六學生參加本校舉辦的「寶覺閱讀獎勵計劃」。",
           "source_file": "周年校務報告(25-26年度).pdf"
         },
         {
-          "text": "學校已從多方面推動閱讀風氣，學生在APASO 閱讀範疇的P 值亦已見提升，惟須持續推行多元化的閱讀活動與獎勵計劃",
+          "text": "學校已從多方面推動閱讀風氣，學生在APASO 閱讀範疇的P 值亦已見提升，惟須持續推行多元化的閱讀活動與獎勵計劃。",
           "source_file": "周年校務計劃(26-27年度).pdf"
         },
         {
-          "text": "優化「寶覺服務之星」獎勵計劃，增加老師及學生對計劃的了解及參與服務的積極性",
+          "text": "⚫ 參與閱讀獎勵計劃的學生人次達至/高於去年 ⚫ 學生借閱圖書館紙本及電子書的人次達至/ 高於去年 ⚫ 教師持分者問卷「學生喜愛閱讀」的評分達至/高於去年(2.8) ⚫ 學生持分者問卷「我經常在課餘閱讀課外讀物，例如課外書及報刊等」的評分達至/",
           "source_file": "周年校務計劃(26-27年度).pdf"
         },
         {
-          "text": "小食部租金收益($8,000x10個月)",
+          "text": "作/ 製成品檢視 ⚫ 閱讀監控策略閱讀材料庫檢視 ⚫ 參與閱讀獎勵計劃的學生人次統計 ⚫ 紙本及電子書借書量統計 ⚫ 教師持分者問卷 ⚫ 學生持分者問卷 ⚫ APASO 問卷",
           "source_file": "周年校務計劃(26-27年度).pdf"
         }
       ],
@@ -1668,54 +1664,54 @@
       "top_topics": [
         {
           "topic": "閱讀推廣",
-          "count": 189
+          "count": 191
         },
         {
           "topic": "英語／兩文三語",
-          "count": 161
+          "count": 165
         },
         {
           "topic": "國民教育／國安",
-          "count": 135
+          "count": 142
         },
         {
           "topic": "生涯規劃",
-          "count": 121
+          "count": 125
         },
         {
           "topic": "價值觀教育",
-          "count": 109
+          "count": 122
         },
         {
           "topic": "AI／人工智能",
-          "count": 99
+          "count": 106
         },
         {
           "topic": "全方位學習",
-          "count": 62
+          "count": 64
         },
         {
           "topic": "照顧學習多樣性",
-          "count": 58
+          "count": 61
         }
       ],
       "all_topics": {
-        "AI／人工智能": 99,
+        "AI／人工智能": 106,
         "STEAM／創科": 54,
-        "電子學習": 13,
-        "自主學習": 26,
-        "價值觀教育": 109,
-        "國民教育／國安": 135,
-        "精神健康／身心靈": 46,
-        "全方位學習": 62,
-        "閱讀推廣": 189,
-        "照顧學習多樣性": 58,
-        "生涯規劃": 121,
-        "英語／兩文三語": 161,
-        "可持續發展／環保": 37,
-        "姊妹學校": 56,
+        "電子學習": 14,
+        "自主學習": 28,
+        "價值觀教育": 122,
+        "國民教育／國安": 142,
+        "精神健康／身心靈": 49,
+        "全方位學習": 64,
+        "閱讀推廣": 191,
+        "照顧學習多樣性": 61,
+        "生涯規劃": 125,
+        "英語／兩文三語": 165,
+        "可持續發展／環保": 40,
+        "姊妹學校": 60,
         "非華語支援": 2,
-        "家長教育／家校": 23
+        "家長教育／家校": 26
       },
       "docs": [
         {
@@ -1745,30 +1741,16 @@
       ],
       "concerns": [
         {
-          "concern": "關注事項一：提升課堂學與教的效能，培育「數字」、創科及具備國家與世界發展視野的人才（16/7/2026 修訂稿）",
-          "goal": "提升課堂學與教的效能，照顧學習多樣性，鼓勵積極向學",
-          "strategies": "安排專業培訓，透過講座、工作坊、進修分",
-          "evaluation": " 教師透過於教職員會議或同儕觀課後檢討會",
-          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
-        },
-        {
           "concern": "關注事項二：培育身心健康全人，培訓國家棟樑之才，培植擁有世界視野的國民",
-          "goal": "強化價值觀教育提升同學的身心健康",
-          "strategies": "（如：Chill Day、四社比賽）（促",
-          "evaluation": "—",
+          "goal": "強化價值觀教育提升同學的身心健康。",
+          "strategies": "（如：Chill Day、四社比賽）（促進價值觀教育） 協調科組周年計劃以推動價值教育。",
+          "evaluation": "助提升正面價值觀的校本問卷 & 持分者問卷調查及情意及社交表現評估套件平均分達2.5 分 訓輔組的違",
           "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
-        },
-        {
-          "concern": "關注事項一： 提升課堂學與教的效能，培育創科及具備國家與世界發展視野的人才",
-          "goal": "—",
-          "strategies": "—",
-          "evaluation": "—",
-          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "關注事項一：提升課堂學與教的效能，培育「數字」、創科及具備國家與世界發展視野的人才（16/7/2026 修訂稿）",
+          "text": "學校周年計劃 2026-2027 關注事項一：提升課堂學與教的效能，培育「數字」、創科及具備國家與世界發展視野的人才（16/7/2026 修訂稿）",
           "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
         },
         {
@@ -1776,19 +1758,19 @@
           "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
         },
         {
-          "text": " 於教師專業發展日安排講座或工作坊，讓老",
+          "text": "於教師專業發展日安排講座或工作坊，讓老",
           "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
         },
         {
-          "text": "提升課堂學與教的效能，培育創科及具備國家與世界發展視野的人才",
+          "text": "浸會大學等經常合作舉辦科創活動及比賽成品，為本校同學及同區學校提供不同的學習經歷。",
           "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
         },
         {
-          "text": "附件一 「多元學習津貼 –其他課程」評估報告(2025-2026)",
+          "text": "校史長廊不僅展示學校的辦學傳統與文化特色，亦為傳承校史精神的平台。",
           "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
         },
         {
-          "text": "附件十一 推廣中華文化體驗活動一筆過津貼2025-26 學年財政報告",
+          "text": "透過回顧過去的發展基石，本校期望師生在了解歷史根源的同時，也能以此為基礎，共同規劃與展望學校的未來發展。",
           "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
         }
       ],
@@ -1798,7 +1780,7 @@
           "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
         },
         {
-          "text": " 設「學業成績進步獎」，按測考平均分和上",
+          "text": "設「學業成績進步獎」，按測考平均分和上",
           "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
         },
         {
@@ -1806,7 +1788,7 @@
           "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
         },
         {
-          "text": "12. 姚宇樑博士資訊系統審計師獎學金",
+          "text": "奮進獎學金計劃 –蘇樹燊奬學金、蘇樹昇奬學金",
           "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
         },
         {
@@ -1814,7 +1796,7 @@
           "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
         },
         {
-          "text": "優良顧客服務獎勵計劃2025 年第四季季獎",
+          "text": "會 30 年視覺藝術教育貢獻獎黃靜怡老師",
           "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
         }
       ],
@@ -1837,6 +1819,10 @@
       ],
       "top_topics": [
         {
+          "topic": "AI／人工智能",
+          "count": 15
+        },
+        {
           "topic": "生涯規劃",
           "count": 13
         },
@@ -1845,44 +1831,41 @@
           "count": 12
         },
         {
-          "topic": "AI／人工智能",
-          "count": 11
-        },
-        {
           "topic": "價值觀教育",
           "count": 10
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 7
         },
         {
           "topic": "照顧學習多樣性",
           "count": 6
         },
         {
-          "topic": "國民教育／國安",
-          "count": 6
+          "topic": "全方位學習",
+          "count": 5
         },
         {
           "topic": "自主學習",
           "count": 5
-        },
-        {
-          "topic": "全方位學習",
-          "count": 4
         }
       ],
       "all_topics": {
         "精神健康／身心靈": 2,
-        "全方位學習": 4,
+        "全方位學習": 5,
         "生涯規劃": 13,
         "照顧學習多樣性": 6,
         "STEAM／創科": 3,
         "價值觀教育": 10,
-        "國民教育／國安": 6,
+        "國民教育／國安": 7,
         "姊妹學校": 3,
         "閱讀推廣": 12,
         "非華語支援": 4,
-        "AI／人工智能": 11,
+        "AI／人工智能": 15,
+        "電子學習": 1,
         "自主學習": 5,
-        "英語／兩文三語": 1,
+        "英語／兩文三語": 2,
         "家長教育／家校": 1
       },
       "docs": [
@@ -1963,63 +1946,75 @@
         {
           "concern": "關注事項 一、善用數字教育驅動學與教，深化自主學習文化氛圍",
           "goal": "二、承傳中華優秀傳統，建立兼容並包的世界觀",
-          "strategies": "2026/27 年度學校周年計劃 4",
+          "strategies": "—",
           "evaluation": "—",
           "source_file": "2627年度學校周年計劃-20261110.pdf"
         },
         {
           "concern": "關注事項一：一、善用數字教育驅動學與教，深化自主學習文化氛圍",
-          "goal": "相關學習，提升學生的人工智",
-          "strategies": "人工智能/創科進階課程、比",
-          "evaluation": "學生能反思人工智能的使",
+          "goal": "善用數字教育優勢發展人工智能賦能教育 (Empowering Education)",
+          "strategies": "學校經費「智」啟學教撥款計劃香島創新教育基金",
+          "evaluation": "學生能反思人工智能的使用，避免過度依賴，逐步提升思考及解難能力。",
           "source_file": "2627年度學校周年計劃-20261110.pdf"
         },
         {
           "concern": "關注事項二、承傳中華優秀傳統，建立兼容並包的世界觀",
-          "goal": "助學生逐步培養正確的價值觀和態",
-          "strategies": "1) 透過「校本跨學科中華文化課程框",
-          "evaluation": "—",
+          "goal": "在不同學科中，引導學生學習「首要價值觀」，營造潛移默化的環境，幫助學生逐步培養正確的價值觀和態度。",
+          "strategies": "透過「校本跨學科中華文化課程框架」，學生在不同學習領域（KLA）的課程中，有系統地學習正確價值觀、傳統中華美德及國家安全教育議題。",
+          "evaluation": "學生活動反思:讚賞紙及優點紀錄 5.",
           "source_file": "2627年度學校周年計劃-20261110.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "1) 由外間機構舉辦的課堂以外的學習活動",
+          "text": "由外間機構舉辦的課堂以外的學習活動，如文化藝術活動、體育活動、戶外活動 2) 本地或境外比賽/活動的報名費、交通費、住宿費及比賽用品/服飾費用 3) 境外交流活動費用",
           "source_file": "202627優化校本學習活動支援計劃書-20261130.pdf"
         },
         {
-          "text": "2) 本地或境外比賽/活動的報名費、交通費",
+          "text": "擴闊學生課堂以外學習經驗的活動/比賽",
           "source_file": "202627優化校本學習活動支援計劃書-20261130.pdf"
+        },
+        {
+          "text": "2026/27 年度多元學習津貼計劃-其他課程",
+          "source_file": "202627多元學習津貼其他課程計劃書-20261130.pdf"
         },
         {
           "text": "校本抽離式課程 聘請導師為各科資優生提供額外補",
           "source_file": "202627多元學習津貼其他課程計劃書-20261130.pdf"
         },
         {
-          "text": "校本閱讀獎勵計劃:各級舉辦不同形式的活動和比賽，鼓勵學生閱讀及學習",
-          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+          "text": "校外支援課程支援資優學生報讀資優教育學院或由大專院校特別設計及開辦的課程",
+          "source_file": "202627多元學習津貼其他課程計劃書-20261130.pdf"
         },
         {
-          "text": "舉辦講座，邀請作家、專業人士分享，鼓勵學生閱讀不同類型的書籍，培養",
-          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+          "text": "組織更多走出課室的體驗學習活動，讓學生獲得更豐富的學習經歷，拓寬視野，提升學習動",
+          "source_file": "202627年度全方位學習津貼及姊妹學校交流計劃津貼計劃書-20261130.pdf"
         },
         {
-          "text": "資助學生參加/報讀與關讀相關的活動或課程費用",
-          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+          "text": "體驗學習活動能配合學習宗旨、課程目標和學",
+          "source_file": "202627年度全方位學習津貼及姊妹學校交流計劃津貼計劃書-20261130.pdf"
         },
         {
-          "text": "1) 透過「校本跨學科中華文化課程框",
-          "source_file": "2627年度學校周年計劃-20261110.pdf"
-        },
-        {
-          "text": "課程中，有系統地學習正確價值觀、傳",
-          "source_file": "2627年度學校周年計劃-20261110.pdf"
+          "text": "資助學生參與數字教育、人工智 能、STEAM 教育等進一步普及創科學習 120,000 教務處",
+          "source_file": "202627年度全方位學習津貼及姊妹學校交流計劃津貼計劃書-20261130.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "校本閱讀獎勵計劃:各級舉辦不同形式的活動和比賽，鼓勵學生閱讀及學習",
+          "text": "⚫ 購買實體書、電子書 $35,000 學生借閱數據收集教師及學生意見",
           "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+        },
+        {
+          "text": "閱讀推廣小組 ⚫ 購買雜誌及報紙 2 購買不同科目及類別的書，以支援學生學習 $17,000",
+          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+        },
+        {
+          "text": "各科組 3 校本閱讀獎勵計劃:各級舉辦不同形式的活動和比賽，鼓勵學生閱讀及學習活動數據及學生表現 ⚫ 購買獎勵計劃的書券及小禮物 $4,176",
+          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+        },
+        {
+          "text": "鼓勵學生運用人工智能工具，將創意與研究轉化為多元學習成果，並在校內外公開展示，與師生及社會各界交流，從中建立自信，追求卓越。",
+          "source_file": "2627年度學校周年計劃-20261110.pdf"
         }
       ],
       "grants": [
@@ -2039,7 +2034,7 @@
           "doc_type": "其他津貼計劃",
           "year": "2026-2027",
           "filename": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf",
-          "summary": "讀相關的活動或課程費用 總支出 $ 66,176"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "其他津貼計劃",
@@ -2102,7 +2097,6 @@
       ],
       "all_topics": {
         "STEAM／創科": 10,
-        "電子學習": 8,
         "自主學習": 6,
         "價值觀教育": 24,
         "國民教育／國安": 19,
@@ -2114,6 +2108,7 @@
         "生涯規劃": 94,
         "英語／兩文三語": 8,
         "AI／人工智能": 8,
+        "電子學習": 7,
         "家長教育／家校": 3,
         "非華語支援": 3
       },
@@ -2315,91 +2310,91 @@
         {
           "concern": "核心發展主題：生涯規劃",
           "goal": "文件高頻提及「生涯規劃」（共 94 次）",
-          "strategies": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
-          "evaluation": "$38,361.00 廣東懷集中學",
+          "strategies": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
+          "evaluation": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
           "concern": "核心發展主題：價值觀教育",
           "goal": "文件高頻提及「價值觀教育」（共 24 次）",
-          "strategies": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
-          "evaluation": "$38,361.00 廣東懷集中學",
+          "strategies": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
+          "evaluation": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
           "concern": "核心發展主題：姊妹學校",
           "goal": "文件高頻提及「姊妹學校」（共 20 次）",
-          "strategies": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
-          "evaluation": "$38,361.00 廣東懷集中學",
+          "strategies": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
+          "evaluation": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
+          "text": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "學校透過校本學生活動經歷統計系統，掌握學生參與活動的廣度及持續性",
+          "text": "新界聯校沙灘排球比賽 2026/3/30 豐富學生比賽經驗",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "本校期望善用津貼，將全方位學習與學科課程及學生成長需要結合",
+          "text": "活動結合課堂共學、文化體驗及實地走訪，讓學生從不同角度認識內地的學習與生活，達到拓闊視野的目的。",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "仁．情繫懷集」粵港姊妹學校交流團",
+          "text": "項目關注重點推行計劃時間成效評估實際支出",
           "source_file": "2025-2026「姊妹學校計劃津貼」運用報告.pdf"
         },
         {
-          "text": "選取合適的AI 培訓課程及比賽，推薦合適的學",
+          "text": "仁．情繫懷集」粵港姊妹學校交流團。",
+          "source_file": "2025-2026「姊妹學校計劃津貼」運用報告.pdf"
+        },
+        {
+          "text": "巫筆(AI 批改平台) 運用巫筆教學平台批改同學中文作文，同學可參",
           "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
         },
         {
-          "text": "舉辦AIOT 未來交通課程，讓學生運用感應器",
+          "text": "AI 培訓課程選取合適的AI 培訓課程及比賽，推薦合適的學",
           "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
         },
         {
           "text": "組織學生參與相關比賽，透過專題研習測試及改",
           "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
-        },
-        {
-          "text": "自學資源，因應階段成長需要制定課程主",
-          "source_file": "2026-2027「一筆過家長教育津貼」周年計劃.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "$38,361.00 廣東懷集中學",
+          "text": "80人) $41,000.00 E2 校內會議及討論完全達到 STEAM",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "$48,729.08 廣東懷集中學",
+          "text": "（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限） $0.00",
           "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "去年度餘額：$ 165,439.00",
-          "source_file": "2025-2026「姊妹學校計劃津貼」運用報告.pdf"
+          "text": "（註：全年總開支不應超過該學年「姊妹學校津貼」部分津貼額的5%） $0.00",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
         },
         {
-          "text": "去年度餘額 ：$ 500,000.00",
-          "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
-        },
-        {
-          "text": "本年度預計餘額：$ 177,808.84",
-          "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
-        },
-        {
-          "text": "去年度餘額 ：$ 30,784.09",
-          "source_file": "2026-2027「一筆過家長教育津貼」周年計劃.pdf"
-        },
-        {
-          "text": "本年度預計餘款：$ 784.09",
-          "source_file": "2026-2027「一筆過家長教育津貼」周年計劃.pdf"
-        },
-        {
-          "text": "去年度餘額 ：$ 38,470.78",
+          "text": "考試安排、文書及行政工作 $236,880",
           "source_file": "2026-2027「中學學習支援津貼」周年計劃.pdf"
+        },
+        {
+          "text": "應用學習課程分享會暨頒獎禮 2027年5月展示學生成果及家長",
+          "source_file": "2026-2027「全方位學習及姊妹學校津貼」周年計劃.pdf"
+        },
+        {
+          "text": "篇篇流螢網上閱讀計劃全年廣泛閱讀 F.1-F.3 (300人) $2,000.00 A2 智能發展 B2 校內會議及討論中國歷史",
+          "source_file": "2026-2027「全方位學習及姊妹學校津貼」周年計劃.pdf"
+        },
+        {
+          "text": "80人) $50,000.00 A7 數字數育、人工智",
+          "source_file": "2026-2027「全方位學習及姊妹學校津貼」周年計劃.pdf"
+        },
+        {
+          "text": "習活動黃天俊老師 $25,000.00",
+          "source_file": "2026-2027「多元學習津貼 ─ 其他課程：資優教育課程」周年計劃.pdf"
         }
       ],
       "grants": [
@@ -2413,19 +2408,19 @@
           "doc_type": "姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "2025-2026「姊妹學校計劃津貼」運用報告.pdf",
-          "summary": "不同 的學習素材，分享學習成果。 $165,439.00 總數 : $16"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "學校周年計劃",
           "year": "2026-2027",
           "filename": "2026-2027「一筆過家長教育津貼」周年計劃.pdf",
-          "summary": "籌：麥翠紋老師 去年度餘額 ：$ 30,784.09 本年度預計餘款：$ 784.09；瀏覽次數、練習 完成情況。 $30,000.00 總數： $ 30,000"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "學校周年計劃",
           "year": "2026-2027",
           "filename": "2026-2027「中學學習支援津貼」周年計劃.pdf",
-          "summary": "估報告，任教老師觀察 及學生問卷 $178,400 總數： $1,440,2；$178,400 總數： $1,440,280 去年度餘額 ：$ 38,470.；1,440,280 去年度餘額 ：$ 38,470.78 本年度預計撥款：$ 1,287"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "學校周年計劃",
@@ -2443,13 +2438,13 @@
           "doc_type": "學校周年計劃",
           "year": "2026-2027",
           "filename": "2026-2027「多元學習津貼 ─ 其他課程：資優教育課程」周年計劃.pdf",
-          "summary": "完成訓練課程 黃天俊老師 $8,000.00 總數；總數： $93,000.00 去年度餘額 ：$ 66,54；000.00 去年度餘額 ：$ 66,546.00 本年度預計撥款：$ 75,600"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "學校周年計劃",
           "year": "2026-2027",
           "filename": "2026-2027「學校發展津貼」周年計劃.pdf",
-          "summary": "表及工 作紀錄 黃志堅副 校長 $337,680.00 總數：$337,68；680.00 本年度預計撥款：$ 548,324.00 本年度預計餘款：$ 210,66"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         }
       ]
     },
@@ -2483,16 +2478,16 @@
           "count": 13
         },
         {
+          "topic": "電子學習",
+          "count": 8
+        },
+        {
           "topic": "全方位學習",
           "count": 8
         },
         {
           "topic": "AI／人工智能",
           "count": 7
-        },
-        {
-          "topic": "電子學習",
-          "count": 5
         },
         {
           "topic": "照顧學習多樣性",
@@ -2502,7 +2497,7 @@
       "all_topics": {
         "AI／人工智能": 7,
         "STEAM／創科": 13,
-        "電子學習": 5,
+        "電子學習": 8,
         "價值觀教育": 25,
         "國民教育／國安": 2,
         "精神健康／身心靈": 3,
@@ -2531,50 +2526,46 @@
         {
           "concern": "核心發展主題：價值觀教育",
           "goal": "文件高頻提及「價值觀教育」（共 25 次）",
-          "strategies": "A7 Digital Education, Artificial Intelligence and STEAM Education",
-          "evaluation": "Youth IT Ambassador Award",
+          "strategies": "中國文學舉辦校內及校外文學活動 TBC 擴闊學生文學視野，提升文學水平",
+          "evaluation": "year 提升中文書法水平 110 (S.1-S.5) $4,500.00 A4 Physical and Aesthetic Developmen B5 Observation OFL",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         },
         {
           "concern": "核心發展主題：英語／兩文三語",
           "goal": "文件高頻提及「英語／兩文三語」（共 25 次）",
-          "strategies": "A7 Digital Education, Artificial Intelligence and STEAM Education",
-          "evaluation": "Youth IT Ambassador Award",
+          "strategies": "中國文學舉辦校內及校外文學活動 TBC 擴闊學生文學視野，提升文學水平",
+          "evaluation": "year 提升中文書法水平 110 (S.1-S.5) $4,500.00 A4 Physical and Aesthetic Developmen B5 Observation OFL",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         },
         {
           "concern": "核心發展主題：姊妹學校",
           "goal": "文件高頻提及「姊妹學校」（共 21 次）",
-          "strategies": "A7 Digital Education, Artificial Intelligence and STEAM Education",
-          "evaluation": "Youth IT Ambassador Award",
+          "strategies": "中國文學舉辦校內及校外文學活動 TBC 擴闊學生文學視野，提升文學水平",
+          "evaluation": "year 提升中文書法水平 110 (S.1-S.5) $4,500.00 A4 Physical and Aesthetic Developmen B5 Observation OFL",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "A7 Digital Education, Artificial Intelligence and STEAM Education",
+          "text": "中國文學舉辦校內及校外文學活動 TBC 擴闊學生文學視野，提升文學水平",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         },
         {
-          "text": "based STEAM activity)",
+          "text": "ICT Equations with 3D model (Subjectbased STEAM activity)",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         },
         {
-          "text": "To promote STEAM",
+          "text": "Cultural Activity Unit 舉辦培訓班 / 添置 / 更換器材",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "Youth IT Ambassador Award",
+          "text": "year 提升中文書法水平 110 (S.1-S.5) $4,500.00 A4 Physical and Aesthetic Developmen B5 Observation OFL",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         },
         {
-          "text": "Consumable: $20,000",
-          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
-        },
-        {
-          "text": "Double Bass x 3 $40,000",
+          "text": "ICT Youth IT Ambassador Award (YITAA)",
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
         }
       ],
@@ -2606,51 +2597,51 @@
       "top_topics": [
         {
           "topic": "生涯規劃",
-          "count": 220
+          "count": 234
         },
         {
           "topic": "可持續發展／環保",
-          "count": 90
+          "count": 105
         },
         {
           "topic": "閱讀推廣",
-          "count": 87
+          "count": 88
         },
         {
           "topic": "全方位學習",
-          "count": 66
+          "count": 67
         },
         {
           "topic": "價值觀教育",
-          "count": 51
+          "count": 52
         },
         {
           "topic": "國民教育／國安",
-          "count": 41
+          "count": 43
         },
         {
           "topic": "姊妹學校",
           "count": 33
         },
         {
-          "topic": "精神健康／身心靈",
-          "count": 14
+          "topic": "AI／人工智能",
+          "count": 17
         }
       ],
       "all_topics": {
-        "AI／人工智能": 11,
+        "AI／人工智能": 17,
         "STEAM／創科": 6,
         "電子學習": 6,
-        "自主學習": 6,
-        "價值觀教育": 51,
-        "國民教育／國安": 41,
-        "精神健康／身心靈": 14,
-        "全方位學習": 66,
+        "自主學習": 7,
+        "價值觀教育": 52,
+        "國民教育／國安": 43,
+        "精神健康／身心靈": 15,
+        "全方位學習": 67,
         "姊妹學校": 33,
-        "閱讀推廣": 87,
-        "生涯規劃": 220,
-        "英語／兩文三語": 10,
-        "可持續發展／環保": 90,
+        "閱讀推廣": 88,
+        "生涯規劃": 234,
+        "英語／兩文三語": 11,
+        "可持續發展／環保": 105,
         "家長教育／家校": 14
       },
       "docs": [
@@ -2730,106 +2721,113 @@
       "concerns": [
         {
           "concern": "關注事項一 提升學風，加強學習效能感",
-          "goal": "目標I：塑造並加強閱讀文化",
-          "strategies": " 學校本年度積極透過不同策略，加強校內閱讀氛圍",
-          "evaluation": " 持份者問卷顯示，約有六成半學生表示「只有在必要時才讀」",
+          "goal": "學校本年度積極透過不同策略，加強校內閱讀氛圍。",
+          "strategies": "各科組透過「閱讀萬花筒」推行至少一項科本閱讀活動，深化",
+          "evaluation": "持份者問卷顯示，約有六成半學生表示「只有在必要時才讀」",
           "source_file": "2025-2026 學校周年報告.pdf"
         },
         {
           "concern": "關注事項二 願景：榮神益人",
-          "goal": "目標I：建立成長思維，提升學生自信",
-          "strategies": " 推動成長思維與失敗教育：學生輔導組落實推行成長思維活",
-          "evaluation": "升至1 0 0 以上，可見正向思維教育上的成效",
+          "goal": "目標I：建立成長思維，提升學生自信。",
+          "strategies": "推動成長思維與失敗教育：學生輔導組落實推行成長思維活",
+          "evaluation": "A P A S O 數據顯示，學生對情緒（無負面情緒）的Q 值大幅提升至1 0 0 以上，可見正向思維教育上的成效。",
           "source_file": "2025-2026 學校周年報告.pdf"
         },
         {
-          "concern": "關注事項三(構建可持續發展的校園)",
-          "goal": "目標：加強校園環保氛圍(SDG 7、12、13)，包括教育、行動、措施及設施",
-          "strategies": "及環境保護署舉辦之「工作影子計劃」，透過職場體驗實踐，引導學生深入認識",
-          "evaluation": "大部分團員表現優異，成功考取環境及生態局綠色校園環保大使「基礎環保章」",
-          "source_file": "2025-2026 學校周年報告.pdf"
-        },
-        {
-          "concern": "關注事項二 :校風及學生支援範疇",
-          "goal": "—",
-          "strategies": "—",
+          "concern": "關注事項二 願景：榮神益人目標II：培育QMERS 僕人領袖的素質。",
+          "goal": "這些活動有效帶動A P A S O 數據上升，例如學生在工作體驗、職業資訊、教育期望等生涯規劃範疇的Q 值明顯比往年分數有所提升。",
+          "strategies": "本校學生亦積極參與校外嘉許計劃，共4 位同學於西貢區傑出學生選舉中獲嘉許，展現本校在僕人領袖的培訓成效得到學界的肯定。",
           "evaluation": "—",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "concern": "關注事項三(構建可持續發展的校園) 目標：加強校園環保氛圍(SDG 7、12、13)，包括教育、行動、措施及設施。",
+          "goal": "透過成立「校園可持續發展大使」領袖梯隊，培育學生策劃及推廣環保教育活動的能",
+          "strategies": "本學年跨組別與生涯規劃組緊密合作，推薦學生參與由環境及生態局（環境科）及環境保護署舉辦之「工作影子計劃」，透過職場體驗實踐，引導學生深入認識",
+          "evaluation": "大部分團員表現優異，成功考取環境及生態局綠色校園環保大使「基礎環保章」。",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "concern": "關注事項二 :校風及學生支援範疇關注事項二願景：榮神益人目標： 1) 建立成長思維，提升學生自信。 2) 培育QMERS僕人領袖的素質。備註︰上一周期的「愛慕德，信義人(仁)",
+          "goal": "「愛慕德‧信義人 (仁)」的六年框架：本年建立慕德人「仁」的特質：發自內心的惻隱和憐憫之心",
+          "strategies": "」的六年框架及「凝聚、關愛、展才」的策略會恆常化推行。",
+          "evaluation": "定思維 b) 從過程中反思 c) 從錯誤/失敗中學習 d) 樂於接受意見 e) 勇於面對挑戰",
           "source_file": "2026-2027 學校周年計劃.pdf"
         },
         {
-          "concern": "關注事項三 :行政領導與資源管理範疇",
-          "goal": "—",
-          "strategies": "—",
-          "evaluation": "—",
+          "concern": "關注事項三願景：構建可持續發展的校園目標： 1) 加強校園環保氛圍 (*SDG 7、12、13) ，包括 1.1 教育 1.2 行動與措施 1.3 設施 2) 深化教師專",
+          "goal": "業學習社群的實踐 (*SDG 4) * SDG： 聯合國Sustainable Developmental Goal (永續發展目標) (SDG 7) 可負擔潔淨能源 (SDG 12) 責任消費及生產 (SDG 13) 氣候行動 (SDG 4) 優質教育",
+          "strategies": "協助策劃及推廣校園環保教育活動，領導環保領袖生，支援各班的環保措施。",
+          "evaluation": "科本或全校可持續發展教育活動 1.4 繼續參與可持續發展相關的活動，如舉辦劇場或實地考察等教育活動 1.5 統計全校各年級及科目有關減碳、節能、環保、可持續發展等相關課程，評估學校在正規課程中有關可持續發展知識、技能、態度與價值觀的培育成效。",
           "source_file": "2026-2027 學校周年計劃.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "透過參觀民用航空雷達設施，增強學生對科學及AI方面生涯規",
+          "text": "休整日透過班會策劃或學校規劃的活動，讓學生締造共同經歷。",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
         },
         {
-          "text": "2. 讓同學能夠透過實地考察活動，學習收集及分析數據的技",
+          "text": "班會職員訓練透過工作坊教授中一及中二級班會領袖統籌活動。",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
         },
         {
-          "text": "1. 透過職業體驗活動，加強學生對自己及職業的了解和認識",
+          "text": "科學探知參觀民用航空雷達設施，透過和專家對談了解颱風的追蹤和科學數據分析。",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
         },
         {
-          "text": "透過班會策劃或學校規劃的活動，讓學生締造共同經歷",
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁。",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
         },
         {
-          "text": "透過工作坊教授中一及中二級班會領袖統籌活動",
+          "text": "透過參觀民用航空雷達設施，增強學生對科學及AI方面生涯規劃的體驗",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
         },
         {
-          "text": "參觀民用航空雷達設施，透過和專家對談了解颱風的追蹤和",
+          "text": "高中二地理考察營透過實地考察活動，提升同學對地理科的興趣及學習把書本知識應用於日常生活中。",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
         },
         {
-          "text": " 學校本年度積極透過不同策略，加強校內閱讀氛圍",
+          "text": "學校本年度積極透過不同策略，加強校內閱讀氛圍。",
           "source_file": "2025-2026 學校周年報告.pdf"
         },
         {
-          "text": " 各科組透過「閱讀萬花筒」推行至少一項科本閱讀活動，深化",
+          "text": "同學可以透過 Q R c o d e 、實體版本及學校網頁閱讀刊物。",
           "source_file": "2025-2026 學校周年報告.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "共建和諧社區服務計劃有高達 93.3% 的學生能體會「關懷他人‧不計回報」的精神",
+          "text": "674人 41人 3人 0 $13,272.40 B1 問卷調查 B5 觀察完全達到班組經營組(MV)",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
         },
         {
-          "text": "活動成效顯著，學生對交流活動的滿意度及學習目的達成度均高達 90%",
+          "text": "建立正面的人際關係中四 133人 8人 2人 0 $46,167.10 B1 問卷調查完全達到班組經營組(WWT)",
           "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
         },
         {
-          "text": "操行考量、提早關注學習表現欠佳學生、提供適切獎勵肯定學",
+          "text": "256人 2人 1人 0 $0.00 B5 觀察運用其他津貼完全達到體育科(SWH)",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
+        },
+        {
+          "text": "675人 41人 3人 0 $20,000.00 A1 價值觀教育 B1 問卷調查 B5 觀察班組經營組(CWK2)",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
+        },
+        {
+          "text": "建立正面的人際關係中四 134人 8人 2人 0 $60,000.00 A1 價值觀教育 A9 其他人際關係 B1 問卷調查班組經營組(CWK2)",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
+        },
+        {
+          "text": "257人 2人 1人 0 $16,000.00 A4 體藝發展 B5 觀察體育科(SWH)",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
+        },
+        {
+          "text": "操行考量、提早關注學習表現欠佳學生、提供適切獎勵肯定學生表現，以及探討更多專業交流以提升課業設計質素等措施，提高學生改善自身學習習慣的動機。",
           "source_file": "2025-2026 學校周年報告.pdf"
         },
         {
-          "text": "大部分團員表現優異，成功考取環境及生態局綠色校園環保大使「基礎環保章」",
+          "text": "大部分團員表現優異，成功考取環境及生態局綠色校園環保大使「基礎環保章」。",
           "source_file": "2025-2026 學校周年報告.pdf"
-        },
-        {
-          "text": "態局「可持續發展社區項目獎」，足證推廣工作的深度與影響力",
-          "source_file": "2025-2026 學校周年報告.pdf"
-        },
-        {
-          "text": "1.7 透過舉辦書中尋寶計劃，每月閱讀之星獎勵計",
-          "source_file": "2026-2027 學校周年計劃.pdf"
-        },
-        {
-          "text": "2.3 運用家課繳交數據，給予獎勵及榮譽肯定交齊",
-          "source_file": "2026-2027 學校周年計劃.pdf"
-        },
-        {
-          "text": "鞏固初中筆記文化，透過獎勵與明確指引",
-          "source_file": "2026-2027 學校周年計劃.pdf"
         }
       ],
       "grants": [
@@ -2837,7 +2835,7 @@
           "doc_type": "全方位學習及姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "2025-2026 全方位學習及姊妹學校津貼報告.pdf",
-          "summary": "LHW2) $405,864.00 $1,262,074.27 （整體而言，學校如何善用本津貼為學"
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
         },
         {
           "doc_type": "全方位學習及姊妹學校津貼計劃",
@@ -2875,36 +2873,36 @@
         },
         {
           "topic": "精神健康／身心靈",
-          "count": 18
+          "count": 19
         },
         {
           "topic": "全方位學習",
           "count": 17
         },
         {
-          "topic": "生涯規劃",
-          "count": 5
+          "topic": "AI／人工智能",
+          "count": 11
         },
         {
-          "topic": "STEAM／創科",
-          "count": 3
+          "topic": "生涯規劃",
+          "count": 7
         },
         {
           "topic": "自主學習",
-          "count": 3
+          "count": 4
         }
       ],
       "all_topics": {
-        "AI／人工智能": 1,
+        "AI／人工智能": 11,
         "STEAM／創科": 3,
-        "自主學習": 3,
+        "電子學習": 2,
+        "自主學習": 4,
         "價值觀教育": 23,
         "國民教育／國安": 28,
-        "精神健康／身心靈": 18,
+        "精神健康／身心靈": 19,
         "全方位學習": 17,
         "姊妹學校": 31,
-        "生涯規劃": 5,
-        "電子學習": 1
+        "生涯規劃": 7
       },
       "docs": [
         {
@@ -2936,70 +2934,58 @@
         {
           "concern": "核心發展主題：姊妹學校",
           "goal": "文件高頻提及「姊妹學校」（共 31 次）",
-          "strategies": "A7 數字數育、人工智能、STEAM教育",
-          "evaluation": "$40,000.00 柳州市民族高中",
+          "strategies": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁。",
+          "evaluation": "$0.00 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
         },
         {
           "concern": "核心發展主題：國民教育／國安",
           "goal": "文件高頻提及「國民教育／國安」（共 28 次）",
-          "strategies": "A7 數字數育、人工智能、STEAM教育",
-          "evaluation": "$40,000.00 柳州市民族高中",
+          "strategies": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁。",
+          "evaluation": "$0.00 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
         },
         {
           "concern": "核心發展主題：價值觀教育",
           "goal": "文件高頻提及「價值觀教育」（共 23 次）",
-          "strategies": "A7 數字數育、人工智能、STEAM教育",
-          "evaluation": "$40,000.00 柳州市民族高中",
+          "strategies": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁。",
+          "evaluation": "$0.00 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "A7 數字數育、人工智能、STEAM教育",
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁。",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
         },
         {
-          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁",
+          "text": "活動類別： A1 價值觀教育 A2 智能發展 A3 社會服務 A4 體藝發展 A5 與工作有關的經驗 A6 愛國主義教育 A7 數字數育、人工智能、STEAM教育 A8 學生精神健康 A9 其他 （請於L欄註明詳情）評估方法： B1 問卷調查 B2 校內會議及討論 B3 校內專業分享 B4 面談、訪問 B5 觀察 B6 書面報告及記錄 B7 其他 （請於N欄註明詳情）",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
         },
         {
-          "text": "第2項：整體評估及反思運用津貼籌辦／參與全方位學習活動的成效（請整體評估津貼的運用成效，並思考如何進一步善用津貼，不必深究每項活動的推行情況）",
+          "text": "A1 價值觀教育 A2 智能發展 A4 體藝發展 A5 與工作有關的經驗 A6 愛國主義教育 A7 數字數育、人工智能、STEAM教育",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "text": "透過推動中華文化，提升學生文化修養及身份認同",
           "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
         },
         {
-          "text": "宗旨？如何支援學生參與配合課程的全方位學習活動？）",
+          "text": "參與不同學科活動及比賽，鞏固學生學習成效，擴闊學生視野。",
           "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
         },
         {
-          "text": "（整體而言，學校如何善用本津貼為學生安排適切的全方位學習活動？學生在參與全方位學習",
+          "text": "透過規律運動強化學生體能與心理健康，培養合作精神與堅毅品格。",
           "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "$40,000.00 柳州市民族高中",
-          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
-        },
-        {
-          "text": "$80,000.00 柳州市第六中學",
-          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
-        },
-        {
-          "text": "$10,000.00 柳州市第六中學",
-          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
-        },
-        {
-          "text": "$78,259.40 柳州市民族高中",
+          "text": "$0.00 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）",
           "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
         },
         {
-          "text": "$86,036.75 柳州市民族高中、柳州",
-          "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
-        },
-        {
-          "text": "$30,071.00 蕭山區南陽初級中學",
+          "text": "與內地姊妹學校在香港進行交流活動時的餐飲招待開支（註：全年總開支不應超過該學年「姊妹學校津貼」部分津貼額的5%） $4,163.40",
           "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
         }
       ],
@@ -3014,7 +3000,7 @@
           "doc_type": "全方位學習及姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf",
-          "summary": "「姊妹學校津貼」部分津貼額的5%） $4,163.40 $0.00 校長及教師因履行職務關"
+          "summary": "與內地姊妹學校在香港進行交流活動時的餐飲招待開支（註：全年總開支不應超過該學年「姊妹學校津貼」部分津貼額的5%） $4,163.40"
         }
       ]
     },
@@ -3039,15 +3025,15 @@
         },
         {
           "topic": "國民教育／國安",
-          "count": 121
+          "count": 140
         },
         {
           "topic": "閱讀推廣",
-          "count": 92
+          "count": 98
         },
         {
           "topic": "電子學習",
-          "count": 44
+          "count": 49
         },
         {
           "topic": "AI／人工智能",
@@ -3059,29 +3045,29 @@
         },
         {
           "topic": "姊妹學校",
-          "count": 36
+          "count": 37
         },
         {
           "topic": "全方位學習",
-          "count": 31
+          "count": 29
         }
       ],
       "all_topics": {
         "AI／人工智能": 41,
         "STEAM／創科": 23,
-        "電子學習": 44,
+        "電子學習": 49,
         "自主學習": 4,
-        "價值觀教育": 25,
+        "價值觀教育": 26,
         "精神健康／身心靈": 28,
-        "全方位學習": 31,
-        "姊妹學校": 36,
-        "閱讀推廣": 92,
+        "全方位學習": 29,
+        "姊妹學校": 37,
+        "閱讀推廣": 98,
         "照顧學習多樣性": 27,
         "生涯規劃": 41,
         "英語／兩文三語": 189,
         "可持續發展／環保": 10,
-        "家長教育／家校": 19,
-        "國民教育／國安": 121
+        "家長教育／家校": 21,
+        "國民教育／國安": 140
       },
       "docs": [
         {
@@ -3111,69 +3097,53 @@
       ],
       "concerns": [
         {
-          "concern": "Major Concern 1: Empowering students to be future-ready learners with the skills, knowledg…",
-          "goal": "Sustainable Development Goals and",
-          "strategies": "Strategies / Tasks",
-          "evaluation": "Feedback and follow-up actions from the previous school year",
+          "concern": "Major Concern 1: Empowering students to be future-ready learners with the skills, knowledge and m",
+          "goal": "However, to achieve significant progress in problem-solving skills, more time and targeted instructional design are required.",
+          "strategies": "Diverse learning activities have been implemented across all subjects, which resulted in improved collaboration and communication skills among students.",
+          "evaluation": "—",
           "source_file": "Annual_School_Plan_2627.pdf"
         },
         {
-          "concern": "Major Concern 2: Developing students into future-ready leaders through a supportive, innov…",
-          "goal": " Robust progress has been made towards developing students into future-ready leaders, underpinned by high student satisfaction in mental health, lead…",
-          "strategies": "life planning initiatives. The school successfully enhanced campus well-being through the 4Rs framework, dedicated class teacher periods, and well-rec…",
-          "evaluation": "Feedback and follow-up actions from the previous school year",
+          "concern": "Major Concern 2: Developing students into future-ready leaders through a supportive, innovative a",
+          "goal": "The school successfully enhanced campus well-being through the 4Rs framework, dedicated class teacher periods, and well-received events such as Mental Health Day and “CDG Sport For All Days”.",
+          "strategies": "Global awareness was further broadened through exchange tours and the successful delivery of diverse career exploration experiences.",
+          "evaluation": "—",
           "source_file": "Annual_School_Plan_2627.pdf"
         }
       ],
       "strategies": [
         {
-          "text": " While AI technology has been integrated into our classrooms, teachers have noted that its misuse can compromise original thought and erode language…",
+          "text": "While AI technology has been integrated into our classrooms, teachers have noted that its misuse can compromise original thought and erode language skills.",
           "source_file": "Annual_School_Plan_2627.pdf"
         },
         {
-          "text": "safeguard academic integrity and minimise digital distractions, the school will implement stricter subject-specific guidelines for iPad and AI usage.",
-          "source_file": "Annual_School_Plan_2627.pdf"
-        },
-        {
-          "text": "1.3.1 Adopt the “AI+ Curriculum”",
-          "source_file": "Annual_School_Plan_2627.pdf"
-        },
-        {
-          "text": "intelligence (AI) integration.",
+          "text": "Through immersive, project-based learning in STEAM, Humanities, Languages, and the Arts, students bridged theory and practice by engaging in real-world scenarios.",
           "source_file": "Annual_School_Report_2526.pdf"
         },
         {
-          "text": "Through immersive, project-based learning in STEAM, Humanities, Languages, and the Arts",
+          "text": "In Science and Mathematics, students built practical setups like DIY distillation projects, produced digestive system videos, participated in STEAM projects, measured real-time MTR acceleration, and designed energy-saving solutions for shopping malls.",
           "source_file": "Annual_School_Report_2526.pdf"
         },
         {
-          "text": "system videos, participated in STEAM projects, measured real-time MTR acceleration, and",
+          "text": "A morning assembly on deepfakes effectively raised student awareness regarding digital self-protection, fake media, and the ethical implications of AI misuse, helping them navigate modern online threats.",
           "source_file": "Annual_School_Report_2526.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "and mindsets to thrive in future challenges",
+          "text": "Coping with (a) To help less able To employ tutors to - Students to be given Sep 26– Salaries: $53,900 - Students’ - Performance Dept.",
           "source_file": "Annual_School_Plan_2627.pdf"
         },
         {
-          "text": "Empowering students to be future-ready learners with the skills, knowledge and mindsets to thrive in future challenges",
-          "source_file": "Annual_School_Plan_2627.pdf"
-        },
-        {
-          "text": "c) Promote a Growth Mindset through morning",
-          "source_file": "Annual_School_Plan_2627.pdf"
-        },
-        {
-          "text": "students to be future-ready learners with the skills, knowledge, and mindsets to thrive in future",
+          "text": "Through this scheme, staff members donated small gifts to exchange for tokens, which they then awarded to students needing care, encouragement, or recognition both inside and outside the classroom.",
           "source_file": "Annual_School_Report_2526.pdf"
         },
         {
-          "text": "mindsets to thrive in future challenges",
+          "text": "The event commenced with joint teacherstudent eye exercises and inspiring sharing sessions from Chinese Olympic champions Qin Lizi (秦力子) and Hu Dandan (胡丹丹), who demonstrated Sanda self-defense techniques and ignited immense enthusiasm across the school.",
           "source_file": "Annual_School_Report_2526.pdf"
         },
         {
-          "text": "with peers for DSE preparation; and Mathematics, Biology, and History utilised routine peer",
+          "text": "The Alumni Association set up a social service scholarship, finalising and launching the application procedures and guidelines in May.",
           "source_file": "Annual_School_Report_2526.pdf"
         }
       ],
@@ -3207,19 +3177,19 @@
         },
         {
           "topic": "生涯規劃",
-          "count": 61
+          "count": 62
         },
         {
           "topic": "國民教育／國安",
-          "count": 48
+          "count": 49
+        },
+        {
+          "topic": "電子學習",
+          "count": 39
         },
         {
           "topic": "姊妹學校",
           "count": 39
-        },
-        {
-          "topic": "電子學習",
-          "count": 37
         },
         {
           "topic": "照顧學習多樣性",
@@ -3227,19 +3197,19 @@
         },
         {
           "topic": "AI／人工智能",
-          "count": 28
+          "count": 27
         }
       ],
       "all_topics": {
-        "電子學習": 37,
+        "電子學習": 39,
         "姊妹學校": 39,
-        "生涯規劃": 61,
+        "生涯規劃": 62,
         "家長教育／家校": 10,
-        "國民教育／國安": 48,
+        "國民教育／國安": 49,
         "全方位學習": 16,
-        "AI／人工智能": 28,
+        "AI／人工智能": 27,
         "價值觀教育": 15,
-        "精神健康／身心靈": 23,
+        "精神健康／身心靈": 25,
         "STEAM／創科": 21,
         "閱讀推廣": 91,
         "照顧學習多樣性": 35,
@@ -3336,18 +3306,25 @@
       ],
       "concerns": [
         {
-          "concern": "Major Concern 1: Refining the through-train curriculum of the three key learning",
-          "goal": "To optimise progressive targets on knowledge framework and generic skills at different",
-          "strategies": "—",
-          "evaluation": "—",
-          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
+          "concern": "核心發展主題：英語／兩文三語",
+          "goal": "文件高頻提及「英語／兩文三語」（共 208 次）",
+          "strategies": "本校曾舉辦的姊妹學校活動所涵蓋層面及有關資料如下",
+          "evaluation": "N1 到訪內地姊妹學校作交流的費用 HK$ 85,107.88",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
         },
         {
-          "concern": "Major Concern 2: Fostering an environment for students to become moral and healthy",
-          "goal": "To cultivate students a sense of nationhood, national identity and affection for the nation",
-          "strategies": "strategic, whole-school alignment under the active governance of senior management. The",
-          "evaluation": "In direct alignment with the 2024–25 academic review, the school translated previous evaluations",
-          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
+          "concern": "核心發展主題：閱讀推廣",
+          "goal": "文件高頻提及「閱讀推廣」（共 91 次）",
+          "strategies": "本校曾舉辦的姊妹學校活動所涵蓋層面及有關資料如下",
+          "evaluation": "N1 到訪內地姊妹學校作交流的費用 HK$ 85,107.88",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "concern": "核心發展主題：生涯規劃",
+          "goal": "文件高頻提及「生涯規劃」（共 62 次）",
+          "strategies": "本校曾舉辦的姊妹學校活動所涵蓋層面及有關資料如下",
+          "evaluation": "N1 到訪內地姊妹學校作交流的費用 HK$ 85,107.88",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
         }
       ],
       "strategies": [
@@ -3356,27 +3333,27 @@
           "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
         },
         {
-          "text": "甲. 管理層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "text": "管理層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
           "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
         },
         {
-          "text": "乙. 教師層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "text": "教師層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
           "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
         },
         {
-          "text": "丙. 學生層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "text": "D3 示範課/同題異構 E3 建立學習社群/推行教研",
           "source_file": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf"
         },
         {
-          "text": "丁. 家長層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "text": "D5 專題研討/工作坊/座談會 E5 提升教學成效",
           "source_file": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf"
         },
         {
-          "text": "有關交流活動的時間安排 [如適用，請註明]",
+          "text": "學生層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
           "source_file": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf"
         },
         {
-          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用報告上載至學校網頁",
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用報告上載至學校網頁。",
           "source_file": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf"
         },
         {
@@ -3386,20 +3363,36 @@
       ],
       "highlights": [
         {
-          "text": "These reforms were reflected in exceptionally strong academic outcomes, including record IBDP and HKDSE performance and a continued",
+          "text": "N1 到訪內地姊妹學校作交流的費用 HK$ 85,107.88",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "N3 姊妹學校活動行政助理的薪金 (註:不可超過學年津貼額的20%) HK$ 33,087.80",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "N1 到訪內地姊妹學校作交流的費用 HK$ 53,556.90",
+          "source_file": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf"
+        },
+        {
+          "text": "$2,566.67 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）",
+          "source_file": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "與內地姊妹學校在香港進行交流活動時的餐飲招待開支（註：全年總開支不應超過該學年「姊妹學校津貼」部分津貼額的5%） $0.00",
+          "source_file": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "人) $100,000.00 園嶺教育集團園嶺小學 A6 愛國主義教育 B1/B4/B5",
+          "source_file": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第一校舍.pdf"
+        },
+        {
+          "text": "人) $80,000.00 園嶺教育集團園嶺外 A6 愛國主義教育 B1/B4/B5",
+          "source_file": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第二校舍.pdf"
+        },
+        {
+          "text": "These reforms were reflected in exceptionally strong academic outcomes, including record IBDP and HKDSE performance and a continued upward trend in university admissions.",
           "source_file": "Logos Academy Annual School Plan 2026-2027.pdf"
-        },
-        {
-          "text": "5.4 Highlights of Non-academic Awards obtained by students of Logos Academy in 2025-2026",
-          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
-        },
-        {
-          "text": "themselves strongly to professional development and have an international mindset.",
-          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
-        },
-        {
-          "text": "Education (HKDSE) and International Baccalaureate Diploma Programme (IBDP) curricula. In the",
-          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
         }
       ],
       "grants": [
@@ -3407,19 +3400,19 @@
           "doc_type": "姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf",
-          "summary": "註:不可超過學年津貼額的20%) HK$ 33,087.80 N4  視像交流設備及其他；K$ N9  學年總開支 HK$ 118,195.68 N10  沒有任何開支"
+          "summary": "N3 姊妹學校活動行政助理的薪金 (註:不可超過學年津貼額的20%) HK$ 33,087.80"
         },
         {
           "doc_type": "姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf",
-          "summary": "註:不可超過學年津貼額的20%) HK$ 33,087.80 N4  視像交流設備及其他；K$ N9  學年總開支 HK$ 86,644.70 N10  沒有任何開支"
+          "summary": "N3 姊妹學校活動行政助理的薪金 (註:不可超過學年津貼額的20%) HK$ 33,087.80"
         },
         {
           "doc_type": "全方位學習及姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf",
-          "summary": "貼」部分津貼額的5%） $0.00 $2,566.67 校長及教師因履行職務關係而在內地參"
+          "summary": "$2,566.67 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）"
         },
         {
           "doc_type": "全方位學習及姊妹學校津貼計劃",
@@ -3452,27 +3445,27 @@
       "top_topics": [
         {
           "topic": "國民教育／國安",
-          "count": 205
+          "count": 209
         },
         {
           "topic": "價值觀教育",
-          "count": 133
+          "count": 140
         },
         {
           "topic": "生涯規劃",
-          "count": 92
+          "count": 95
+        },
+        {
+          "topic": "電子學習",
+          "count": 93
         },
         {
           "topic": "閱讀推廣",
           "count": 89
         },
         {
-          "topic": "電子學習",
-          "count": 88
-        },
-        {
           "topic": "全方位學習",
-          "count": 63
+          "count": 71
         },
         {
           "topic": "英語／兩文三語",
@@ -3480,26 +3473,26 @@
         },
         {
           "topic": "精神健康／身心靈",
-          "count": 49
+          "count": 54
         }
       ],
       "all_topics": {
-        "AI／人工智能": 33,
+        "AI／人工智能": 34,
         "STEAM／創科": 38,
-        "電子學習": 88,
+        "電子學習": 93,
         "自主學習": 8,
-        "價值觀教育": 133,
-        "國民教育／國安": 205,
-        "精神健康／身心靈": 49,
-        "全方位學習": 63,
+        "價值觀教育": 140,
+        "國民教育／國安": 209,
+        "精神健康／身心靈": 54,
+        "全方位學習": 71,
         "姊妹學校": 31,
         "閱讀推廣": 89,
-        "照顧學習多樣性": 36,
-        "生涯規劃": 92,
+        "照顧學習多樣性": 37,
+        "生涯規劃": 95,
         "英語／兩文三語": 55,
         "非華語支援": 40,
         "家長教育／家校": 12,
-        "可持續發展／環保": 5
+        "可持續發展／環保": 6
       },
       "docs": [
         {
@@ -3529,79 +3522,79 @@
       ],
       "concerns": [
         {
-          "concern": "關注事項1： 讓學生展現「懂尊重、具責任、能堅毅、善",
-          "goal": "抗逆」的優良素質，成為身心康健的青年",
-          "strategies": "—",
+          "concern": "關注事項3：加強STEAM 教育發展，優化課程及活動",
+          "goal": "備的全人教育，使學生在德、智、體、群、美各方面都得到全面發展。",
+          "strategies": "宗旨，推行「道化教育」，並以「明道立德」為校訓，透過品德和學業兼",
           "evaluation": "—",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         },
         {
-          "concern": "關注事項2： 深化電子學習，提升資訊素養，培養學生成",
-          "goal": "—",
-          "strategies": "—",
-          "evaluation": "—",
+          "concern": "關注事項 1：讓學生展現「懂尊重、具責任、能堅毅、善抗逆」的優良素質，成為身",
+          "goal": "及HEART 推行HEART 教育的方法及目的。",
+          "strategies": "另外，各科於課程內加入「服務學習」，令學生明白學科學習的意義，提升學習",
+          "evaluation": "各組別活動，同工在筆記及工作紙加入反思的學習元素，於課堂及活動令學生習",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         },
         {
-          "concern": "關注事項3： 培育學生成為珍視中華文化、尊重多元社會",
-          "goal": "「學校發展津貼」評估報告",
-          "strategies": "新高中課程（高中一至高中三）",
-          "evaluation": "—",
+          "concern": "關注事項2：深化電子學習，提升資訊素養，培養學生成為積極進取的學習者。",
+          "goal": "加強推動電子學習打下良好的基礎。",
+          "strategies": "為中一至中四級學生推行BYOD 計劃，四級學生每天須攜帶iPad 上課。",
+          "evaluation": "本校推動科組利用不同數據回饋學與教，在學校內的評估上，本校推動各學科利",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         },
         {
-          "concern": "關注事項1：培育學生具備堅毅、責任感、尊重他人及抗",
-          "goal": "—",
-          "strategies": "—",
-          "evaluation": "—",
+          "concern": "關注事項 3：培育學生成為珍視中華文化、尊重多元社會及具備世界視野的良好公民。",
+          "goal": "本學年為全體教師安排不同培訓和交流講座，提升同事對中華文化和國情的認",
+          "strategies": "新資訊、教師發展日進行中華文化教材設計工作坊。",
+          "evaluation": "和國情的認識，而每次公民教育課後也有老師帶領學生進行反思練習。",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "「多元學習津貼 (其他課程 : 資優教育課程)」計劃",
-          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
-        },
-        {
           "text": "推行「道化教育」，並以「明道立德」為校訓，透過品德和學業兼備的全人教育",
           "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
         },
         {
-          "text": "培養學生客觀理性的思維能力，透過公民及社會教育認識個人、社會及國",
+          "text": "培養學生客觀理性的思維能力，透過公民及社會教育認識個人、社會及國家的關係，養成循規守法，尊重包容的態度，維護社會及國家的安全。",
           "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
         },
         {
-          "text": "「多元學習津貼 (其他課程 : 資優教育課程 )」報告",
+          "text": "透過提供學生各種參與學校活動的機會，培育他們良好的人際關係。",
+          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "text": "新高中課程（高中一至高中三） 37 3.",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "text": "測考調適及特別考試安排 55 3.",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         },
         {
           "text": "關注事項2： 透過電子學習及閱讀，強化學生學習動機",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
-        },
-        {
-          "text": "關注事項3：加強STEAM 教育發展，優化課程及活動",
-          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "1.8.3 舉辦「好人好事」獎勵，早會表揚學生的正面行為",
+          "text": "優化評估及獎懲機制 1.8.1 加強對盡責守規學生的表揚，從而建立正面的校園文化。",
           "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
         },
         {
-          "text": "1.8.1 優化「做得好」全校性電子獎勵計劃，例如：善用統",
+          "text": "優化「做得好」全校性電子獎勵計劃，例如：善用統計數據，發佈學生不同範疇的成長表現，鼓勵學生實踐良好行為及改過遷善。",
           "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
         },
         {
-          "text": "2.1.4 安排在「電子學習」或「資訊素養」表現優異的教師",
+          "text": "全校80%學生獲發Well Done Fun 師生積極參與獎勵計劃 持份者問卷平均分為3.1或以上",
           "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
         },
         {
-          "text": "香港中學文憑試(HKDSE)成績",
+          "text": "香港中學文憑試(HKDSE)成績 66 2.",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         },
         {
-          "text": "文作為第二語言科榮獲行政長官卓越教學獎─中國語文教育的",
+          "text": "校外活動中獲得的獎項 67-73",
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
         },
         {
@@ -3629,27 +3622,27 @@
       "top_topics": [
         {
           "topic": "閱讀推廣",
-          "count": 86
+          "count": 89
         },
         {
           "topic": "價值觀教育",
-          "count": 56
+          "count": 58
         },
         {
           "topic": "全方位學習",
-          "count": 46
+          "count": 48
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 44
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 43
         },
         {
           "topic": "精神健康／身心靈",
           "count": 42
-        },
-        {
-          "topic": "姊妹學校",
-          "count": 40
-        },
-        {
-          "topic": "國民教育／國安",
-          "count": 38
         },
         {
           "topic": "生涯規劃",
@@ -3661,19 +3654,19 @@
         }
       ],
       "all_topics": {
-        "電子學習": 9,
-        "自主學習": 8,
-        "國民教育／國安": 38,
-        "全方位學習": 46,
-        "姊妹學校": 40,
+        "電子學習": 8,
+        "自主學習": 11,
+        "價值觀教育": 58,
+        "國民教育／國安": 44,
+        "全方位學習": 48,
+        "姊妹學校": 43,
         "英語／兩文三語": 29,
         "AI／人工智能": 12,
         "STEAM／創科": 20,
-        "價值觀教育": 56,
         "精神健康／身心靈": 42,
-        "照顧學習多樣性": 12,
+        "照顧學習多樣性": 13,
         "生涯規劃": 38,
-        "閱讀推廣": 86,
+        "閱讀推廣": 89,
         "可持續發展／環保": 5,
         "家長教育／家校": 8
       },
@@ -3730,76 +3723,80 @@
       "concerns": [
         {
           "concern": "關注事項一： 開展多元學習，深化廣泛閱讀，擴闊學生視野，提升學習效能",
-          "goal": "學校以培養學生成為「自主」學習者為目標，各科設計預習課業預習課業，以「溫故",
-          "strategies": "學校致力透過全方位達致拔尖、提中和補底，針對不同學生需要提供相應的課程和學",
-          "evaluation": "持份者問卷中「課堂內外，我能主動學習",
+          "goal": "學校以培養學生成為「自主」學習者為目標，各科設計預習課業預習課業，以「溫故、嘗新」為目的，透過內容摘要或問題思考作為學習任務，培養學生主動學習習慣。",
+          "strategies": "學校致力透過全方位達致拔尖、提中和補底，針對不同學生需要提供相應的課程和學習支援，鞏固學生的學習基礎，增強自信心及自學能力。",
+          "evaluation": "學生持份者問卷中「課堂內外，我能主動學習。",
           "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
         },
         {
-          "concern": "關注事項二： 實踐基督教價值觀；促進學生精神健康；拓寬視野規劃人生；推動學生",
-          "goal": "領袖、提升學生自信及推動全人發展方面均取得顯著成效",
-          "strategies": "界公民」為目標，全面推行多元化的價值觀與國民教育",
-          "evaluation": "期最少舉行一次訓練，並期望超過六成幹事認同訓練成效",
+          "concern": "關注事項二： 實踐基督教價值觀；促進學生精神健康；拓寬視野規劃人生；推動學生全人發展",
+          "goal": "⚫ 靈育組本學年靈育組積極落實「基督化成長藍圖」，全面推動屬靈領袖培育工作，在培育屬靈領袖、提升學生自信及推動全人發展方面均取得顯著成效。",
+          "strategies": "⚫ 德育及公民教育組本組於2025 至2026 學年緊扣學校周年關注事項中「實踐基督教價值觀」與「推動學生全人發展」之核心方向，以「培育屬靈領袖，提升學生自信，樹立國民身份，成為世界公民」為目標，全面推行多元化的價值觀與國民教育。",
+          "evaluation": "本組原定成功準則為每學期最少舉行一次訓練，並期望超過六成幹事認同訓練成效；而本學年實際已高效舉行了三次靈德幹事訓練，全學年出席率高達九成。",
           "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
         }
       ],
       "strategies": [
         {
-          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用報告上載至學校網頁",
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用報告上載至學校網頁。",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
         },
         {
-          "text": "習宗旨？如何支援學生參與配合課程的全方位學習活動？）",
+          "text": "在課堂內外結合國家安全教育學習元和價值觀教育元素於恆常學與教活動中。",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
         },
         {
-          "text": "（整體而言，學校如何善用本津貼為學生安排適切的全方位學習活動？學生在參與全方位學習",
+          "text": "透過外籍英文老師利用詩歌敬拜、聖經故事及活動，來擴闊學生體驗和學習英語",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
-        },
-        {
-          "text": "本地活動︰在不同學科／跨學科／課程範疇組織全方位學習活動，提升學習效能，或按學生的興趣和能力，組織多元化全方位學習活動，發展學生潛能，建立正確的價值觀和態度",
-          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
         },
         {
           "text": "第1項：舉辦／參加全方位學習活動",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
         },
         {
-          "text": "境外活動︰舉辦或參加境外活動／境外比賽，擴闊學生視野",
+          "text": "智能發展 (配合課程) 體藝發展社會服務與工作有關的經驗 1.1",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
         },
         {
-          "text": "A7 數字數育、人工智能、STEAM教育",
+          "text": "本地活動︰在不同學科／跨學科／課程範疇組織全方位學習活動，提升學習效能，或按學生的興趣和能力，組織多元化全方位學習活動，發展學生潛能，建立正確的價值觀和態度",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "活動類別： A1 價值觀教育 A2 智能發展 A3 社會服務 A4 體藝發展 A5 與工作有關的經驗 A6 愛國主義教育 A7 數字數育、人工智能、STEAM教育 A8 學生精神健康 A9 其他 （請於L欄註明詳情）評估方法： B1 問卷調查 B2 校內會議及討論 B3 校內專業分享 B4 面談、訪問 B5 觀察 B6 書面報告及記錄 B7 其他 （請於N欄註明詳情）",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf"
         },
         {
-          "text": "STEAM 工作坊 (跨體育領域)",
+          "text": "舉辦與中國歷史或世界歷史相關之活動或考察行程，以印證課堂所學，加強",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf"
         }
       ],
       "highlights": [
         {
-          "text": "$47,687.84 中山紀念中學火炬二中",
+          "text": "$0.00 校長及教師因履行職務關係而在內地參與姊妹學校活動中引致的早／午／晚膳食開支（註：不能超過擴大／營辦開支整筆津貼運用指引中所載每個場合及每名管理人員及教師在這方面的開支上限）",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
         },
         {
-          "text": "收入：$601,500.00 (全方位) + $165,000.00 (姊妹)",
+          "text": "與內地姊妹學校在香港進行交流活動時的餐飲招待開支（註：全年總開支不應超過該學年「姊妹學校津貼」部分津貼額的5%） $0.00",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
         },
         {
-          "text": "盈餘：$576,536.60 (全方位) + $117,312.16 (姊妹) (帶下一學年)",
+          "text": "收入：$601,500.00 (全方位) + $165,000.00 (姊妹) 盈餘：$576,536.60 (全方位) + $117,312.16 (姊妹) (帶下一學年)",
           "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
         },
         {
-          "text": "「國家安全學習日」中一至中五級考察活動中，高達93.8%的學生對活動表示滿意，更",
+          "text": "$138,152.00 11,207 $556,489.07 註1：因應教育最新發展和學生需要，學校可適切運用全方位學習津貼，加大力度推動愛國主義教育、STEAM教育及學生精神健康。",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "在2026 年4 月舉辦的「國家安全學習日」中一至中五級考察活動中，高達93.8%的學生對活動表示滿意，更有94.9%及94.4%的學生認同活動能有效深化他們對總體國家安全觀及國家安全重要性的正確認知。",
           "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
         },
         {
-          "text": "卷中，更錄得高達100%的全面正面回饋，全體隊員對參與升旗隊感到滿意與自豪、認",
+          "text": "而在第三學期考試期間進行的升旗隊隊員問卷中，更錄得高達100%的全面正面回饋，全體隊員對參與升旗隊感到滿意與自豪、認同活動能深化其對國家象徵的認識、並展現出極佳的團隊協作與高度的服務委身意願。",
           "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
         },
         {
-          "text": "114（P 達82.5%），明顯高於全港平均水平",
+          "text": "在全港情意及社交表現評估（APASO）中，本校學生在「正向情緒」指標的Q 值高達 114（P 達82.5%），明顯高於全港平均水平；同時，「無負面情緒」、「無焦慮及抑鬱徵狀」和「生命意義」等關鍵指標亦維持在116 的高位，反映推動正向校園文化的初見成效。",
           "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
         }
       ],
@@ -3808,13 +3805,13 @@
           "doc_type": "全方位學習及姊妹學校津貼報告",
           "year": "2025-2026",
           "filename": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf",
-          "summary": "黎國熙 (已離職) 職位： 收入：$601,500.00 (全方位) + $165,000."
+          "summary": "收入：$601,500.00 (全方位) + $165,000.00 (姊妹) 盈餘：$576,536.60 (全方位) + $117,312.16 (姊妹) (帶下一學年)"
         },
         {
           "doc_type": "全方位學習津貼報告",
           "year": "2025-2026",
           "filename": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf",
-          "summary": "請於上方插入新行。） 11,108 $418,337.07 第1.1項總開支 1.2 1 大"
+          "summary": "$138,152.00 11,207 $556,489.07 註1：因應教育最新發展和學生需要，學校可適切運用全方位學習津貼，加大力度推動愛國主義教育、STEAM教育及學生精神健康。"
         },
         {
           "doc_type": "全方位學習津貼計劃",
