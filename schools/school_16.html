@@ -182,7 +182,16 @@ tbody tr:last-child td { border-bottom: none; }
 tbody tr:hover { background: #f8fafc; }
 
 .school-link { font-weight: 600; color: var(--primary); white-space: nowrap; }
-.cell-src { font-size: 0.76rem; color: var(--muted); margin-top: 3px; word-break: break-all; }
+.cell-list {
+  margin: 0;
+  padding-left: 16px;
+}
+.cell-list li {
+  margin-bottom: 6px;
+  line-height: 1.55;
+}
+.cell-list li:last-child { margin-bottom: 0; }
+.cell-src { font-size: 0.74rem; color: var(--muted); margin-top: 2px; word-break: break-all; }
 .cell-meta { font-size: 0.78rem; color: var(--muted); }
 .nowrap { white-space: nowrap; }
 
