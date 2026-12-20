@@ -1,0 +1,3828 @@
+{
+  "meta": {
+    "total_schools": 18,
+    "parsed_schools": 18,
+    "total_files": 74,
+    "parsed_files": 70,
+    "failed_or_scanned_count": 4,
+    "year_distribution": {
+      "2024-2025": 1,
+      "2025-2026": 36,
+      "2026-2027": 35,
+      "其他／未標明": 2
+    },
+    "doc_type_distribution": {
+      "學校周年計劃": 28,
+      "學校周年報告": 14,
+      "全方位學習及姊妹學校津貼計劃": 11,
+      "全方位學習及姊妹學校津貼報告": 6,
+      "姊妹學校津貼報告": 5,
+      "其他津貼計劃": 5,
+      "全方位學習津貼計劃": 2,
+      "全方位學習津貼報告": 2,
+      "其他計劃": 1
+    },
+    "district_keywords": [
+      {
+        "topic": "生涯規劃",
+        "school_count": 18,
+        "mentions": 1111
+      },
+      {
+        "topic": "AI／人工智能",
+        "school_count": 18,
+        "mentions": 639
+      },
+      {
+        "topic": "全方位學習",
+        "school_count": 18,
+        "mentions": 502
+      },
+      {
+        "topic": "精神健康／身心靈",
+        "school_count": 18,
+        "mentions": 481
+      },
+      {
+        "topic": "姊妹學校",
+        "school_count": 18,
+        "mentions": 473
+      },
+      {
+        "topic": "STEAM／創科",
+        "school_count": 18,
+        "mentions": 328
+      },
+      {
+        "topic": "英語／兩文三語",
+        "school_count": 17,
+        "mentions": 1609
+      },
+      {
+        "topic": "閱讀推廣",
+        "school_count": 17,
+        "mentions": 1360
+      },
+      {
+        "topic": "國民教育／國安",
+        "school_count": 17,
+        "mentions": 1132
+      },
+      {
+        "topic": "價值觀教育",
+        "school_count": 17,
+        "mentions": 689
+      },
+      {
+        "topic": "電子學習",
+        "school_count": 17,
+        "mentions": 437
+      },
+      {
+        "topic": "照顧學習多樣性",
+        "school_count": 16,
+        "mentions": 364
+      },
+      {
+        "topic": "自主學習",
+        "school_count": 16,
+        "mentions": 177
+      },
+      {
+        "topic": "家長教育／家校",
+        "school_count": 15,
+        "mentions": 216
+      },
+      {
+        "topic": "可持續發展／環保",
+        "school_count": 10,
+        "mentions": 194
+      },
+      {
+        "topic": "非華語支援",
+        "school_count": 7,
+        "mentions": 80
+      }
+    ],
+    "failed_or_scanned": [
+      {
+        "school_name": "仁濟醫院靚次伯紀念中學",
+        "filename": "NET Scheme Plan.pdf",
+        "status": "scanned",
+        "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+        "rel_path": "downloads/仁濟醫院靚次伯紀念中學/NET Scheme Plan.pdf"
+      },
+      {
+        "school_name": "寶覺中學",
+        "filename": "加強支援非華語學生的中文學與教 額外撥款_2526學年學校報告.pdf",
+        "status": "scanned",
+        "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+        "rel_path": "downloads/寶覺中學/加強支援非華語學生的中文學與教 額外撥款_2526學年學校報告.pdf"
+      },
+      {
+        "school_name": "寶覺中學",
+        "filename": "非華語學生綜合支援津貼運用計劃書_2627學年學校計劃.pdf",
+        "status": "scanned",
+        "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+        "rel_path": "downloads/寶覺中學/非華語學生綜合支援津貼運用計劃書_2627學年學校計劃.pdf"
+      },
+      {
+        "school_name": "新界西貢坑口區鄭植之中學",
+        "filename": "2026-2027 Native-speaking English Teacher Grant - School Plan.pdf",
+        "status": "scanned",
+        "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+        "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027 Native-speaking English Teacher Grant - School Plan.pdf"
+      }
+    ]
+  },
+  "schools": [
+    {
+      "slug": "school_01",
+      "school_name": "仁濟醫院靚次伯紀念中學",
+      "doc_count": 6,
+      "parsed_count": 5,
+      "failed_count": 1,
+      "years": [
+        "2025-2026",
+        "2026-2027",
+        "其他／未標明"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼報告",
+        "全方位學習及姊妹學校津貼計劃",
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "生涯規劃",
+          "count": 81
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 71
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 49
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 43
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 39
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 37
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 33
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 32
+        }
+      ],
+      "all_topics": {
+        "STEAM／創科": 28,
+        "電子學習": 25,
+        "價值觀教育": 33,
+        "國民教育／國安": 49,
+        "精神健康／身心靈": 37,
+        "全方位學習": 23,
+        "姊妹學校": 32,
+        "生涯規劃": 81,
+        "英語／兩文三語": 71,
+        "AI／人工智能": 23,
+        "自主學習": 5,
+        "閱讀推廣": 43,
+        "照顧學習多樣性": 39,
+        "非華語支援": 5,
+        "可持續發展／環保": 7,
+        "家長教育／家校": 12
+      },
+      "docs": [
+        {
+          "filename": "202526「全方位學習及姊妹學校津貼」運用報告.pdf",
+          "title": "全方位學習及姊妹學校津貼報告",
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 4,
+          "size_kb": 523.3,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/仁濟醫院靚次伯紀念中學/202526「全方位學習及姊妹學校津貼」運用報告.pdf",
+          "source_url": "https://www.lcp.edu.hk/attachment/upload/files/school_report/2025_2026/202526%E3%80%8C%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%A7%8A%E5%A6%B9%E5%AD%B8%E6%A0%A1%E6%B4%A5%E8%B2%BC%E3%80%8D%E9%81%8B%E7%94%A8%E5%A0%B1%E5%91%8A.pdf"
+        },
+        {
+          "filename": "202526年度學校報告.pdf",
+          "title": "學校報告",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 31,
+          "size_kb": 1111.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/仁濟醫院靚次伯紀念中學/202526年度學校報告.pdf",
+          "source_url": "https://www.lcp.edu.hk/attachment/upload/files/school_report/2025_2026/202526%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf"
+        },
+        {
+          "filename": "202627年度學校周年計劃.pdf",
+          "title": "學校周年計劃書",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 17,
+          "size_kb": 845.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/仁濟醫院靚次伯紀念中學/202627年度學校周年計劃.pdf",
+          "source_url": "https://www.lcp.edu.hk/attachment/upload/files/School_Project/2026_2027/202627%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E8%A8%88%E5%8A%83.pdf"
+        },
+        {
+          "filename": "NET Scheme Plan.pdf",
+          "title": "Annual School Plan on the Use of the NET Grant for the 2026/27 School Year",
+          "doc_type": "學校周年計劃",
+          "year": "其他／未標明",
+          "pages": 1,
+          "size_kb": 1120.5,
+          "status": "scanned",
+          "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+          "rel_path": "downloads/仁濟醫院靚次伯紀念中學/NET Scheme Plan.pdf",
+          "source_url": "https://www.lcp.edu.hk/attachment/upload/files/School_Project/2026_2027/NET%20Scheme%20Plan.pdf"
+        },
+        {
+          "filename": "Plan_LWLSSG.pdf",
+          "title": "全方位學習及姊妹學校津貼計劃書",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "其他／未標明",
+          "pages": 4,
+          "size_kb": 4257.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/仁濟醫院靚次伯紀念中學/Plan_LWLSSG.pdf",
+          "source_url": "https://www.lcp.edu.hk/attachment/upload/files/School_Project/2025_2026/Plan_LWLSSG.pdf"
+        },
+        {
+          "filename": "多元學習津貼 ─ 其他課程：資優教育課程_周年計劃書202627學年.pdf",
+          "title": "多元學習津貼(其他課程：資優教育課課程)周年計劃書",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 182.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/仁濟醫院靚次伯紀念中學/多元學習津貼 ─ 其他課程：資優教育課程_周年計劃書202627學年.pdf",
+          "source_url": "https://www.lcp.edu.hk/attachment/upload/files/School_Project/2026_2027/%E5%A4%9A%E5%85%83%E5%AD%B8%E7%BF%92%E6%B4%A5%E8%B2%BC%20%E2%94%80%20%E5%85%B6%E4%BB%96%E8%AA%B2%E7%A8%8B%EF%BC%9A%E8%B3%87%E5%84%AA%E6%95%99%E8%82%B2%E8%AA%B2%E7%A8%8B_%E5%91%A8%E5%B9%B4%E8%A8%88%E5%8A%83%E6%9B%B8202627%E5%AD%B8%E5%B9%B4.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "關注事項1： 邁向有效學習Leading to effective learning",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "concern": "關注事項2： 營造正向文化Cultivating positive culture",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "concern": "關注事項3： 追求卓越成就Pursuing outstanding achievements",
+          "goal": "環境及關愛的校園文化，以提升學生學術水平，促進自學能力",
+          "strategies": "署「全校園健康計劃」，並在749 間參與學校中晉升為26 間優",
+          "evaluation": "附錄3： 照顧有特殊教育需要的學生年終檢討報告(2025/26)",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "concern": "關注事項三：追求卓越成就 Pursuing outstanding achievements",
+          "goal": "深化本地與國際交流 [數] [共] [寬]",
+          "strategies": "專業交流、工作坊及設計新QTN 計",
+          "evaluation": "3.2.2 推進專業評估機制，搭建多元",
+          "source_file": "202627年度學校周年計劃.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "透過校內種植活動，讓學生認識植物生長的",
+          "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "科學原理，結合理論與實踐，培養學生的觀",
+          "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "透過實地觀察，認識不同生物的特徵、生境",
+          "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "課程中，完成基礎課程的教師比例達 68.5%，高級課程 16.7%，專題",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "text": "課程 18.5%，比去年有所提升，顯示教師團隊在照顧學習差異方面的",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "text": " 各科組透過共同備課、觀課及公開課分享經驗，教師能更有效地因應",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "text": " 推動跨科AI 課程設計，擴展人工智能於各學科的應用",
+          "source_file": "202627年度學校周年計劃.pdf"
+        },
+        {
+          "text": " 透過推動閱讀獎勵計劃及跨學科閱讀活動，持續培養及改善學生的閱讀習慣",
+          "source_file": "202627年度學校周年計劃.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "$180,998.01 梧州高級中學",
+          "source_file": "202526「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "關注事項3： 追求卓越成就Pursuing outstanding achievements",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "text": "附錄4： 靚中師生本學年獲獎資料",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "text": "愛校園」及「20 周年持續關愛大獎」的榮譽",
+          "source_file": "202526年度學校報告.pdf"
+        },
+        {
+          "text": "3. 追求卓越成就 Pursuing outstanding achievements",
+          "source_file": "202627年度學校周年計劃.pdf"
+        },
+        {
+          "text": " 透過推動閱讀獎勵計劃及跨學科閱讀活動，持續培養及改善學生的閱讀習慣",
+          "source_file": "202627年度學校周年計劃.pdf"
+        },
+        {
+          "text": "推行優化版「獎勵」及「自善」計",
+          "source_file": "202627年度學校周年計劃.pdf"
+        },
+        {
+          "text": "德育組班際德育比賽獎勵、壁報比賽及德",
+          "source_file": "Plan_LWLSSG.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "202526「全方位學習及姊妹學校津貼」運用報告.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "其他／未標明",
+          "filename": "Plan_LWLSSG.pdf",
+          "summary": "身份的認同。 全校 500 2 1 $80,000 由上年度 的姊妹學校津貼 盈餘支付"
+        },
+        {
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "filename": "多元學習津貼 ─ 其他課程：資優教育課程_周年計劃書202627學年.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_02",
+      "school_name": "保良局甲子何玉清中學",
+      "doc_count": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "years": [
+        "2024-2025",
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "英語／兩文三語",
+          "count": 346
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 305
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 165
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 108
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 87
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 70
+        },
+        {
+          "topic": "STEAM／創科",
+          "count": 58
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 55
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 55,
+        "STEAM／創科": 58,
+        "電子學習": 52,
+        "自主學習": 44,
+        "價值觀教育": 87,
+        "國民教育／國安": 108,
+        "精神健康／身心靈": 70,
+        "全方位學習": 46,
+        "姊妹學校": 36,
+        "閱讀推廣": 305,
+        "照顧學習多樣性": 49,
+        "生涯規劃": 165,
+        "英語／兩文三語": 346,
+        "家長教育／家校": 41,
+        "可持續發展／環保": 28
+      },
+      "docs": [
+        {
+          "filename": "2026-2027 Annual Plan.pdf",
+          "title": "2026-2027 Annual Plan.pdf",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 43,
+          "size_kb": 3496.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/保良局甲子何玉清中學/2026-2027 Annual Plan.pdf",
+          "source_url": "https://www.plk1984.edu.hk/download/Resource/PDF/2026-2027/2026-2027 Annual Plan.pdf"
+        },
+        {
+          "filename": "全份_2024-2025_School Report (IMC 批核）.pdf",
+          "title": "全份_2024-2025_School Report (IMC 批核）.pdf",
+          "doc_type": "學校周年報告",
+          "year": "2024-2025",
+          "pages": 82,
+          "size_kb": 1938.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/保良局甲子何玉清中學/全份_2024-2025_School Report (IMC 批核）.pdf",
+          "source_url": "https://www.plk1984.edu.hk/download/Resource/PDF/2025-2026/全份_2024-2025_School Report (IMC 批核）.pdf"
+        },
+        {
+          "filename": "全份_2025-2026_School Report-呈文.pdf",
+          "title": "全份_2025-2026_School Report-呈文.pdf",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 80,
+          "size_kb": 5880.6,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/保良局甲子何玉清中學/全份_2025-2026_School Report-呈文.pdf",
+          "source_url": "https://www.plk1984.edu.hk/download/Resource/PDF/2026-2027/全份_2025-2026_School Report-呈文.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "Major Concern 1: Nurturing SMART Learners",
+          "goal": "7 Learning Goals",
+          "strategies": "1.1.3 Enrich Learning Experiences through Co-curricular Activities",
+          "evaluation": "S – Study; M – Methodology; A – Aim; R – Reflection; T – Technology",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "concern": "Major Concern 2: Developing HYCers (Healthy, Youthful, Confident)",
+          "goal": "7 Learning Goals",
+          "strategies": "2.3.2 Participate in school activities to build up stronger support to",
+          "evaluation": "—",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "concern": "關注事項1： 培育 SMART 學習者",
+          "goal": "S – 學習, M – 方法, A – 目標, R – 反思, T – 科技",
+          "strategies": "1.2.2 推行跨課程語文計劃",
+          "evaluation": "—",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "concern": "關注事項二：培養 HYC（健康、活力、自信）學生",
+          "goal": "2.1 幫助學生建立以核心正確價值",
+          "strategies": "2.1.1 價值觀課程規劃",
+          "evaluation": "2.2.2 推廣「最佳自我」及「從經驗中反思學習」",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "高中學生的多元學習津貼－其他語言及其他課程",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "text": "1.3 AI for empowering",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "text": "1.3.2 Phased Implementation of AI in Learning, Teaching and Assessment",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "text": "21. 支援推行高中公民與社會發展科的一筆過津貼",
+          "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
+        },
+        {
+          "text": "26. 推廣中華文化體驗活動一筆過津貼",
+          "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
+        },
+        {
+          "text": "以學生為本，提供多元化課程，培育學生獨立思考及創意，發掘其興趣及潛能，並建立自",
+          "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
+        },
+        {
+          "text": "以學生為本，提供多元化課程，培育學生獨立思考及創意，發掘其興趣及潛能，並建立自尊",
+          "source_file": "全份_2025-2026_School Report-呈文.pdf"
+        },
+        {
+          "text": "透過學校改善工程計劃，一座樓高五層之",
+          "source_file": "全份_2025-2026_School Report-呈文.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "mindset to nurture",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "text": "2.2.2 Promote \"Best-Self\" Mindset and Reflective Learning from",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "text": "2.2.2 Promote \"Best-Self\" Mindset and",
+          "source_file": "2026-2027 Annual Plan.pdf"
+        },
+        {
+          "text": "設獎助學金、資助學生交流學習計劃及教師專業發展等等",
+          "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
+        },
+        {
+          "text": "學組榮獲一等獎、亞軍及「帶路先鋒大使」名譽",
+          "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
+        },
+        {
+          "text": "理財」2025 網上問答比賽一位同學榮獲一等獎、五位獲三等獎",
+          "source_file": "全份_2024-2025_School Report (IMC 批核）.pdf"
+        },
+        {
+          "text": "際中學組榮獲二等獎：絲路獎，在2026 全港學界「超前部署你想",
+          "source_file": "全份_2025-2026_School Report-呈文.pdf"
+        },
+        {
+          "text": "人生」網上問答比賽五位同學榮獲一等獎、十五位獲二等獎、四",
+          "source_file": "全份_2025-2026_School Report-呈文.pdf"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "slug": "school_03",
+      "school_name": "保良局羅氏基金中學",
+      "doc_count": 2,
+      "parsed_count": 2,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "英語／兩文三語",
+          "count": 226
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 165
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 89
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 69
+        },
+        {
+          "topic": "電子學習",
+          "count": 52
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 46
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 41
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 30
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 165,
+        "STEAM／創科": 26,
+        "電子學習": 52,
+        "自主學習": 22,
+        "價值觀教育": 28,
+        "國民教育／國安": 46,
+        "精神健康／身心靈": 30,
+        "全方位學習": 17,
+        "姊妹學校": 2,
+        "閱讀推廣": 89,
+        "照顧學習多樣性": 41,
+        "生涯規劃": 69,
+        "英語／兩文三語": 226,
+        "家長教育／家校": 2,
+        "可持續發展／環保": 5
+      },
+      "docs": [
+        {
+          "filename": "2526 School Report.pdf",
+          "title": "2526 School Report",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 68,
+          "size_kb": 3336.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/保良局羅氏基金中學/2526 School Report.pdf",
+          "source_url": "https://www.plklfc.edu.hk/sites/default/files/download/2526%20School%20Report.pdf"
+        },
+        {
+          "filename": "2627 Annual School Plan.pdf",
+          "title": "26/27 Annual School Plan",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 38,
+          "size_kb": 5743.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/保良局羅氏基金中學/2627 Annual School Plan.pdf",
+          "source_url": "https://www.plklfc.edu.hk/sites/default/files/download/2627%20Annual%20School%20Plan.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "Major concern 1: To cultivate students’ awareness and habits of self-reflective learning b…",
+          "goal": "leveraging AI-powered tools to facilitate goal-setting, monitor learning progress, and provide",
+          "strategies": "activities and competitions, enriching their learning opportunities and knowledge base",
+          "evaluation": "personalized feedback",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "concern": "Major Concern 2: To empower teachers to develop reflective practices in the use of AI for",
+          "goal": "fostering teaching effectiveness",
+          "strategies": "Workshops were organized during staff development sessions to introduce teachers to the use of AI",
+          "evaluation": "Achievements",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "concern": "Major concern 3: To cultivate a positive school culture and strengthen national education",
+          "goal": "through holistic student development",
+          "strategies": "Force, workshops on law-abiding citizenship and social responsibility were conducted",
+          "evaluation": "Achievements",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "concern": "Major concern 1: To further develop students’ capacity for self-directed and reflective le…",
+          "goal": "with strengthened AI literacy and effective use",
+          "strategies": "—",
+          "evaluation": "Method of Evaluation",
+          "source_file": "2627 Annual School Plan.pdf"
+        },
+        {
+          "concern": "Major Concern 2: To further enhance teaching effectiveness through the application, refine…",
+          "goal": "development programmes. The establishment of the AI Education Committee facilitated the coordination of AI-related initiatives and the exchange of",
+          "strategies": "programmes on",
+          "evaluation": "To enrich professional learning through lesson observation, reflection and professional dialogue on effective teaching practices, including the use",
+          "source_file": "2627 Annual School Plan.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "servers to facilitate learning and teaching. To promote e-learning and STEAM education, new",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "text": "STEAM education.",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "text": "leveraging AI-powered tools to facilitate goal-setting, monitor learning progress, and provide",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "text": "learning with strengthened AI literacy and effective use of AI and digital",
+          "source_file": "2627 Annual School Plan.pdf"
+        },
+        {
+          "text": "of AI and digital technologies",
+          "source_file": "2627 Annual School Plan.pdf"
+        },
+        {
+          "text": "Major concern 1: To further develop students’ capacity for self-directed and reflective learning with strengthened AI literacy and effective use",
+          "source_file": "2627 Annual School Plan.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "郭愛克院士 (中國科學院院士、中國科學院腦科學與智慧技術卓越創新中心研究員、中",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "text": "High credit-to-distinction rate in the HKDSE 2026",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "text": "Examination 2026. Students obtained a total of 111 Level 5* and Level 5**. Among the",
+          "source_file": "2526 School Report.pdf"
+        },
+        {
+          "text": "credit-to-distinction",
+          "source_file": "2627 Annual School Plan.pdf"
+        },
+        {
+          "text": "rate in the HKDSE.",
+          "source_file": "2627 Annual School Plan.pdf"
+        },
+        {
+          "text": "Evaluation of DSE",
+          "source_file": "2627 Annual School Plan.pdf"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "slug": "school_04",
+      "school_name": "優才（楊殷有娣）書院",
+      "doc_count": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼計劃",
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "英語／兩文三語",
+          "count": 62
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 40
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 27
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 23
+        },
+        {
+          "topic": "電子學習",
+          "count": 19
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 17
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 11
+        },
+        {
+          "topic": "自主學習",
+          "count": 9
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 27,
+        "STEAM／創科": 4,
+        "電子學習": 19,
+        "自主學習": 9,
+        "價值觀教育": 7,
+        "國民教育／國安": 23,
+        "精神健康／身心靈": 11,
+        "姊妹學校": 17,
+        "閱讀推廣": 40,
+        "照顧學習多樣性": 7,
+        "生涯規劃": 2,
+        "英語／兩文三語": 62,
+        "可持續發展／環保": 5,
+        "全方位學習": 3
+      },
+      "docs": [
+        {
+          "filename": "2025-26-School-Report-compressed.pdf",
+          "title": "2025-2026 School Report and Review",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 28,
+          "size_kb": 1390.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/優才（楊殷有娣）書院/2025-26-School-Report-compressed.pdf",
+          "source_url": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/11/2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "filename": "2026-27-GTC-Annual-School-Plan.pdf",
+          "title": "2026-2027 School Plan",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 23,
+          "size_kb": 7319.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/優才（楊殷有娣）書院/2026-27-GTC-Annual-School-Plan.pdf",
+          "source_url": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/11/2026-27-GTC-Annual-School-Plan.pdf"
+        },
+        {
+          "filename": "Plan_LWLSSG_TC_May2025.pdf",
+          "title": "Plan on Life-Wide Learning and Sister School Grant (2025-2026)",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 2,
+          "size_kb": 276.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/優才（楊殷有娣）書院/Plan_LWLSSG_TC_May2025.pdf",
+          "source_url": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/06/Plan_LWLSSG_TC_May2025.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "Major Concern 1 Instill whole person education and strengthen a strong sense of national i…",
+          "goal": "To instill whole person education and strengthen a strong sense of national identity, values",
+          "strategies": "beyond the classroom through targeted English activities aligned with National Day, traditional",
+          "evaluation": "Achievements",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "concern": "Major Concern 2 Foster a positive and caring school environment for whole person developme…",
+          "goal": "description writing tasks, \"Positive Peer Review Sentence Stems\" were introduced to fostering",
+          "strategies": "Education's Literary Walks and EdUHK's Nature Writing Author Workshop, broadening their",
+          "evaluation": "Achievements",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "concern": "Major Concern 3 Enhance students’ personalized learning experience to maximize learning ou…",
+          "goal": "feedback mechanisms were adopted to enhance students’ personalized learning in Chinese",
+          "strategies": "Differentiated instructional strategies, self-directed digital learning resources, and personalized",
+          "evaluation": "Achievements",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "developing AI-interactive versions of the \"12 Set Texts Fun Guide\". Moral values will be added",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "text": "learning (SDL). Besides, AI-Interactive Learning Resources: Cantonese/Putonghua bilingual",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "text": "and AI-interactive versions of the \"12 Set Texts Fun Guide\" was developed to deliver",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "text": "modernizing traditional learning materials—such as developing AI-interactive versions of teaching materials and embedding core moral values into",
+          "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
+        },
+        {
+          "text": "Building upon previous achievements in curriculum development, the school will further elevate personalized learning by deepening digital and AI",
+          "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
+        },
+        {
+          "text": "administrative workload, AI platforms will be harnessed for automated material differentiation and lesson preparation. Across subjects, digital",
+          "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
+        },
+        {
+          "text": "内地姊妹學校交流體驗B2 校內會議及討論",
+          "source_file": "Plan_LWLSSG_TC_May2025.pdf"
+        },
+        {
+          "text": "内地姊妹學校交流體驗B1 問卷調查",
+          "source_file": "Plan_LWLSSG_TC_May2025.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "achieving a Merit Award in the Hong Kong Region of the \"Guangdong-Hong Kong Sister",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "text": "culminating in regional award-winning artworks that demonstrated strong cultural appreciation",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "text": "To scaffolded learning & whole-person growth, over 10 \"5** Exemplar Essays\" and",
+          "source_file": "2025-26-School-Report-compressed.pdf"
+        },
+        {
+          "text": "analyses will be sustained in school to reinforce a \"Learning from Assessment\" mindset, guiding students to view mistakes as growth opportunities and",
+          "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
+        },
+        {
+          "text": "focused mindset.",
+          "source_file": "2026-27-GTC-Annual-School-Plan.pdf"
+        },
+        {
+          "text": "$4,000.00 北京理工大學附屬中",
+          "source_file": "Plan_LWLSSG_TC_May2025.pdf"
+        },
+        {
+          "text": "$11,000.00 深圳南山外國語（集",
+          "source_file": "Plan_LWLSSG_TC_May2025.pdf"
+        },
+        {
+          "text": "$4,000.00 深圳南山外國語（集",
+          "source_file": "Plan_LWLSSG_TC_May2025.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "Plan_LWLSSG_TC_May2025.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_05",
+      "school_name": "啓思中學",
+      "doc_count": 2,
+      "parsed_count": 2,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼計劃",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "AI／人工智能",
+          "count": 46
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 36
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 24
+        },
+        {
+          "topic": "電子學習",
+          "count": 16
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 12
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 11
+        },
+        {
+          "topic": "全方位學習",
+          "count": 8
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 3
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 46,
+        "電子學習": 16,
+        "自主學習": 1,
+        "價值觀教育": 12,
+        "精神健康／身心靈": 11,
+        "閱讀推廣": 24,
+        "照顧學習多樣性": 3,
+        "英語／兩文三語": 36,
+        "家長教育／家校": 1,
+        "STEAM／創科": 1,
+        "全方位學習": 8,
+        "姊妹學校": 1,
+        "生涯規劃": 1
+      },
+      "docs": [
+        {
+          "filename": "611a22_62254e19a1504137865ccd42b55069f4.pdf",
+          "title": "School Annual Plan 2026-2027",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 17,
+          "size_kb": 463.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/啓思中學/611a22_62254e19a1504137865ccd42b55069f4.pdf",
+          "source_url": "https://www.css.edu.hk/_files/ugd/611a22_62254e19a1504137865ccd42b55069f4.pdf"
+        },
+        {
+          "filename": "611a22_816bd994a0d14287a54d5f645daaec5e.pdf",
+          "title": "Life-wide Learning and Sister School Grant Plan 2025-2026",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 2,
+          "size_kb": 139.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/啓思中學/611a22_816bd994a0d14287a54d5f645daaec5e.pdf",
+          "source_url": "https://www.css.edu.hk/_files/ugd/611a22_816bd994a0d14287a54d5f645daaec5e.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "核心發展主題：AI／人工智能",
+          "goal": "文件高頻提及「AI／人工智能」（共 46 次）",
+          "strategies": "透過校內和校外廣闊而多元的體驗，學生茁壯成長，成為充滿自信、樂觀、仁",
+          "evaluation": "$439 The objective of this Art Basel Visit is to broaden F",
+          "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
+        },
+        {
+          "concern": "核心發展主題：英語／兩文三語",
+          "goal": "文件高頻提及「英語／兩文三語」（共 36 次）",
+          "strategies": "透過校內和校外廣闊而多元的體驗，學生茁壯成長，成為充滿自信、樂觀、仁",
+          "evaluation": "$439 The objective of this Art Basel Visit is to broaden F",
+          "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
+        },
+        {
+          "concern": "核心發展主題：閱讀推廣",
+          "goal": "文件高頻提及「閱讀推廣」（共 24 次）",
+          "strategies": "透過校內和校外廣闊而多元的體驗，學生茁壯成長，成為充滿自信、樂觀、仁",
+          "evaluation": "$439 The objective of this Art Basel Visit is to broaden F",
+          "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "透過校內和校外廣闊而多元的體驗，學生茁壯成長，成為充滿自信、樂觀、仁",
+          "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
+        },
+        {
+          "text": "for upgrading our hardware and working with an AI platform provider to infuse AI as a",
+          "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
+        },
+        {
+          "text": "while planning and evaluating on all of the strategies listed. The term ‘AI facilitated’",
+          "source_file": "611a22_62254e19a1504137865ccd42b55069f4.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "$439 The objective of this Art Basel Visit is to broaden F",
+          "source_file": "611a22_816bd994a0d14287a54d5f645daaec5e.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "611a22_816bd994a0d14287a54d5f645daaec5e.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_06",
+      "school_name": "基督教宣道會宣基中學",
+      "doc_count": 1,
+      "parsed_count": 1,
+      "failed_count": 0,
+      "years": [
+        "2026-2027"
+      ],
+      "doc_types": [
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "英語／兩文三語",
+          "count": 73
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 35
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 30
+        },
+        {
+          "topic": "電子學習",
+          "count": 24
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 13
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 13
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 11
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 7
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 35,
+        "STEAM／創科": 6,
+        "電子學習": 24,
+        "自主學習": 3,
+        "國民教育／國安": 13,
+        "精神健康／身心靈": 11,
+        "全方位學習": 2,
+        "姊妹學校": 3,
+        "閱讀推廣": 30,
+        "照顧學習多樣性": 7,
+        "生涯規劃": 13,
+        "英語／兩文三語": 73,
+        "家長教育／家校": 5
+      },
+      "docs": [
+        {
+          "filename": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf",
+          "title": "Download",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 32,
+          "size_kb": 1598.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/基督教宣道會宣基中學/2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf",
+          "source_url": "https://www.skss.edu.hk/wp-content/uploads/2026/10/2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "Major Concern 1: Enhance students’ self-efficacy; Inspire",
+          "goal": "students to pursue excellence in learning",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        },
+        {
+          "concern": "Major Concern 2: Cultivate a growth mindset; Strengthen",
+          "goal": "Plan on the Use of the Enhanced School-based Learning",
+          "strategies": "Programme Proposal for Diversity Learning Grant - funded",
+          "evaluation": "—",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "12. 「推廣中華文化體驗活動一筆過津貼」運用建議及財務",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        },
+        {
+          "text": "16.. Proposal on the Use of AI for Empowering Learning and",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        },
+        {
+          "text": "encouraging communicative engagement, and introducing AI tools to inspire students to pursue excellence.",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Major Concern 2: Cultivate a growth mindset; Strengthen",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        },
+        {
+          "text": "⚫ Cultivate a growth mindset; Strengthen students’ core competencies to navigate future",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        },
+        {
+          "text": "1. The school introduces award",
+          "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "slug": "school_07",
+      "school_name": "威靈頓教育機構張沛松紀念中學",
+      "doc_count": 5,
+      "parsed_count": 5,
+      "failed_count": 0,
+      "years": [
+        "2025-2026"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼計劃",
+        "全方位學習津貼報告",
+        "全方位學習津貼計劃",
+        "姊妹學校津貼報告"
+      ],
+      "top_topics": [
+        {
+          "topic": "全方位學習",
+          "count": 40
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 36
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 32
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 14
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 13
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 11
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 10
+        },
+        {
+          "topic": "STEAM／創科",
+          "count": 8
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 2,
+        "國民教育／國安": 14,
+        "精神健康／身心靈": 11,
+        "全方位學習": 40,
+        "姊妹學校": 36,
+        "閱讀推廣": 1,
+        "生涯規劃": 32,
+        "英語／兩文三語": 13,
+        "STEAM／創科": 8,
+        "價值觀教育": 10,
+        "照顧學習多樣性": 1,
+        "電子學習": 1,
+        "家長教育／家校": 3
+      },
+      "docs": [
+        {
+          "filename": "20251121024208_47736.pdf",
+          "title": "2025-2026 全方位學習學校津貼 運用計劃",
+          "doc_type": "全方位學習津貼計劃",
+          "year": "2025-2026",
+          "pages": 2,
+          "size_kb": 683.8,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/威靈頓教育機構張沛松紀念中學/20251121024208_47736.pdf",
+          "source_url": "https://www.cpc.edu.hk/attached/file/20251121/20251121024208_47736.pdf"
+        },
+        {
+          "filename": "20251122002013_71042.pdf",
+          "title": "2025-2026 全方位學習及姊妹學校津貼 運用計劃",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 2,
+          "size_kb": 420.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/威靈頓教育機構張沛松紀念中學/20251122002013_71042.pdf",
+          "source_url": "https://www.cpc.edu.hk/attached/file/20251122/20251122002013_71042.pdf"
+        },
+        {
+          "filename": "20261028031532_39391.pdf",
+          "title": "2025-2026 年度全方位學習津貼報告",
+          "doc_type": "全方位學習津貼報告",
+          "year": "2025-2026",
+          "pages": 3,
+          "size_kb": 274.6,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/威靈頓教育機構張沛松紀念中學/20261028031532_39391.pdf",
+          "source_url": "https://www.cpc.edu.hk/attached/file/20261028/20261028031532_39391.pdf"
+        },
+        {
+          "filename": "20261028031642_53090.pdf",
+          "title": "2025-2026 年度全方位及姊妹學校津貼報告",
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 3,
+          "size_kb": 561.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/威靈頓教育機構張沛松紀念中學/20261028031642_53090.pdf",
+          "source_url": "https://www.cpc.edu.hk/attached/file/20261028/20261028031642_53090.pdf"
+        },
+        {
+          "filename": "20261105090956_28305.pdf",
+          "title": "2025-2026 姊妹學校交流報告書",
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 5,
+          "size_kb": 253.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/威靈頓教育機構張沛松紀念中學/20261105090956_28305.pdf",
+          "source_url": "https://www.cpc.edu.hk/attached/file/20261105/20261105090956_28305.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "核心發展主題：全方位學習",
+          "goal": "文件高頻提及「全方位學習」（共 40 次）",
+          "strategies": "A7 數字數育、人工智能、STEAM教育",
+          "evaluation": "—",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "concern": "核心發展主題：姊妹學校",
+          "goal": "文件高頻提及「姊妹學校」（共 36 次）",
+          "strategies": "A7 數字數育、人工智能、STEAM教育",
+          "evaluation": "—",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "concern": "核心發展主題：生涯規劃",
+          "goal": "文件高頻提及「生涯規劃」（共 32 次）",
+          "strategies": "A7 數字數育、人工智能、STEAM教育",
+          "evaluation": "—",
+          "source_file": "20251121024208_47736.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "A7 數字數育、人工智能、STEAM教育",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "text": "透過鼓勵學生參加中文閱讀比賽、寫作比賽、書法比賽及",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "text": "辯論比賽等，進階實踐語文知識的運用",
+          "source_file": "20251121024208_47736.pdf"
+        },
+        {
+          "text": "透過舉行跨學科 / 跨年級 / 誇課程的學術活動，營造課餘",
+          "source_file": "20251122002013_71042.pdf"
+        },
+        {
+          "text": "體育、音樂、藝術及文化活動及校外比賽",
+          "source_file": "20251122002013_71042.pdf"
+        },
+        {
+          "text": "透過鼓勵學生參加校外田徑運動比賽、體育學界比賽及體",
+          "source_file": "20251122002013_71042.pdf"
+        },
+        {
+          "text": "目標: 透過鼓勵學生參加活動及比賽，進階實踐語文知識",
+          "source_file": "20261028031532_39391.pdf"
+        },
+        {
+          "text": "目標: 透過舉辦英語主題活動及比賽，加強營造英語運用",
+          "source_file": "20261028031532_39391.pdf"
+        }
+      ],
+      "highlights": [],
+      "grants": [
+        {
+          "doc_type": "全方位學習津貼計劃",
+          "year": "2025-2026",
+          "filename": "20251121024208_47736.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "20251122002013_71042.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "全方位學習津貼報告",
+          "year": "2025-2026",
+          "filename": "20261028031532_39391.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "20261028031642_53090.pdf",
+          "summary": "入新行。） $616,959.40 $824,132.75 第1.1項總開支 第1.2項總開支"
+        },
+        {
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "20261105090956_28305.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_08",
+      "school_name": "寶覺中學",
+      "doc_count": 4,
+      "parsed_count": 2,
+      "failed_count": 2,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "國民教育／國安",
+          "count": 236
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 165
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 96
+        },
+        {
+          "topic": "家長教育／家校",
+          "count": 62
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 59
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 58
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 41
+        },
+        {
+          "topic": "電子學習",
+          "count": 37
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 35,
+        "STEAM／創科": 6,
+        "電子學習": 37,
+        "自主學習": 25,
+        "價值觀教育": 41,
+        "國民教育／國安": 236,
+        "精神健康／身心靈": 58,
+        "全方位學習": 37,
+        "姊妹學校": 36,
+        "閱讀推廣": 165,
+        "照顧學習多樣性": 25,
+        "生涯規劃": 59,
+        "英語／兩文三語": 96,
+        "非華語支援": 22,
+        "家長教育／家校": 62
+      },
+      "docs": [
+        {
+          "filename": "加強支援非華語學生的中文學與教 額外撥款_2526學年學校報告.pdf",
+          "title": "加強支援非華語學生的中文學與教 額外撥款_2526學年學校報告",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 6,
+          "size_kb": 414.8,
+          "status": "scanned",
+          "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+          "rel_path": "downloads/寶覺中學/加強支援非華語學生的中文學與教 額外撥款_2526學年學校報告.pdf",
+          "source_url": "https://www.pokok.edu.hk/sites/default/files/download/%E5%8A%A0%E5%BC%B7%E6%94%AF%E6%8F%B4%E9%9D%9E%E8%8F%AF%E8%AA%9E%E5%AD%B8%E7%94%9F%E7%9A%84%E4%B8%AD%E6%96%87%E5%AD%B8%E8%88%87%E6%95%99%20%E9%A1%8D%E5%A4%96%E6%92%A5%E6%AC%BE_2526%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf"
+        },
+        {
+          "filename": "周年校務報告(25-26年度).pdf",
+          "title": "周年校務報告(25-26年度)",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 56,
+          "size_kb": 1726.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/寶覺中學/周年校務報告(25-26年度).pdf",
+          "source_url": "https://www.pokok.edu.hk/sites/default/files/download/%E5%91%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A%2825-26%E5%B9%B4%E5%BA%A6%29.pdf"
+        },
+        {
+          "filename": "周年校務計劃(26-27年度).pdf",
+          "title": "周年校務計劃(26-27年度)",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 43,
+          "size_kb": 1033.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/寶覺中學/周年校務計劃(26-27年度).pdf",
+          "source_url": "https://www.pokok.edu.hk/sites/default/files/download/%E5%91%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E8%A8%88%E5%8A%83%2826-27%E5%B9%B4%E5%BA%A6%29.pdf"
+        },
+        {
+          "filename": "非華語學生綜合支援津貼運用計劃書_2627學年學校計劃.pdf",
+          "title": "非華語學生綜合支援津貼運用計劃書_2627學年學校計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 12,
+          "size_kb": 609.8,
+          "status": "scanned",
+          "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+          "rel_path": "downloads/寶覺中學/非華語學生綜合支援津貼運用計劃書_2627學年學校計劃.pdf",
+          "source_url": "https://www.pokok.edu.hk/sites/default/files/download/%E9%9D%9E%E8%8F%AF%E8%AA%9E%E5%AD%B8%E7%94%9F%E7%B6%9C%E5%90%88%E6%94%AF%E6%8F%B4%E6%B4%A5%E8%B2%BC%E9%81%8B%E7%94%A8%E8%A8%88%E5%8A%83%E6%9B%B8_2627%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E8%A8%88%E5%8A%83.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "關注事項一：培養學生成為自主學習者，樂於反思，善用策略。",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        },
+        {
+          "concern": "關注事項二：培養學生具備成長型思維，擁抱挑戰，持續努力。",
+          "goal": "附件一︰ 「學校發展津貼」工作報告",
+          "strategies": "附件二︰ 推行「全校參與」模式融合教育的政策、資源及支援措施",
+          "evaluation": "(2) 學生的參與和成就",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "附件十二：「推廣中華文化體驗活動一筆過津貼」工作報告",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        },
+        {
+          "text": "學校無論在學與教、課程發展、德育及公民教育、訓導、輔導、課外活動、教師專業發",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        },
+        {
+          "text": "學生提供理想的學習環境，全面推行各類教學計劃及活動，落實辦學宗旨",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        },
+        {
+          "text": "附件二：「推行全校參與模式融合教育」計劃書",
+          "source_file": "周年校務計劃(26-27年度).pdf"
+        },
+        {
+          "text": "附件四：「多元學習津貼(其他課程)」計劃書",
+          "source_file": "周年校務計劃(26-27年度).pdf"
+        },
+        {
+          "text": "附件五：「初中其他語言先導計劃」推行計劃書",
+          "source_file": "周年校務計劃(26-27年度).pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "評問卷，當中25 項選擇同意或十分同意的學生達75%或以上",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        },
+        {
+          "text": "2.2 多元化閱讀獎勵計劃：中一學生參與由愛閱讀行動協會主辦的「閱讀分享獎勵計劃」",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        },
+        {
+          "text": "一至中六學生參加本校舉辦的「寶覺閱讀獎勵計劃」",
+          "source_file": "周年校務報告(25-26年度).pdf"
+        },
+        {
+          "text": "學校已從多方面推動閱讀風氣，學生在APASO 閱讀範疇的P 值亦已見提升，惟須持續推行多元化的閱讀活動與獎勵計劃",
+          "source_file": "周年校務計劃(26-27年度).pdf"
+        },
+        {
+          "text": "優化「寶覺服務之星」獎勵計劃，增加老師及學生對計劃的了解及參與服務的積極性",
+          "source_file": "周年校務計劃(26-27年度).pdf"
+        },
+        {
+          "text": "小食部租金收益($8,000x10個月)",
+          "source_file": "周年校務計劃(26-27年度).pdf"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "slug": "school_09",
+      "school_name": "將軍澳官立中學",
+      "doc_count": 2,
+      "parsed_count": 2,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "閱讀推廣",
+          "count": 189
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 161
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 135
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 121
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 109
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 99
+        },
+        {
+          "topic": "全方位學習",
+          "count": 62
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 58
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 99,
+        "STEAM／創科": 54,
+        "電子學習": 13,
+        "自主學習": 26,
+        "價值觀教育": 109,
+        "國民教育／國安": 135,
+        "精神健康／身心靈": 46,
+        "全方位學習": 62,
+        "閱讀推廣": 189,
+        "照顧學習多樣性": 58,
+        "生涯規劃": 121,
+        "英語／兩文三語": 161,
+        "可持續發展／環保": 37,
+        "姊妹學校": 56,
+        "非華語支援": 2,
+        "家長教育／家校": 23
+      },
+      "docs": [
+        {
+          "filename": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf",
+          "title": "Annual School Plan 2026-2027",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 14,
+          "size_kb": 1324.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳官立中學/02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf",
+          "source_url": "https://www.tkogss.edu.hk/sites/default/files/02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "filename": "03_xue_xiao_bao_gao_2025-2026.pdf",
+          "title": "School Report 2025-2026 School Report 2024-2025",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 103,
+          "size_kb": 3783.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳官立中學/03_xue_xiao_bao_gao_2025-2026.pdf",
+          "source_url": "https://www.tkogss.edu.hk/sites/default/files/03_xue_xiao_bao_gao_2025-2026.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "關注事項一：提升課堂學與教的效能，培育「數字」、創科及具備國家與世界發展視野的人才（16/7/2026 修訂稿）",
+          "goal": "提升課堂學與教的效能，照顧學習多樣性，鼓勵積極向學",
+          "strategies": "安排專業培訓，透過講座、工作坊、進修分",
+          "evaluation": " 教師透過於教職員會議或同儕觀課後檢討會",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "concern": "關注事項二：培育身心健康全人，培訓國家棟樑之才，培植擁有世界視野的國民",
+          "goal": "強化價值觀教育提升同學的身心健康",
+          "strategies": "（如：Chill Day、四社比賽）（促",
+          "evaluation": "—",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "concern": "關注事項一： 提升課堂學與教的效能，培育創科及具備國家與世界發展視野的人才",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "關注事項一：提升課堂學與教的效能，培育「數字」、創科及具備國家與世界發展視野的人才（16/7/2026 修訂稿）",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "text": "安排專業培訓，透過講座、工作坊、進修分",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "text": " 於教師專業發展日安排講座或工作坊，讓老",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "text": "提升課堂學與教的效能，培育創科及具備國家與世界發展視野的人才",
+          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
+        },
+        {
+          "text": "附件一 「多元學習津貼 –其他課程」評估報告(2025-2026)",
+          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
+        },
+        {
+          "text": "附件十一 推廣中華文化體驗活動一筆過津貼2025-26 學年財政報告",
+          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "通過適切獎勵及肯定，表揚學生良好課堂態度",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "text": " 設「學業成績進步獎」，按測考平均分和上",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "text": "組按測考成績制訂得獎學生名單，再經班主",
+          "source_file": "02_xue_xiao_zhou_nian_ji_hua_2026-2027.pdf"
+        },
+        {
+          "text": "12. 姚宇樑博士資訊系統審計師獎學金",
+          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
+        },
+        {
+          "text": "教職員2025/26 學年獲獎紀錄",
+          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
+        },
+        {
+          "text": "優良顧客服務獎勵計劃2025 年第四季季獎",
+          "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "slug": "school_10",
+      "school_name": "將軍澳香島中學",
+      "doc_count": 6,
+      "parsed_count": 6,
+      "failed_count": 0,
+      "years": [
+        "2026-2027"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼計劃",
+        "其他津貼計劃",
+        "其他計劃",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "生涯規劃",
+          "count": 13
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 12
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 11
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 10
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 6
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 6
+        },
+        {
+          "topic": "自主學習",
+          "count": 5
+        },
+        {
+          "topic": "全方位學習",
+          "count": 4
+        }
+      ],
+      "all_topics": {
+        "精神健康／身心靈": 2,
+        "全方位學習": 4,
+        "生涯規劃": 13,
+        "照顧學習多樣性": 6,
+        "STEAM／創科": 3,
+        "價值觀教育": 10,
+        "國民教育／國安": 6,
+        "姊妹學校": 3,
+        "閱讀推廣": 12,
+        "非華語支援": 4,
+        "AI／人工智能": 11,
+        "自主學習": 5,
+        "英語／兩文三語": 1,
+        "家長教育／家校": 1
+      },
+      "docs": [
+        {
+          "filename": "202627優化校本學習活動支援計劃書-20261130.pdf",
+          "title": "[2026-27 proposal]",
+          "doc_type": "其他計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 136.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳香島中學/202627優化校本學習活動支援計劃書-20261130.pdf",
+          "source_url": "https://www.tko.heungto.net/attachment/upload/files/School%20Plans%20_%20Reports/%E5%84%AA%E5%8C%96%E6%A0%A1%E6%9C%AC/202627%E5%84%AA%E5%8C%96%E6%A0%A1%E6%9C%AC%E5%AD%B8%E7%BF%92%E6%B4%BB%E5%8B%95%E6%94%AF%E6%8F%B4%E8%A8%88%E5%8A%83%E6%9B%B8-20261130.pdf"
+        },
+        {
+          "filename": "202627多元學習津貼其他課程計劃書-20261130.pdf",
+          "title": "[2026-27proposal]",
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 112.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳香島中學/202627多元學習津貼其他課程計劃書-20261130.pdf",
+          "source_url": "https://www.tko.heungto.net/attachment/upload/files/School%20Plans%20_%20Reports/%E5%A4%9A%E5%85%83%E5%AD%B8%E7%BF%92%E6%B4%A5%E8%B2%BC/202627%E5%A4%9A%E5%85%83%E5%AD%B8%E7%BF%92%E6%B4%A5%E8%B2%BC%E5%85%B6%E4%BB%96%E8%AA%B2%E7%A8%8B%E8%A8%88%E5%8A%83%E6%9B%B8-20261130.pdf"
+        },
+        {
+          "filename": "202627年度全方位學習津貼及姊妹學校交流計劃津貼計劃書-20261130.pdf",
+          "title": "[2026-27 proposal]",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 151.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳香島中學/202627年度全方位學習津貼及姊妹學校交流計劃津貼計劃書-20261130.pdf",
+          "source_url": "https://www.tko.heungto.net/attachment/upload/files/School%20Plans%20_%20Reports/%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AD%B8%E7%BF%92%E6%B4%A5%E8%B2%BC%E8%A8%88%E5%8A%83%E6%9B%B8%E5%8F%8A%E5%A0%B1%E5%91%8A/202627%E5%B9%B4%E5%BA%A6%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AD%B8%E7%BF%92%E6%B4%A5%E8%B2%BC%E5%8F%8A%E5%A7%8A%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E8%A8%88%E5%8A%83%E6%B4%A5%E8%B2%BC%E8%A8%88%E5%8A%83%E6%9B%B8-20261130.pdf"
+        },
+        {
+          "filename": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf",
+          "title": "[2026-27proposal]",
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 115.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳香島中學/202627年度運用推廣閱讀津貼計劃書-20261130.pdf",
+          "source_url": "https://www.tko.heungto.net/attachment/upload/files/School%20Plans%20_%20Reports/%E6%8E%A8%E5%BB%A3%E9%96%B1%E8%AE%80/202627%E5%B9%B4%E5%BA%A6%E9%81%8B%E7%94%A8%E6%8E%A8%E5%BB%A3%E9%96%B1%E8%AE%80%E6%B4%A5%E8%B2%BC%E8%A8%88%E5%8A%83%E6%9B%B8-20261130.pdf"
+        },
+        {
+          "filename": "202627年度非華語學生津貼計劃書-20261130.pdf",
+          "title": "[2026-27proposal]",
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 167.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳香島中學/202627年度非華語學生津貼計劃書-20261130.pdf",
+          "source_url": "https://www.tko.heungto.net/attachment/upload/files/School%20Plans%20_%20Reports/%E9%9D%9E%E8%8F%AF%E8%AA%9E%E5%AD%B8%E7%94%9F/202627%E5%B9%B4%E5%BA%A6%E9%9D%9E%E8%8F%AF%E8%AA%9E%E5%AD%B8%E7%94%9F%E6%B4%A5%E8%B2%BC%E8%A8%88%E5%8A%83%E6%9B%B8-20261130.pdf"
+        },
+        {
+          "filename": "2627年度學校周年計劃-20261110.pdf",
+          "title": "[2026-27]",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 7,
+          "size_kb": 383.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/將軍澳香島中學/2627年度學校周年計劃-20261110.pdf",
+          "source_url": "https://www.tko.heungto.net/attachment/upload/files/School%20Plans%20_%20Reports/%E5%91%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E8%A8%88%E5%8A%83/2627%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E8%A8%88%E5%8A%83-20261110.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "關注事項 一、善用數字教育驅動學與教，深化自主學習文化氛圍",
+          "goal": "二、承傳中華優秀傳統，建立兼容並包的世界觀",
+          "strategies": "2026/27 年度學校周年計劃 4",
+          "evaluation": "—",
+          "source_file": "2627年度學校周年計劃-20261110.pdf"
+        },
+        {
+          "concern": "關注事項一：一、善用數字教育驅動學與教，深化自主學習文化氛圍",
+          "goal": "相關學習，提升學生的人工智",
+          "strategies": "人工智能/創科進階課程、比",
+          "evaluation": "學生能反思人工智能的使",
+          "source_file": "2627年度學校周年計劃-20261110.pdf"
+        },
+        {
+          "concern": "關注事項二、承傳中華優秀傳統，建立兼容並包的世界觀",
+          "goal": "助學生逐步培養正確的價值觀和態",
+          "strategies": "1) 透過「校本跨學科中華文化課程框",
+          "evaluation": "—",
+          "source_file": "2627年度學校周年計劃-20261110.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "1) 由外間機構舉辦的課堂以外的學習活動",
+          "source_file": "202627優化校本學習活動支援計劃書-20261130.pdf"
+        },
+        {
+          "text": "2) 本地或境外比賽/活動的報名費、交通費",
+          "source_file": "202627優化校本學習活動支援計劃書-20261130.pdf"
+        },
+        {
+          "text": "校本抽離式課程 聘請導師為各科資優生提供額外補",
+          "source_file": "202627多元學習津貼其他課程計劃書-20261130.pdf"
+        },
+        {
+          "text": "校本閱讀獎勵計劃:各級舉辦不同形式的活動和比賽，鼓勵學生閱讀及學習",
+          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+        },
+        {
+          "text": "舉辦講座，邀請作家、專業人士分享，鼓勵學生閱讀不同類型的書籍，培養",
+          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+        },
+        {
+          "text": "資助學生參加/報讀與關讀相關的活動或課程費用",
+          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+        },
+        {
+          "text": "1) 透過「校本跨學科中華文化課程框",
+          "source_file": "2627年度學校周年計劃-20261110.pdf"
+        },
+        {
+          "text": "課程中，有系統地學習正確價值觀、傳",
+          "source_file": "2627年度學校周年計劃-20261110.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "校本閱讀獎勵計劃:各級舉辦不同形式的活動和比賽，鼓勵學生閱讀及學習",
+          "source_file": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "filename": "202627多元學習津貼其他課程計劃書-20261130.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2026-2027",
+          "filename": "202627年度全方位學習津貼及姊妹學校交流計劃津貼計劃書-20261130.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "filename": "202627年度運用推廣閱讀津貼計劃書-20261130.pdf",
+          "summary": "讀相關的活動或課程費用 總支出 $ 66,176"
+        },
+        {
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "filename": "202627年度非華語學生津貼計劃書-20261130.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_11",
+      "school_name": "新界西貢坑口區鄭植之中學",
+      "doc_count": 16,
+      "parsed_count": 15,
+      "failed_count": 1,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼報告",
+        "全方位學習及姊妹學校津貼計劃",
+        "其他津貼計劃",
+        "姊妹學校津貼報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "生涯規劃",
+          "count": 94
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 24
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 20
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 19
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 17
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 16
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 14
+        },
+        {
+          "topic": "全方位學習",
+          "count": 13
+        }
+      ],
+      "all_topics": {
+        "STEAM／創科": 10,
+        "電子學習": 8,
+        "自主學習": 6,
+        "價值觀教育": 24,
+        "國民教育／國安": 19,
+        "精神健康／身心靈": 17,
+        "全方位學習": 13,
+        "姊妹學校": 20,
+        "閱讀推廣": 16,
+        "照顧學習多樣性": 14,
+        "生涯規劃": 94,
+        "英語／兩文三語": 8,
+        "AI／人工智能": 8,
+        "家長教育／家校": 3,
+        "非華語支援": 3
+      },
+      "docs": [
+        {
+          "filename": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf",
+          "title": " 2025-2026「全方位學習及姊妹學校津貼」運用報告",
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 5,
+          "size_kb": 397.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/25-26運用報告/2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "filename": "2025-2026「姊妹學校計劃津貼」運用報告.pdf",
+          "title": " 2025-2026「姊妹學校計劃津貼」運用報告",
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 1,
+          "size_kb": 131.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2025-2026「姊妹學校計劃津貼」運用報告.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/25-26運用報告/2025-2026「姊妹學校計劃津貼」運用報告.pdf"
+        },
+        {
+          "filename": "2026-2027 Native-speaking English Teacher Grant - School Plan.pdf",
+          "title": " 2026-2027 Native-speaking English Teacher Grant - School Plan",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 562.2,
+          "status": "scanned",
+          "note": "疑似掃描圖片 PDF（平均每頁僅 0 字）",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027 Native-speaking English Teacher Grant - School Plan.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/2026-2027 Native-speaking English Teacher Grant - School Plan.pdf"
+        },
+        {
+          "filename": "2026-2027「『智』啟學教」周年計劃.pdf",
+          "title": " 2026-2027「『智』啟學教」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 2,
+          "size_kb": 197.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「『智』啟學教」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「『智』啟學教」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「一筆過家長教育津貼」周年計劃.pdf",
+          "title": " 2026-2027「一筆過家長教育津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 157.3,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「一筆過家長教育津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「一筆過家長教育津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「中學學習支援津貼」周年計劃.pdf",
+          "title": " 2026-2027「中學學習支援津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 172.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「中學學習支援津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「中學學習支援津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「優化校本學習活動支援津貼」周年計劃.pdf",
+          "title": " 2026-2027「優化校本學習活動支援津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 2,
+          "size_kb": 227.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「優化校本學習活動支援津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「優化校本學習活動支援津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「全方位學習及姊妹學校津貼」周年計劃.pdf",
+          "title": " 2026-2027「全方位學習及姊妹學校津貼」周年計劃",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2026-2027",
+          "pages": 5,
+          "size_kb": 244.7,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「全方位學習及姊妹學校津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「全方位學習及姊妹學校津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「多元學習津貼 ─ 其他課程：資優教育課程」周年計劃.pdf",
+          "title": " 2026-2027「多元學習津貼 ─ 其他課程：資優教育課程」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 2,
+          "size_kb": 144.3,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「多元學習津貼 ─ 其他課程：資優教育課程」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「多元學習津貼 ─ 其他課程：資優教育課程」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「學校發展津貼」周年計劃.pdf",
+          "title": " 2026-2027「學校發展津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 155.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「學校發展津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「學校發展津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「推廣中華文化體驗活動一筆過津貼」周年計劃.pdf",
+          "title": " 2026-2027「推廣中華文化體驗活動一筆過津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 2,
+          "size_kb": 193.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「推廣中華文化體驗活動一筆過津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「推廣中華文化體驗活動一筆過津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「推廣自主語文學習（普通話）一筆過津貼」運用計劃.pdf",
+          "title": " 2026-2027「推廣自主語文學習（普通話）一筆過津貼」運用計劃",
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 143.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「推廣自主語文學習（普通話）一筆過津貼」運用計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「推廣自主語文學習（普通話）一筆過津貼」運用計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「推廣自主語文學習（英語）一筆過津貼」運用計劃.pdf",
+          "title": " 2026-2027「推廣自主語文學習（英語）一筆過津貼」運用計劃",
+          "doc_type": "其他津貼計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 150.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「推廣自主語文學習（英語）一筆過津貼」運用計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「推廣自主語文學習（英語）一筆過津貼」運用計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「推廣閱讀津貼」周年計劃.pdf",
+          "title": " 2026-2027「推廣閱讀津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 180.8,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「推廣閱讀津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「推廣閱讀津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「支援學校推動校園體育氛圍及「MVPA60」一筆過津貼」周年計劃.pdf",
+          "title": " 2026-2027「支援學校推動校園體育氛圍及「MVPA60」一筆過津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 192.0,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「支援學校推動校園體育氛圍及「MVPA60」一筆過津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「支援學校推動校園體育氛圍及「MVPA60」一筆過津貼」周年計劃.pdf"
+        },
+        {
+          "filename": "2026-2027「非華語學生綜合支援津貼」周年計劃.pdf",
+          "title": " 2026-2027「非華語學生綜合支援津貼」周年計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 1,
+          "size_kb": 117.8,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/新界西貢坑口區鄭植之中學/2026-2027「非華語學生綜合支援津貼」周年計劃.pdf",
+          "source_url": "https://www.cccss.edu.hk/uploads/pages/1/files/26-27周年計劃/2026-2027「非華語學生綜合支援津貼」周年計劃.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "核心發展主題：生涯規劃",
+          "goal": "文件高頻提及「生涯規劃」（共 94 次）",
+          "strategies": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
+          "evaluation": "$38,361.00 廣東懷集中學",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "concern": "核心發展主題：價值觀教育",
+          "goal": "文件高頻提及「價值觀教育」（共 24 次）",
+          "strategies": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
+          "evaluation": "$38,361.00 廣東懷集中學",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "concern": "核心發展主題：姊妹學校",
+          "goal": "文件高頻提及「姊妹學校」（共 20 次）",
+          "strategies": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
+          "evaluation": "$38,361.00 廣東懷集中學",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "究、體藝訓練及比賽、領袖培訓、社會服務、生涯規劃，以及境外學習和",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "學校透過校本學生活動經歷統計系統，掌握學生參與活動的廣度及持續性",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "本校期望善用津貼，將全方位學習與學科課程及學生成長需要結合",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "仁．情繫懷集」粵港姊妹學校交流團",
+          "source_file": "2025-2026「姊妹學校計劃津貼」運用報告.pdf"
+        },
+        {
+          "text": "選取合適的AI 培訓課程及比賽，推薦合適的學",
+          "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
+        },
+        {
+          "text": "舉辦AIOT 未來交通課程，讓學生運用感應器",
+          "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
+        },
+        {
+          "text": "組織學生參與相關比賽，透過專題研習測試及改",
+          "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
+        },
+        {
+          "text": "自學資源，因應階段成長需要制定課程主",
+          "source_file": "2026-2027「一筆過家長教育津貼」周年計劃.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "$38,361.00 廣東懷集中學",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "$48,729.08 廣東懷集中學",
+          "source_file": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf"
+        },
+        {
+          "text": "去年度餘額：$ 165,439.00",
+          "source_file": "2025-2026「姊妹學校計劃津貼」運用報告.pdf"
+        },
+        {
+          "text": "去年度餘額 ：$ 500,000.00",
+          "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
+        },
+        {
+          "text": "本年度預計餘額：$ 177,808.84",
+          "source_file": "2026-2027「『智』啟學教」周年計劃.pdf"
+        },
+        {
+          "text": "去年度餘額 ：$ 30,784.09",
+          "source_file": "2026-2027「一筆過家長教育津貼」周年計劃.pdf"
+        },
+        {
+          "text": "本年度預計餘款：$ 784.09",
+          "source_file": "2026-2027「一筆過家長教育津貼」周年計劃.pdf"
+        },
+        {
+          "text": "去年度餘額 ：$ 38,470.78",
+          "source_file": "2026-2027「中學學習支援津貼」周年計劃.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "2025-2026「全方位學習及姊妹學校津貼」運用報告.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "2025-2026「姊妹學校計劃津貼」運用報告.pdf",
+          "summary": "不同 的學習素材，分享學習成果。 $165,439.00 總數 : $16"
+        },
+        {
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "filename": "2026-2027「一筆過家長教育津貼」周年計劃.pdf",
+          "summary": "籌：麥翠紋老師 去年度餘額 ：$ 30,784.09 本年度預計餘款：$ 784.09；瀏覽次數、練習 完成情況。 $30,000.00 總數： $ 30,000"
+        },
+        {
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "filename": "2026-2027「中學學習支援津貼」周年計劃.pdf",
+          "summary": "估報告，任教老師觀察 及學生問卷 $178,400 總數： $1,440,2；$178,400 總數： $1,440,280 去年度餘額 ：$ 38,470.；1,440,280 去年度餘額 ：$ 38,470.78 本年度預計撥款：$ 1,287"
+        },
+        {
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "filename": "2026-2027「優化校本學習活動支援津貼」周年計劃.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2026-2027",
+          "filename": "2026-2027「全方位學習及姊妹學校津貼」周年計劃.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "filename": "2026-2027「多元學習津貼 ─ 其他課程：資優教育課程」周年計劃.pdf",
+          "summary": "完成訓練課程 黃天俊老師 $8,000.00 總數；總數： $93,000.00 去年度餘額 ：$ 66,54；000.00 去年度餘額 ：$ 66,546.00 本年度預計撥款：$ 75,600"
+        },
+        {
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "filename": "2026-2027「學校發展津貼」周年計劃.pdf",
+          "summary": "表及工 作紀錄 黃志堅副 校長 $337,680.00 總數：$337,68；680.00 本年度預計撥款：$ 548,324.00 本年度預計餘款：$ 210,66"
+        }
+      ]
+    },
+    {
+      "slug": "school_12",
+      "school_name": "景嶺書院",
+      "doc_count": 1,
+      "parsed_count": 1,
+      "failed_count": 0,
+      "years": [
+        "2025-2026"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "價值觀教育",
+          "count": 25
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 25
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 21
+        },
+        {
+          "topic": "STEAM／創科",
+          "count": 13
+        },
+        {
+          "topic": "全方位學習",
+          "count": 8
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 7
+        },
+        {
+          "topic": "電子學習",
+          "count": 5
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 4
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 7,
+        "STEAM／創科": 13,
+        "電子學習": 5,
+        "價值觀教育": 25,
+        "國民教育／國安": 2,
+        "精神健康／身心靈": 3,
+        "全方位學習": 8,
+        "姊妹學校": 21,
+        "閱讀推廣": 1,
+        "照顧學習多樣性": 4,
+        "生涯規劃": 4,
+        "英語／兩文三語": 25
+      },
+      "docs": [
+        {
+          "filename": "LWLSSG_plan_2025-2026_v3.pdf",
+          "title": "2025-2026 Life-wide Learning and Sister School Grant - Programme Plan",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 7,
+          "size_kb": 309.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/景嶺書院/LWLSSG_plan_2025-2026_v3.pdf",
+          "source_url": "https://www.kingling.edu.hk/sites/default/files/pdf/LWLSSG_plan_2025-2026_v3.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "核心發展主題：價值觀教育",
+          "goal": "文件高頻提及「價值觀教育」（共 25 次）",
+          "strategies": "A7 Digital Education, Artificial Intelligence and STEAM Education",
+          "evaluation": "Youth IT Ambassador Award",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        },
+        {
+          "concern": "核心發展主題：英語／兩文三語",
+          "goal": "文件高頻提及「英語／兩文三語」（共 25 次）",
+          "strategies": "A7 Digital Education, Artificial Intelligence and STEAM Education",
+          "evaluation": "Youth IT Ambassador Award",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        },
+        {
+          "concern": "核心發展主題：姊妹學校",
+          "goal": "文件高頻提及「姊妹學校」（共 21 次）",
+          "strategies": "A7 Digital Education, Artificial Intelligence and STEAM Education",
+          "evaluation": "Youth IT Ambassador Award",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "A7 Digital Education, Artificial Intelligence and STEAM Education",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        },
+        {
+          "text": "based STEAM activity)",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        },
+        {
+          "text": "To promote STEAM",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Youth IT Ambassador Award",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        },
+        {
+          "text": "Consumable: $20,000",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        },
+        {
+          "text": "Double Bass x 3 $40,000",
+          "source_file": "LWLSSG_plan_2025-2026_v3.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "LWLSSG_plan_2025-2026_v3.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_13",
+      "school_name": "港澳信義會慕德中學",
+      "doc_count": 6,
+      "parsed_count": 6,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼報告",
+        "全方位學習及姊妹學校津貼計劃",
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "生涯規劃",
+          "count": 220
+        },
+        {
+          "topic": "可持續發展／環保",
+          "count": 90
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 87
+        },
+        {
+          "topic": "全方位學習",
+          "count": 66
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 51
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 41
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 33
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 14
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 11,
+        "STEAM／創科": 6,
+        "電子學習": 6,
+        "自主學習": 6,
+        "價值觀教育": 51,
+        "國民教育／國安": 41,
+        "精神健康／身心靈": 14,
+        "全方位學習": 66,
+        "姊妹學校": 33,
+        "閱讀推廣": 87,
+        "生涯規劃": 220,
+        "英語／兩文三語": 10,
+        "可持續發展／環保": 90,
+        "家長教育／家校": 14
+      },
+      "docs": [
+        {
+          "filename": "2025-2026 全方位學習及姊妹學校津貼報告.pdf",
+          "title": "2025-2026 報告",
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 4,
+          "size_kb": 1017.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/港澳信義會慕德中學/2025-2026 全方位學習及姊妹學校津貼報告.pdf",
+          "source_url": "https://www.qmss.edu.hk/sites/default/files/download/2025-2026%20%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%A7%8A%E5%A6%B9%E5%AD%B8%E6%A0%A1%E6%B4%A5%E8%B2%BC%E5%A0%B1%E5%91%8A.pdf"
+        },
+        {
+          "filename": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf",
+          "title": "2025-2026 計劃",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 4,
+          "size_kb": 689.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/港澳信義會慕德中學/2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf",
+          "source_url": "https://www.qmss.edu.hk/sites/default/files/download/2025-2026%20%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%A7%8A%E5%A6%B9%E5%AD%B8%E6%A0%A1%E6%B4%A5%E8%B2%BC%E8%A8%88%E5%8A%83-v2.pdf"
+        },
+        {
+          "filename": "2025-2026 學校周年報告.pdf",
+          "title": "2025-2026 報告",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 9,
+          "size_kb": 221.3,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/港澳信義會慕德中學/2025-2026 學校周年報告.pdf",
+          "source_url": "https://www.qmss.edu.hk/sites/default/files/download/2025-2026%20%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf"
+        },
+        {
+          "filename": "2025-2026升學及生涯規劃指導組周年報告.pdf",
+          "title": "2025-2026 報告",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 13,
+          "size_kb": 655.3,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/港澳信義會慕德中學/2025-2026升學及生涯規劃指導組周年報告.pdf",
+          "source_url": "https://www.qmss.edu.hk/sites/default/files/download/2025-2026%E5%8D%87%E5%AD%B8%E5%8F%8A%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E6%8C%87%E5%B0%8E%E7%B5%84%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf"
+        },
+        {
+          "filename": "2026-2027 升學及生涯規劃指導組周年計劃.pdf",
+          "title": "2026-2027 計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 15,
+          "size_kb": 677.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/港澳信義會慕德中學/2026-2027 升學及生涯規劃指導組周年計劃.pdf",
+          "source_url": "https://www.qmss.edu.hk/sites/default/files/download/2026-2027%20%E5%8D%87%E5%AD%B8%E5%8F%8A%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E6%8C%87%E5%B0%8E%E7%B5%84%E5%91%A8%E5%B9%B4%E8%A8%88%E5%8A%83.pdf"
+        },
+        {
+          "filename": "2026-2027 學校周年計劃.pdf",
+          "title": "2026-2027 計劃",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 11,
+          "size_kb": 694.6,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/港澳信義會慕德中學/2026-2027 學校周年計劃.pdf",
+          "source_url": "https://www.qmss.edu.hk/sites/default/files/download/2026-2027%20%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E8%A8%88%E5%8A%83.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "關注事項一 提升學風，加強學習效能感",
+          "goal": "目標I：塑造並加強閱讀文化",
+          "strategies": " 學校本年度積極透過不同策略，加強校內閱讀氛圍",
+          "evaluation": " 持份者問卷顯示，約有六成半學生表示「只有在必要時才讀」",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "concern": "關注事項二 願景：榮神益人",
+          "goal": "目標I：建立成長思維，提升學生自信",
+          "strategies": " 推動成長思維與失敗教育：學生輔導組落實推行成長思維活",
+          "evaluation": "升至1 0 0 以上，可見正向思維教育上的成效",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "concern": "關注事項三(構建可持續發展的校園)",
+          "goal": "目標：加強校園環保氛圍(SDG 7、12、13)，包括教育、行動、措施及設施",
+          "strategies": "及環境保護署舉辦之「工作影子計劃」，透過職場體驗實踐，引導學生深入認識",
+          "evaluation": "大部分團員表現優異，成功考取環境及生態局綠色校園環保大使「基礎環保章」",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "concern": "關注事項二 :校風及學生支援範疇",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "2026-2027 學校周年計劃.pdf"
+        },
+        {
+          "concern": "關注事項三 :行政領導與資源管理範疇",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "2026-2027 學校周年計劃.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "透過參觀民用航空雷達設施，增強學生對科學及AI方面生涯規",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
+        },
+        {
+          "text": "2. 讓同學能夠透過實地考察活動，學習收集及分析數據的技",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
+        },
+        {
+          "text": "1. 透過職業體驗活動，加強學生對自己及職業的了解和認識",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
+        },
+        {
+          "text": "透過班會策劃或學校規劃的活動，讓學生締造共同經歷",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
+        },
+        {
+          "text": "透過工作坊教授中一及中二級班會領袖統籌活動",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
+        },
+        {
+          "text": "參觀民用航空雷達設施，透過和專家對談了解颱風的追蹤和",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf"
+        },
+        {
+          "text": " 學校本年度積極透過不同策略，加強校內閱讀氛圍",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "text": " 各科組透過「閱讀萬花筒」推行至少一項科本閱讀活動，深化",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "共建和諧社區服務計劃有高達 93.3% 的學生能體會「關懷他人‧不計回報」的精神",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
+        },
+        {
+          "text": "活動成效顯著，學生對交流活動的滿意度及學習目的達成度均高達 90%",
+          "source_file": "2025-2026 全方位學習及姊妹學校津貼報告.pdf"
+        },
+        {
+          "text": "操行考量、提早關注學習表現欠佳學生、提供適切獎勵肯定學",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "text": "大部分團員表現優異，成功考取環境及生態局綠色校園環保大使「基礎環保章」",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "text": "態局「可持續發展社區項目獎」，足證推廣工作的深度與影響力",
+          "source_file": "2025-2026 學校周年報告.pdf"
+        },
+        {
+          "text": "1.7 透過舉辦書中尋寶計劃，每月閱讀之星獎勵計",
+          "source_file": "2026-2027 學校周年計劃.pdf"
+        },
+        {
+          "text": "2.3 運用家課繳交數據，給予獎勵及榮譽肯定交齊",
+          "source_file": "2026-2027 學校周年計劃.pdf"
+        },
+        {
+          "text": "鞏固初中筆記文化，透過獎勵與明確指引",
+          "source_file": "2026-2027 學校周年計劃.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "2025-2026 全方位學習及姊妹學校津貼報告.pdf",
+          "summary": "LHW2) $405,864.00 $1,262,074.27 （整體而言，學校如何善用本津貼為學"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "2025-2026 全方位學習及姊妹學校津貼計劃-v2.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_14",
+      "school_name": "萬鈞匯知中學",
+      "doc_count": 2,
+      "parsed_count": 2,
+      "failed_count": 0,
+      "years": [
+        "2025-2026"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼報告",
+        "全方位學習及姊妹學校津貼計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "姊妹學校",
+          "count": 31
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 28
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 23
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 18
+        },
+        {
+          "topic": "全方位學習",
+          "count": 17
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 5
+        },
+        {
+          "topic": "STEAM／創科",
+          "count": 3
+        },
+        {
+          "topic": "自主學習",
+          "count": 3
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 1,
+        "STEAM／創科": 3,
+        "自主學習": 3,
+        "價值觀教育": 23,
+        "國民教育／國安": 28,
+        "精神健康／身心靈": 18,
+        "全方位學習": 17,
+        "姊妹學校": 31,
+        "生涯規劃": 5,
+        "電子學習": 1
+      },
+      "docs": [
+        {
+          "filename": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf",
+          "title": "2025-2026 Life-wide Learning and Sister School Grant Plan",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 3,
+          "size_kb": 388.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/萬鈞匯知中學/2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf",
+          "source_url": "https://www.mkqc.edu.hk/sites/default/files/files/2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "filename": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf",
+          "title": "2025-2026 Life-wide Learning and Sister School Grant Report",
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 3,
+          "size_kb": 459.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/萬鈞匯知中學/4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf",
+          "source_url": "https://www.mkqc.edu.hk/sites/default/files/files/4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "核心發展主題：姊妹學校",
+          "goal": "文件高頻提及「姊妹學校」（共 31 次）",
+          "strategies": "A7 數字數育、人工智能、STEAM教育",
+          "evaluation": "$40,000.00 柳州市民族高中",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "concern": "核心發展主題：國民教育／國安",
+          "goal": "文件高頻提及「國民教育／國安」（共 28 次）",
+          "strategies": "A7 數字數育、人工智能、STEAM教育",
+          "evaluation": "$40,000.00 柳州市民族高中",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "concern": "核心發展主題：價值觀教育",
+          "goal": "文件高頻提及「價值觀教育」（共 23 次）",
+          "strategies": "A7 數字數育、人工智能、STEAM教育",
+          "evaluation": "$40,000.00 柳州市民族高中",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "A7 數字數育、人工智能、STEAM教育",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用計劃上載至學校網頁",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "text": "第2項：整體評估及反思運用津貼籌辦／參與全方位學習活動的成效（請整體評估津貼的運用成效，並思考如何進一步善用津貼，不必深究每項活動的推行情況）",
+          "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
+        },
+        {
+          "text": "宗旨？如何支援學生參與配合課程的全方位學習活動？）",
+          "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
+        },
+        {
+          "text": "（整體而言，學校如何善用本津貼為學生安排適切的全方位學習活動？學生在參與全方位學習",
+          "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "$40,000.00 柳州市民族高中",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "text": "$80,000.00 柳州市第六中學",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "text": "$10,000.00 柳州市第六中學",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf"
+        },
+        {
+          "text": "$78,259.40 柳州市民族高中",
+          "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
+        },
+        {
+          "text": "$86,036.75 柳州市民族高中、柳州",
+          "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
+        },
+        {
+          "text": "$30,071.00 蕭山區南陽初級中學",
+          "source_file": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua__1.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "4.12.1_2025-2026quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_yun_yong_bao_gao_.pdf",
+          "summary": "「姊妹學校津貼」部分津貼額的5%） $4,163.40 $0.00 校長及教師因履行職務關"
+        }
+      ]
+    },
+    {
+      "slug": "school_15",
+      "school_name": "迦密主恩中學",
+      "doc_count": 2,
+      "parsed_count": 2,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "英語／兩文三語",
+          "count": 189
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 121
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 92
+        },
+        {
+          "topic": "電子學習",
+          "count": 44
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 41
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 41
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 36
+        },
+        {
+          "topic": "全方位學習",
+          "count": 31
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 41,
+        "STEAM／創科": 23,
+        "電子學習": 44,
+        "自主學習": 4,
+        "價值觀教育": 25,
+        "精神健康／身心靈": 28,
+        "全方位學習": 31,
+        "姊妹學校": 36,
+        "閱讀推廣": 92,
+        "照顧學習多樣性": 27,
+        "生涯規劃": 41,
+        "英語／兩文三語": 189,
+        "可持續發展／環保": 10,
+        "家長教育／家校": 19,
+        "國民教育／國安": 121
+      },
+      "docs": [
+        {
+          "filename": "Annual_School_Plan_2627.pdf",
+          "title": "Annual School Plan 2026/27",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 22,
+          "size_kb": 1320.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/迦密主恩中學/Annual_School_Plan_2627.pdf",
+          "source_url": "https://www.cdgfss.edu.hk/attachment/upload/files/1.6-School%20Plans%2C%20Reports%20%26%20Guidelines/Annual_School_Plan_2627.pdf"
+        },
+        {
+          "filename": "Annual_School_Report_2526.pdf",
+          "title": "Annual School Report 2025/26",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 57,
+          "size_kb": 1960.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/迦密主恩中學/Annual_School_Report_2526.pdf",
+          "source_url": "https://www.cdgfss.edu.hk/attachment/upload/files/1.6-School%20Plans%2C%20Reports%20%26%20Guidelines/Annual_School_Report_2526.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "Major Concern 1: Empowering students to be future-ready learners with the skills, knowledg…",
+          "goal": "Sustainable Development Goals and",
+          "strategies": "Strategies / Tasks",
+          "evaluation": "Feedback and follow-up actions from the previous school year",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        },
+        {
+          "concern": "Major Concern 2: Developing students into future-ready leaders through a supportive, innov…",
+          "goal": " Robust progress has been made towards developing students into future-ready leaders, underpinned by high student satisfaction in mental health, lead…",
+          "strategies": "life planning initiatives. The school successfully enhanced campus well-being through the 4Rs framework, dedicated class teacher periods, and well-rec…",
+          "evaluation": "Feedback and follow-up actions from the previous school year",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": " While AI technology has been integrated into our classrooms, teachers have noted that its misuse can compromise original thought and erode language…",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        },
+        {
+          "text": "safeguard academic integrity and minimise digital distractions, the school will implement stricter subject-specific guidelines for iPad and AI usage.",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        },
+        {
+          "text": "1.3.1 Adopt the “AI+ Curriculum”",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        },
+        {
+          "text": "intelligence (AI) integration.",
+          "source_file": "Annual_School_Report_2526.pdf"
+        },
+        {
+          "text": "Through immersive, project-based learning in STEAM, Humanities, Languages, and the Arts",
+          "source_file": "Annual_School_Report_2526.pdf"
+        },
+        {
+          "text": "system videos, participated in STEAM projects, measured real-time MTR acceleration, and",
+          "source_file": "Annual_School_Report_2526.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "and mindsets to thrive in future challenges",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        },
+        {
+          "text": "Empowering students to be future-ready learners with the skills, knowledge and mindsets to thrive in future challenges",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        },
+        {
+          "text": "c) Promote a Growth Mindset through morning",
+          "source_file": "Annual_School_Plan_2627.pdf"
+        },
+        {
+          "text": "students to be future-ready learners with the skills, knowledge, and mindsets to thrive in future",
+          "source_file": "Annual_School_Report_2526.pdf"
+        },
+        {
+          "text": "mindsets to thrive in future challenges",
+          "source_file": "Annual_School_Report_2526.pdf"
+        },
+        {
+          "text": "with peers for DSE preparation; and Mathematics, Biology, and History utilised routine peer",
+          "source_file": "Annual_School_Report_2526.pdf"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "slug": "school_16",
+      "school_name": "香港華人基督教聯會真道書院",
+      "doc_count": 7,
+      "parsed_count": 7,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼報告",
+        "全方位學習及姊妹學校津貼計劃",
+        "姊妹學校津貼報告",
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "英語／兩文三語",
+          "count": 208
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 91
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 61
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 48
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 39
+        },
+        {
+          "topic": "電子學習",
+          "count": 37
+        },
+        {
+          "topic": "照顧學習多樣性",
+          "count": 35
+        },
+        {
+          "topic": "AI／人工智能",
+          "count": 28
+        }
+      ],
+      "all_topics": {
+        "電子學習": 37,
+        "姊妹學校": 39,
+        "生涯規劃": 61,
+        "家長教育／家校": 10,
+        "國民教育／國安": 48,
+        "全方位學習": 16,
+        "AI／人工智能": 28,
+        "價值觀教育": 15,
+        "精神健康／身心靈": 23,
+        "STEAM／創科": 21,
+        "閱讀推廣": 91,
+        "照顧學習多樣性": 35,
+        "英語／兩文三語": 208,
+        "自主學習": 2,
+        "非華語支援": 4,
+        "可持續發展／環保": 2
+      },
+      "docs": [
+        {
+          "filename": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf",
+          "title": "2025-2026 Grant for the Sister School Scheme (Campus I) ReportView",
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 4,
+          "size_kb": 355.9,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港華人基督教聯會真道書院/03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf",
+          "source_url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/03_2025-2026%20Grant%20for%20the%20Sister%20School%20Scheme%20%28Campus%20I%29%20Report.pdf"
+        },
+        {
+          "filename": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf",
+          "title": "2025-2026 Grant for the Sister School Scheme (Campus II) ReportView",
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 4,
+          "size_kb": 353.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港華人基督教聯會真道書院/04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf",
+          "source_url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/04_2025-2026%20Grant%20for%20the%20Sister%20School%20Scheme%20%28Campus%20II%29%20Report.pdf"
+        },
+        {
+          "filename": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf",
+          "title": "2025-2026_Life-wide Learning and Sister School Scheme (Campus I) ReportView",
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 2,
+          "size_kb": 303.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港華人基督教聯會真道書院/05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf",
+          "source_url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/05_2025-2026_Life-wide%20Learning%20and%20%20Sister%20School%20Scheme%20%28Campus%20I%29%20Report.pdf"
+        },
+        {
+          "filename": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第一校舍.pdf",
+          "title": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第一校舍View",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 1,
+          "size_kb": 350.2,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港華人基督教聯會真道書院/2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第一校舍.pdf",
+          "source_url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/2025-2026%20%E5%AD%B8%E5%B9%B4%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%A7%8A%E5%A6%B9%E5%AD%B8%E6%A0%A1%E6%B4%A5%E8%B2%BC_%E9%81%8B%E7%94%A8%E8%A8%88%E5%8A%83_%E7%AC%AC%E4%B8%80%E6%A0%A1%E8%88%8D.pdf"
+        },
+        {
+          "filename": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第二校舍.pdf",
+          "title": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第二校舍View",
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "pages": 1,
+          "size_kb": 350.7,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港華人基督教聯會真道書院/2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第二校舍.pdf",
+          "source_url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/2025-2026%20%E5%AD%B8%E5%B9%B4%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%A7%8A%E5%A6%B9%E5%AD%B8%E6%A0%A1%E6%B4%A5%E8%B2%BC_%E9%81%8B%E7%94%A8%E8%A8%88%E5%8A%83_%E7%AC%AC%E4%BA%8C%E6%A0%A1%E8%88%8D.pdf"
+        },
+        {
+          "filename": "Logos Academy Annual School Plan 2026-2027.pdf",
+          "title": "2026-2027 Logos Academy Annual School PlanView",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 14,
+          "size_kb": 705.6,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港華人基督教聯會真道書院/Logos Academy Annual School Plan 2026-2027.pdf",
+          "source_url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/Logos%20Academy%20Annual%20School%20Plan%202026-2027.pdf"
+        },
+        {
+          "filename": "Logos Academy Annual School Report 2025-2026.pdf",
+          "title": "2025-2026 Logos Academy Annual School ReportView",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 51,
+          "size_kb": 1391.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港華人基督教聯會真道書院/Logos Academy Annual School Report 2025-2026.pdf",
+          "source_url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/Logos%20Academy%20Annual%20School%20Report%202025-2026.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "Major Concern 1: Refining the through-train curriculum of the three key learning",
+          "goal": "To optimise progressive targets on knowledge framework and generic skills at different",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
+        },
+        {
+          "concern": "Major Concern 2: Fostering an environment for students to become moral and healthy",
+          "goal": "To cultivate students a sense of nationhood, national identity and affection for the nation",
+          "strategies": "strategic, whole-school alignment under the active governance of senior management. The",
+          "evaluation": "In direct alignment with the 2024–25 academic review, the school translated previous evaluations",
+          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "本校曾舉辦的姊妹學校活動所涵蓋層面及有關資料如下",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "甲. 管理層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "乙. 教師層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "source_file": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "丙. 學生層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "source_file": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf"
+        },
+        {
+          "text": "丁. 家長層面（*已舉辦 / *未有舉辦）(*請刪去不適用者)",
+          "source_file": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf"
+        },
+        {
+          "text": "有關交流活動的時間安排 [如適用，請註明]",
+          "source_file": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf"
+        },
+        {
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用報告上載至學校網頁",
+          "source_file": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf"
+        },
+        {
+          "text": "第2項：整體評估及反思運用津貼籌辦／參與全方位學習活動的成效（請整體評估津貼的運用成效，並思考如何進一步善用津貼，不必深究每項活動的推行情況）",
+          "source_file": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "These reforms were reflected in exceptionally strong academic outcomes, including record IBDP and HKDSE performance and a continued",
+          "source_file": "Logos Academy Annual School Plan 2026-2027.pdf"
+        },
+        {
+          "text": "5.4 Highlights of Non-academic Awards obtained by students of Logos Academy in 2025-2026",
+          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
+        },
+        {
+          "text": "themselves strongly to professional development and have an international mindset.",
+          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
+        },
+        {
+          "text": "Education (HKDSE) and International Baccalaureate Diploma Programme (IBDP) curricula. In the",
+          "source_file": "Logos Academy Annual School Report 2025-2026.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "03_2025-2026 Grant for the Sister School Scheme (Campus I) Report.pdf",
+          "summary": "註:不可超過學年津貼額的20%) HK$ 33,087.80 N4  視像交流設備及其他；K$ N9  學年總開支 HK$ 118,195.68 N10  沒有任何開支"
+        },
+        {
+          "doc_type": "姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "04_2025-2026 Grant for the Sister School Scheme (Campus II) Report.pdf",
+          "summary": "註:不可超過學年津貼額的20%) HK$ 33,087.80 N4  視像交流設備及其他；K$ N9  學年總開支 HK$ 86,644.70 N10  沒有任何開支"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "05_2025-2026_Life-wide Learning and Sister School Scheme (Campus I) Report.pdf",
+          "summary": "貼」部分津貼額的5%） $0.00 $2,566.67 校長及教師因履行職務關係而在內地參"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第一校舍.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        },
+        {
+          "doc_type": "全方位學習及姊妹學校津貼計劃",
+          "year": "2025-2026",
+          "filename": "2025-2026 學年全方位學習及姊妹學校津貼_運用計劃_第二校舍.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    },
+    {
+      "slug": "school_17",
+      "school_name": "香港道教聯合會圓玄學院第三中學",
+      "doc_count": 2,
+      "parsed_count": 2,
+      "failed_count": 0,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "doc_types": [
+        "學校周年報告",
+        "學校周年計劃"
+      ],
+      "top_topics": [
+        {
+          "topic": "國民教育／國安",
+          "count": 205
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 133
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 92
+        },
+        {
+          "topic": "閱讀推廣",
+          "count": 89
+        },
+        {
+          "topic": "電子學習",
+          "count": 88
+        },
+        {
+          "topic": "全方位學習",
+          "count": 63
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 55
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 49
+        }
+      ],
+      "all_topics": {
+        "AI／人工智能": 33,
+        "STEAM／創科": 38,
+        "電子學習": 88,
+        "自主學習": 8,
+        "價值觀教育": 133,
+        "國民教育／國安": 205,
+        "精神健康／身心靈": 49,
+        "全方位學習": 63,
+        "姊妹學校": 31,
+        "閱讀推廣": 89,
+        "照顧學習多樣性": 36,
+        "生涯規劃": 92,
+        "英語／兩文三語": 55,
+        "非華語支援": 40,
+        "家長教育／家校": 12,
+        "可持續發展／環保": 5
+      },
+      "docs": [
+        {
+          "filename": "2f46e7bccc10423b84fd3bb9dd47d595.pdf",
+          "title": "2026-2027 周年校務計劃書",
+          "doc_type": "學校周年計劃",
+          "year": "2026-2027",
+          "pages": 47,
+          "size_kb": 3531.4,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港道教聯合會圓玄學院第三中學/2f46e7bccc10423b84fd3bb9dd47d595.pdf",
+          "source_url": "https://www.hktayy3.edu.hk/download/document/2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "filename": "8e503f2e0f6f4bcbba677964eda9b65f.pdf",
+          "title": "2025-2026 周年校務報告",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 106,
+          "size_kb": 4047.6,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/香港道教聯合會圓玄學院第三中學/8e503f2e0f6f4bcbba677964eda9b65f.pdf",
+          "source_url": "https://www.hktayy3.edu.hk/download/document/8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "關注事項1： 讓學生展現「懂尊重、具責任、能堅毅、善",
+          "goal": "抗逆」的優良素質，成為身心康健的青年",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "concern": "關注事項2： 深化電子學習，提升資訊素養，培養學生成",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "concern": "關注事項3： 培育學生成為珍視中華文化、尊重多元社會",
+          "goal": "「學校發展津貼」評估報告",
+          "strategies": "新高中課程（高中一至高中三）",
+          "evaluation": "—",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "concern": "關注事項1：培育學生具備堅毅、責任感、尊重他人及抗",
+          "goal": "—",
+          "strategies": "—",
+          "evaluation": "—",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "「多元學習津貼 (其他課程 : 資優教育課程)」計劃",
+          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "text": "推行「道化教育」，並以「明道立德」為校訓，透過品德和學業兼備的全人教育",
+          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "text": "培養學生客觀理性的思維能力，透過公民及社會教育認識個人、社會及國",
+          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "text": "「多元學習津貼 (其他課程 : 資優教育課程 )」報告",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "text": "關注事項2： 透過電子學習及閱讀，強化學生學習動機",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "text": "關注事項3：加強STEAM 教育發展，優化課程及活動",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "1.8.3 舉辦「好人好事」獎勵，早會表揚學生的正面行為",
+          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "text": "1.8.1 優化「做得好」全校性電子獎勵計劃，例如：善用統",
+          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "text": "2.1.4 安排在「電子學習」或「資訊素養」表現優異的教師",
+          "source_file": "2f46e7bccc10423b84fd3bb9dd47d595.pdf"
+        },
+        {
+          "text": "香港中學文憑試(HKDSE)成績",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "text": "文作為第二語言科榮獲行政長官卓越教學獎─中國語文教育的",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        },
+        {
+          "text": "方，如何可以團結科內老師，創造卓越，讓不同科組從中借鏡",
+          "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "slug": "school_18",
+      "school_name": "馬錦明慈善基金馬陳端喜紀念中學",
+      "doc_count": 4,
+      "parsed_count": 4,
+      "failed_count": 0,
+      "years": [
+        "2025-2026"
+      ],
+      "doc_types": [
+        "全方位學習及姊妹學校津貼報告",
+        "全方位學習津貼報告",
+        "全方位學習津貼計劃",
+        "學校周年報告"
+      ],
+      "top_topics": [
+        {
+          "topic": "閱讀推廣",
+          "count": 86
+        },
+        {
+          "topic": "價值觀教育",
+          "count": 56
+        },
+        {
+          "topic": "全方位學習",
+          "count": 46
+        },
+        {
+          "topic": "精神健康／身心靈",
+          "count": 42
+        },
+        {
+          "topic": "姊妹學校",
+          "count": 40
+        },
+        {
+          "topic": "國民教育／國安",
+          "count": 38
+        },
+        {
+          "topic": "生涯規劃",
+          "count": 38
+        },
+        {
+          "topic": "英語／兩文三語",
+          "count": 29
+        }
+      ],
+      "all_topics": {
+        "電子學習": 9,
+        "自主學習": 8,
+        "國民教育／國安": 38,
+        "全方位學習": 46,
+        "姊妹學校": 40,
+        "英語／兩文三語": 29,
+        "AI／人工智能": 12,
+        "STEAM／創科": 20,
+        "價值觀教育": 56,
+        "精神健康／身心靈": 42,
+        "照顧學習多樣性": 12,
+        "生涯規劃": 38,
+        "閱讀推廣": 86,
+        "可持續發展／環保": 5,
+        "家長教育／家校": 8
+      },
+      "docs": [
+        {
+          "filename": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf",
+          "title": "2025-2026 全方位學習及姊妹學校津貼報告書",
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "pages": 3,
+          "size_kb": 365.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/馬錦明慈善基金馬陳端喜紀念中學/2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf",
+          "source_url": "https://www.mcdhmc.edu.hk/sites/default/files/files/2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "filename": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf",
+          "title": "2025-2026 全方位學習津貼報告書",
+          "doc_type": "全方位學習津貼報告",
+          "year": "2025-2026",
+          "pages": 4,
+          "size_kb": 460.1,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/馬錦明慈善基金馬陳端喜紀念中學/2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf",
+          "source_url": "https://www.mcdhmc.edu.hk/sites/default/files/files/2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "filename": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf",
+          "title": "2025-2026 全方位學習津貼計劃",
+          "doc_type": "全方位學習津貼計劃",
+          "year": "2025-2026",
+          "pages": 5,
+          "size_kb": 476.7,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/馬錦明慈善基金馬陳端喜紀念中學/2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf",
+          "source_url": "https://www.mcdhmc.edu.hk/sites/default/files/files/2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf"
+        },
+        {
+          "filename": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf",
+          "title": "2025-2026 學校周年報告",
+          "doc_type": "學校周年報告",
+          "year": "2025-2026",
+          "pages": 45,
+          "size_kb": 1809.5,
+          "status": "ok",
+          "note": "",
+          "rel_path": "downloads/馬錦明慈善基金馬陳端喜紀念中學/2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf",
+          "source_url": "https://www.mcdhmc.edu.hk/sites/default/files/files/2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
+        }
+      ],
+      "concerns": [
+        {
+          "concern": "關注事項一： 開展多元學習，深化廣泛閱讀，擴闊學生視野，提升學習效能",
+          "goal": "學校以培養學生成為「自主」學習者為目標，各科設計預習課業預習課業，以「溫故",
+          "strategies": "學校致力透過全方位達致拔尖、提中和補底，針對不同學生需要提供相應的課程和學",
+          "evaluation": "持份者問卷中「課堂內外，我能主動學習",
+          "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
+        },
+        {
+          "concern": "關注事項二： 實踐基督教價值觀；促進學生精神健康；拓寬視野規劃人生；推動學生",
+          "goal": "領袖、提升學生自信及推動全人發展方面均取得顯著成效",
+          "strategies": "界公民」為目標，全面推行多元化的價值觀與國民教育",
+          "evaluation": "期最少舉行一次訓練，並期望超過六成幹事認同訓練成效",
+          "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
+        }
+      ],
+      "strategies": [
+        {
+          "text": "為提高透明度及根據一貫安排，學校須把經校董會／法團校董會／學校管理委員會審批的「全方位學習及姊妹學校津貼」運用報告上載至學校網頁",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "習宗旨？如何支援學生參與配合課程的全方位學習活動？）",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "（整體而言，學校如何善用本津貼為學生安排適切的全方位學習活動？學生在參與全方位學習",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "本地活動︰在不同學科／跨學科／課程範疇組織全方位學習活動，提升學習效能，或按學生的興趣和能力，組織多元化全方位學習活動，發展學生潛能，建立正確的價值觀和態度",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "第1項：舉辦／參加全方位學習活動",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "境外活動︰舉辦或參加境外活動／境外比賽，擴闊學生視野",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "A7 數字數育、人工智能、STEAM教育",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf"
+        },
+        {
+          "text": "STEAM 工作坊 (跨體育領域)",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "$47,687.84 中山紀念中學火炬二中",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "收入：$601,500.00 (全方位) + $165,000.00 (姊妹)",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "盈餘：$576,536.60 (全方位) + $117,312.16 (姊妹) (帶下一學年)",
+          "source_file": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf"
+        },
+        {
+          "text": "「國家安全學習日」中一至中五級考察活動中，高達93.8%的學生對活動表示滿意，更",
+          "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
+        },
+        {
+          "text": "卷中，更錄得高達100%的全面正面回饋，全體隊員對參與升旗隊感到滿意與自豪、認",
+          "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
+        },
+        {
+          "text": "114（P 達82.5%），明顯高於全港平均水平",
+          "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf"
+        }
+      ],
+      "grants": [
+        {
+          "doc_type": "全方位學習及姊妹學校津貼報告",
+          "year": "2025-2026",
+          "filename": "2025-2026_quan_fang_wei_xue_xi_ji_zi_mei_xue_xiao_jin_tie_bao_gao_shu_.pdf",
+          "summary": "黎國熙 (已離職) 職位： 收入：$601,500.00 (全方位) + $165,000."
+        },
+        {
+          "doc_type": "全方位學習津貼報告",
+          "year": "2025-2026",
+          "filename": "2025-2026_quan_fang_wei_xue_xi_jin_tie_bao_gao_shu_.pdf",
+          "summary": "請於上方插入新行。） 11,108 $418,337.07 第1.1項總開支 1.2 1 大"
+        },
+        {
+          "doc_type": "全方位學習津貼計劃",
+          "year": "2025-2026",
+          "filename": "2025-2026_quan_fang_wei_xue_xi_jin_tie_yun_yong_ji_hua_.pdf",
+          "summary": "詳見原文件（未自動擷取明確金額摘要）"
+        }
+      ]
+    }
+  ]
+}
