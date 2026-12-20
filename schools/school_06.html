@@ -6,332 +6,365 @@
 <title>基督教宣道會宣基中學｜學校文件摘要</title>
 <style>
 :root {
-  --bg: #f1f5f9;
+  --bg: #f8fafc;
   --surface: #ffffff;
   --ink: #0f172a;
+  --ink-soft: #334155;
   --muted: #64748b;
-  --line: #e2e8f0;
-  --primary: #1d4ed8;
-  --primary-soft: #dbeafe;
-  --accent: #0f766e;
-  --accent-soft: #ccfbf1;
+  --line: #e5e7eb;
+  --line-soft: #f1f5f9;
+  --primary: #1e40af;
+  --primary-soft: #eff6ff;
+  --teal: #0f766e;
+  --teal-soft: #f0fdfa;
   --warn: #b45309;
-  --warn-soft: #fef3c7;
-  --radius: 14px;
-  --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+  --warn-soft: #fffbeb;
+  --radius: 10px;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  font-family: "Microsoft JhengHei", "PingFang HK", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+  font-family: "PingFang HK", "Microsoft JhengHei", "Noto Sans TC", system-ui, -apple-system, sans-serif;
   background: var(--bg);
   color: var(--ink);
-  line-height: 1.58;
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 a { color: var(--primary); text-decoration: none; }
 a:hover { text-decoration: underline; }
-.wrap { max-width: 1320px; margin: 0 auto; padding: 20px 18px 48px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 56px; }
 
-.hero {
-  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 58%, #0f766e 100%);
-  color: #fff;
-  border-radius: 18px;
-  padding: 28px 30px;
-  box-shadow: var(--shadow);
-  margin-bottom: 20px;
-}
-.hero h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: 0.01em; }
-.hero p { margin: 0; opacity: 0.9; font-size: 0.95rem; }
-
-.kpi-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 14px;
-  margin-bottom: 20px;
-}
-.kpi-card {
-  background: var(--surface);
-  border-radius: var(--radius);
-  padding: 18px 20px;
-  box-shadow: var(--shadow);
-  border-top: 4px solid var(--primary);
-}
-.kpi-card.teal { border-top-color: var(--accent); }
-.kpi-card.indigo { border-top-color: #4f46e5; }
-.kpi-card.amber { border-top-color: #d97706; }
-.kpi-label { font-size: 0.84rem; color: var(--muted); margin-bottom: 6px; }
-.kpi-val { font-size: 1.9rem; font-weight: 700; color: var(--ink); line-height: 1.1; }
-.kpi-sub { font-size: 0.78rem; color: var(--muted); margin-top: 6px; }
-
-.chart-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+/* Header */
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
   gap: 16px;
-  margin-bottom: 22px;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.page-header h1 {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.page-header .subtitle {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* Compact inline metrics */
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.metric {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.metric-label { font-size: 0.78rem; color: var(--muted); }
+.metric-value { font-size: 1.45rem; font-weight: 700; color: var(--ink); margin-top: 2px; }
+.metric-note { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+
+/* Panels & grids */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.grid-2-equal {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
 }
 .panel {
   background: var(--surface);
+  border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 20px 22px;
-  box-shadow: var(--shadow);
+  padding: 18px 20px;
   margin-bottom: 20px;
 }
+.grid-2 .panel, .grid-2-equal .panel { margin-bottom: 0; }
 .panel h2 {
-  margin: 0 0 14px;
-  font-size: 1.12rem;
+  margin: 0 0 12px;
+  font-size: 0.98rem;
+  font-weight: 600;
   color: var(--ink);
-  display: flex;
-  align-items: center;
-  gap: 8px;
 }
 .svg-chart { width: 100%; height: auto; display: block; }
 
+/* Tabs */
 .tabs-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  border-bottom: 2px solid var(--line);
-  margin-bottom: 16px;
-  padding-bottom: 0;
+  gap: 4px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
 }
 .tab-btn {
   border: none;
   background: transparent;
-  padding: 10px 18px;
-  font-size: 0.94rem;
+  padding: 9px 14px;
+  font-size: 0.88rem;
   font-weight: 600;
   color: var(--muted);
   cursor: pointer;
-  border-bottom: 3px solid transparent;
-  margin-bottom: -2px;
-  transition: color .15s, border-color .15s, background .15s;
-  border-radius: 8px 8px 0 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color .15s, border-color .15s;
 }
-.tab-btn:hover { color: var(--primary); background: #eff6ff; }
-.tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); background: #eff6ff; }
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); }
 
+/* Controls */
 .controls {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
   margin-bottom: 14px;
 }
 .controls input, .controls select {
-  padding: 8px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 9px;
-  font-size: 0.9rem;
+  padding: 7px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.85rem;
   background: #fff;
   color: var(--ink);
 }
-.controls input { min-width: 240px; flex: 1; max-width: 420px; }
-.controls .count-badge {
-  font-size: 0.84rem;
-  color: var(--muted);
-  margin-left: auto;
+.controls input { flex: 1; min-width: 220px; max-width: 360px; }
+.controls input:focus, .controls select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(30, 64, 175, 0.12);
 }
+.count-badge { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
 
 .tab-pane { display: none; }
 .tab-pane.active { display: block; }
 
-.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; background: #fff; }
+/* Tables */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
 thead th {
-  position: sticky;
-  top: 0;
-  background: #f8fafc;
-  color: #334155;
   text-align: left;
-  padding: 11px 12px;
-  border-bottom: 2px solid var(--line);
+  padding: 10px 12px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
   white-space: nowrap;
   cursor: pointer;
   user-select: none;
 }
 thead th.no-sort { cursor: default; }
-thead th:hover:not(.no-sort) { background: #eff6ff; color: var(--primary); }
-thead th .sort-ind { font-size: 0.72rem; margin-left: 4px; opacity: 0.65; }
+thead th:hover:not(.no-sort) { color: var(--ink); }
+thead th .sort-ind { font-size: 0.7rem; margin-left: 3px; opacity: 0.55; }
 tbody td {
-  padding: 10px 12px;
-  border-bottom: 1px solid var(--line);
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--line-soft);
   vertical-align: top;
+  color: var(--ink-soft);
 }
+tbody tr:last-child td { border-bottom: none; }
 tbody tr:hover { background: #f8fafc; }
-.school-link { font-weight: 700; color: var(--primary); white-space: nowrap; }
 
-.pill {
+.school-link { font-weight: 600; color: var(--primary); white-space: nowrap; }
+.cell-src { font-size: 0.76rem; color: var(--muted); margin-top: 3px; word-break: break-all; }
+.cell-meta { font-size: 0.78rem; color: var(--muted); }
+.nowrap { white-space: nowrap; }
+
+/* Quiet tags */
+.tag {
   display: inline-block;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 0.76rem;
-  font-weight: 600;
-  background: var(--primary-soft);
-  color: #1e40af;
-  margin: 2px 4px 2px 0;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  background: var(--line-soft);
+  color: var(--ink-soft);
+  margin: 0 4px 3px 0;
+  white-space: nowrap;
 }
-.pill.teal { background: var(--accent-soft); color: #115e59; }
-.pill.warn { background: var(--warn-soft); color: var(--warn); }
-.pill.gray { background: #e2e8f0; color: #334155; }
+.tag.blue { background: var(--primary-soft); color: var(--primary); }
+.tag.teal { background: var(--teal-soft); color: var(--teal); }
+.tag.warn { background: var(--warn-soft); color: var(--warn); }
 
 .muted { color: var(--muted); font-size: 0.84rem; }
-.src-tag {
-  display: inline-block;
-  font-size: 0.75rem;
-  color: #475569;
-  background: #f1f5f9;
-  border: 1px solid #e2e8f0;
-  border-radius: 6px;
-  padding: 1px 6px;
-  margin-top: 4px;
-  word-break: break-all;
-}
 
+/* School top nav */
 .school-nav {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--line);
-  padding: 10px 18px;
+}
+.school-nav-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 10px 20px;
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
 }
+.nav-group { display: flex; gap: 8px; }
 .nav-btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 7px 14px;
-  border-radius: 9px;
-  font-size: 0.86rem;
-  font-weight: 600;
-  background: #f1f5f9;
-  color: #0f172a;
-  border: 1px solid #cbd5e1;
+  padding: 6px 12px;
+  border-radius: 7px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  background: #fff;
+  border: 1px solid #d1d5db;
+  white-space: nowrap;
 }
-.nav-btn:hover { background: #dbeafe; border-color: #93c5fd; color: #1e3a8a; text-decoration: none; }
+.nav-btn:hover { background: var(--line-soft); text-decoration: none; color: var(--ink); }
 .nav-btn.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
-.nav-btn.primary:hover { background: #1e40af; color: #fff; }
-.nav-btn.disabled { opacity: 0.45; pointer-events: none; }
+.nav-btn.primary:hover { background: #1e3a8a; color: #fff; }
+.nav-btn.disabled { opacity: 0.4; pointer-events: none; }
 
+/* School detail cards */
 .concern-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
 }
 .concern-card {
   border: 1px solid var(--line);
-  border-left: 4px solid var(--primary);
-  border-radius: 12px;
-  padding: 16px 18px;
+  border-radius: 9px;
+  padding: 15px 16px;
   background: #fff;
 }
-.concern-card h3 { margin: 0 0 10px; font-size: 1rem; color: #1e3a8a; }
-.concern-block { margin-bottom: 9px; font-size: 0.88rem; }
-.concern-block strong { color: #0f172a; }
+.concern-card h3 {
+  margin: 0 0 10px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.concern-row {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  color: var(--ink-soft);
+}
+.concern-row .k { color: var(--muted); font-weight: 500; }
 
-.highlight-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.highlight-list li {
-  background: #f8fafc;
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--accent);
-  border-radius: 10px;
-  padding: 10px 14px;
-  font-size: 0.9rem;
+.clean-list { list-style: none; padding: 0; margin: 0; }
+.clean-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.clean-list li:last-child { border-bottom: none; padding-bottom: 0; }
+.clean-list li:first-child { padding-top: 0; }
+
+.chip-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+
+footer {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.78rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
 }
 
-.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 28px; }
-
-@media (max-width: 720px) {
-  .hero { padding: 20px; }
-  .hero h1 { font-size: 1.35rem; }
+@media (max-width: 860px) {
+  .grid-2, .grid-2-equal, .concern-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .wrap { padding: 18px 14px 40px; }
   .controls input { min-width: 100%; max-width: none; }
-  .controls .count-badge { margin-left: 0; }
+  .count-badge { margin-left: 0; }
 }
 </style>
 </head>
 <body>
 <nav class="school-nav">
-  <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 返回跨校一覽表</a>
-  <div style="display:flex;gap:8px;flex-wrap:wrap;">
-    <a class="nav-btn" href="./school_05.html">← 上一校：啓思中學</a>
-    <a class="nav-btn" href="./school_07.html">下一校：威靈頓教育機構張沛松紀念中學 →</a>
+  <div class="school-nav-inner">
+    <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+    <div class="nav-group">
+      <a class="nav-btn" href="./school_05.html" title="啓思中學">← 上一校</a>
+      <a class="nav-btn" href="./school_07.html" title="威靈頓教育機構張沛松紀念中學">下一校 →</a>
+    </div>
   </div>
 </nav>
 
 <div class="wrap">
-  <header class="hero">
-    <h1>基督教宣道會宣基中學</h1>
-    <p>公開文件結構化摘錄｜已成功解析 1 / 1 份檔案</p>
-    <div class="chips" style="margin-top:12px;"><span class="pill">英語／兩文三語 (73)</span><span class="pill">AI／人工智能 (35)</span><span class="pill">閱讀推廣 (30)</span><span class="pill">電子學習 (24)</span><span class="pill">國民教育／國安 (13)</span><span class="pill">生涯規劃 (13)</span><span class="pill">精神健康／身心靈 (11)</span><span class="pill">照顧學習多樣性 (7)</span></div>
+  <header class="page-header">
+    <div>
+      <h1>基督教宣道會宣基中學</h1>
+      <p class="subtitle">已解析 1 / 1 份文件 · 涵蓋學年：2026-2027</p>
+      <div class="chip-row"><span class="tag">英語／兩文三語 · 73</span><span class="tag">AI／人工智能 · 35</span><span class="tag">閱讀推廣 · 30</span><span class="tag">電子學習 · 24</span><span class="tag">國民教育／國安 · 13</span><span class="tag">生涯規劃 · 13</span><span class="tag">精神健康／身心靈 · 11</span><span class="tag">照顧學習多樣性 · 7</span></div>
+    </div>
   </header>
 
-  <section class="kpi-grid">
-    <div class="kpi-card">
-      <div class="kpi-label">收錄文件數</div>
-      <div class="kpi-val">1</div>
-    </div>
-    <div class="kpi-card teal">
-      <div class="kpi-label">成功解析數</div>
-      <div class="kpi-val">1</div>
-    </div>
-    <div class="kpi-card indigo">
-      <div class="kpi-label">涵蓋學年</div>
-      <div class="kpi-val" style="font-size:1.15rem;padding-top:8px;">2026-2027</div>
-    </div>
-    <div class="kpi-card amber">
-      <div class="kpi-label">關注事項卡片</div>
-      <div class="kpi-val">2</div>
-    </div>
-  </section>
-
-  <section class="chart-grid">
-    <div class="panel">
-      <h2>本校高頻主題關鍵詞</h2>
-      <svg viewBox="0 0 463 256" class="svg-chart" role="img" aria-label="長條統計圖"><g transform="translate(0,8)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">英語／兩文三語</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="240.0" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">73</text></g><g transform="translate(0,38)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">AI／人工智能</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="115.1" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">35</text></g><g transform="translate(0,68)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">閱讀推廣</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="98.6" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">30</text></g><g transform="translate(0,98)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">電子學習</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="78.9" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">24</text></g><g transform="translate(0,128)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">國民教育／國安</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="42.7" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">13</text></g><g transform="translate(0,158)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">生涯規劃</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="42.7" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">13</text></g><g transform="translate(0,188)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">精神健康／身心靈</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="36.2" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">11</text></g><g transform="translate(0,218)"><text x="127" y="17" text-anchor="end" font-size="12" fill="#334155">照顧學習多樣性</text><rect x="135" y="4" width="240" height="18" rx="4" fill="#e2e8f0"/><rect x="135" y="4" width="23.0" height="18" rx="4" fill="#0f766e" opacity="0.9"/><text x="383" y="17" font-size="11" fill="#475569">7</text></g></svg>
-    </div>
-    <div class="panel">
-      <h2>基本文件清單（可點擊開啟原檔）</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th class="no-sort">檔名</th>
-              <th class="no-sort">類別</th>
-              <th class="no-sort">學年</th>
-              <th class="no-sort">頁數</th>
-              <th class="no-sort">大小</th>
-              <th class="no-sort">狀態</th>
-            </tr>
-          </thead>
-          <tbody><tr><td><a href="https://www.skss.edu.hk/wp-content/uploads/2026/10/2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf" target="_blank">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</a></td><td><span class="pill">學校周年計劃</span></td><td>2026-2027</td><td>32</td><td>1598.4 KB</td><td><span class="pill teal">已解析</span></td></tr></tbody>
-        </table>
-      </div>
+  <section class="panel">
+    <h2>基本文件清單</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="no-sort">檔名</th>
+            <th class="no-sort">類別</th>
+            <th class="no-sort">學年</th>
+            <th class="no-sort">頁數</th>
+            <th class="no-sort">狀態</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><a href="https://www.skss.edu.hk/wp-content/uploads/2026/10/2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf" target="_blank">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</a></td><td class="nowrap"><span class="tag blue">學校周年計劃</span></td><td class="nowrap">2026-2027</td><td class="nowrap">32 頁</td><td class="nowrap"><span class="tag teal">已解析</span></td></tr></tbody>
+      </table>
     </div>
   </section>
 
   <section class="panel">
-    <h2>各關注事項卡片（目標／策略／成效檢討）</h2>
-    <div class="concern-grid"><div class="concern-card"><h3>Major Concern 1: Enhance students’ self-efficacy; Inspire</h3><div class="concern-block"><strong>目標：</strong>students to pursue excellence in learning</div><div class="concern-block"><strong>策略：</strong>—</div><div class="concern-block"><strong>成效檢討：</strong>—</div><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></div><div class="concern-card"><h3>Major Concern 2: Cultivate a growth mindset; Strengthen</h3><div class="concern-block"><strong>目標：</strong>Plan on the Use of the Enhanced School-based Learning</div><div class="concern-block"><strong>策略：</strong>Programme Proposal for Diversity Learning Grant - funded</div><div class="concern-block"><strong>成效檢討：</strong>—</div><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></div></div>
+    <h2>關注事項（目標／策略／成效）</h2>
+    <div class="concern-grid"><div class="concern-card"><h3>Major Concern 1: Enhance students’ self-efficacy; Inspire</h3><div class="concern-row"><span class="k">目標</span><span>students to pursue excellence in learning</span></div><div class="concern-row"><span class="k">策略</span><span>—</span></div><div class="concern-row"><span class="k">成效</span><span>—</span></div><div class="cell-src">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></div><div class="concern-card"><h3>Major Concern 2: Cultivate a growth mindset; Strengthen</h3><div class="concern-row"><span class="k">目標</span><span>Plan on the Use of the Enhanced School-based Learning</span></div><div class="concern-row"><span class="k">策略</span><span>Programme Proposal for Diversity Learning Grant - funded</span></div><div class="concern-row"><span class="k">成效</span><span>—</span></div><div class="cell-src">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></div></div>
   </section>
 
-  <section class="chart-grid">
+  <section class="grid-2-equal">
     <div class="panel">
-      <h2>重點數據、獎項與津貼運用摘錄</h2>
-      <ul class="highlight-list"><li>Major Concern 2: Cultivate a growth mindset; Strengthen<br><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></li><li>⚫ Cultivate a growth mindset; Strengthen students’ core competencies to navigate future<br><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></li><li>1. The school introduces award<br><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></li></ul>
+      <h2>本校高頻主題</h2>
+      <svg viewBox="0 0 434 218" class="svg-chart" role="img" aria-label="長條統計圖"><g transform="translate(0,5)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">英語／兩文三語</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="220.0" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">73</text></g><g transform="translate(0,31)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">AI／人工智能</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="105.5" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">35</text></g><g transform="translate(0,57)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">閱讀推廣</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="90.4" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">30</text></g><g transform="translate(0,83)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">電子學習</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="72.3" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">24</text></g><g transform="translate(0,109)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">國民教育／國安</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="39.2" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">13</text></g><g transform="translate(0,135)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">生涯規劃</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="39.2" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">13</text></g><g transform="translate(0,161)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">精神健康／身心靈</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="33.2" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">11</text></g><g transform="translate(0,187)"><text x="118" y="16" text-anchor="end" font-size="11.5" fill="#475569">照顧學習多樣性</text><rect x="128" y="5" width="220" height="14" rx="3" fill="#f1f5f9"/><rect x="128" y="5" width="21.1" height="14" rx="3" fill="#0f766e" opacity="0.88"/><text x="358" y="16" font-size="11" fill="#64748b">7</text></g></svg>
     </div>
     <div class="panel">
-      <h2>重點教學策略與特色活動</h2>
-      <ul class="highlight-list"><li>12. 「推廣中華文化體驗活動一筆過津貼」運用建議及財務<br><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></li><li>16.. Proposal on the Use of AI for Empowering Learning and<br><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></li><li>encouraging communicative engagement, and introducing AI tools to inspire students to pursue excellence.<br><span class="src-tag">來源：2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</span></li></ul>
+      <h2>數據、獎項與津貼摘錄</h2>
+      <ul class="clean-list"><li>Major Concern 2: Cultivate a growth mindset; Strengthen<div class="cell-src">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></li><li>⚫ Cultivate a growth mindset; Strengthen students’ core competencies to navigate future<div class="cell-src">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></li><li>1. The school introduces award<div class="cell-src">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></li></ul>
     </div>
   </section>
 
-  <footer><a href="../TKO_Schools_Overview.html">返回跨校一覽表</a> ｜ 數據來源：../data/schools_summary.json</footer>
+  <section class="panel">
+    <h2>重點教學策略與特色活動</h2>
+    <ul class="clean-list"><li>12. 「推廣中華文化體驗活動一筆過津貼」運用建議及財務<div class="cell-src">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></li><li>16.. Proposal on the Use of AI for Empowering Learning and<div class="cell-src">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></li><li>encouraging communicative engagement, and introducing AI tools to inspire students to pursue excellence.<div class="cell-src">2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf</div></li></ul>
+  </section>
+
+  <footer>
+    <a href="../TKO_Schools_Overview.html">← 返回跨校一覽表</a>
+    <span>數據源：../data/schools_summary.json</span>
+  </footer>
 </div>
 </body>
 </html>
