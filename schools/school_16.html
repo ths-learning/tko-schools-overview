@@ -192,6 +192,35 @@ tbody tr:hover { background: #f8fafc; }
 }
 .cell-list li:last-child { margin-bottom: 0; }
 .cell-src { font-size: 0.74rem; color: var(--muted); margin-top: 2px; word-break: break-all; }
+
+/* Awards grouped cleanly with one award per line */
+.award-cat-group {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--line);
+}
+.award-cat-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.award-cat-head {
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.award-lines {
+  margin: 0;
+  padding-left: 18px;
+}
+.award-lines li {
+  margin-bottom: 5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.award-lines li:last-child { margin-bottom: 0; }
+.award-cite {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-left: 4px;
+}
 .cell-meta { font-size: 0.78rem; color: var(--muted); }
 .nowrap { white-space: nowrap; }
 
@@ -314,7 +343,10 @@ footer {
 <body>
 <nav class="school-nav">
   <div class="school-nav-inner">
-    <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+    <div class="nav-group">
+      <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+      <a class="nav-btn" href="../HKDSE_Results.html">各校文憑試成績</a>
+    </div>
     <div class="nav-group">
       <a class="nav-btn" href="./school_15.html" title="迦密主恩中學">← 上一校</a>
       <a class="nav-btn" href="./school_17.html" title="香港道教聯合會圓玄學院第三中學">下一校 →</a>
@@ -376,8 +408,8 @@ footer {
   </section>
 
   <section class="panel">
-    <h2>2025-2026 獲獎紀錄（按類別）</h2>
-    <ul class="clean-list"><li><span class="tag blue">體育</span> Hong Kong Elite Rope Skipping Championships（香港精英跳繩錦標賽）獲獎；● 2025-2026 年度中學校際乒乓球 Inter-School Table Tennis Competition 2025- 2026 ● 2025-2026 年度足動全城女子七人賽小學組 2025-2026 Wofoo School 7-a-side Girls Football Cup…（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.49）；Competition 2025-2026 ● 2025-2026年度西貢區小學校際田徑比賽 Sai Kung Area Inter-Primary Schools Swimming Competition 2025-2026 ● 2025-26年度賽馬會五人足球盃 – 足球挑戰 日(學校組)…（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）；全港精英跳繩比賽2026 暨 香港代表隊選拔（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</li><li><span class="tag blue">STEAM</span> 4 Highlights of Non-academic Awards obtained by students of Logos Academy in 2025-2026 .（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.2）；HKDSE Performance: The percentage of candidates attaining Level 4 or above in the HKDSE exceeded the territory-wide Hong Kong average by a significa…（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.9）</li><li><span class="tag blue">其他</span> 2025-2026 周年報告載有公開試及各項校際冠亞季軍總表；20% of FS1 students and 97.（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.10）；3 Conclusion Over the past reporting cycle, the school has demonstrated a proactive and strategic commitment to enhancing academic excellence, insti…（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.24）；2026 Harvard Prize Book（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.49）；總得獎人次 293次 (祗計算冠、亜、及季軍) — 193次 (祗計算優等或以上) — 28次 (祗計算冠、亜及季軍或相同等 — 96次 (祗計算冠、亜及季軍或相同等（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）；以上衹計算獲取：冠、亞及季軍 或 優等、甲等、乙等 或首三名之內的獎項。（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）；(祗計算冠、亜、及季軍)（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）；(祗計算冠、亜及季軍或相同等（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</li></ul>
+    <h2>2025-2026 獲獎紀錄（按類別分行）</h2>
+    <div class="award-cat-group" data-award-cat="體育"><div class="award-cat-head"><span class="tag teal">體育</span><span class="cell-meta">4 筆</span></div><ul class="award-lines"><li>Hong Kong Elite Rope Skipping Championships（香港精英跳繩錦標賽）獲獎</li><li>● 2025-2026 年度中學校際乒乓球 Inter-School Table Tennis Competition 2025- 2026 ● 2025-2026 年度足動全城女子七人賽小學組 2025-2026 Wofoo School 7-a-side Girls Football Cup…<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.49）</span></li><li>Competition 2025-2026 ● 2025-2026年度西貢區小學校際田徑比賽 Sai Kung Area Inter-Primary Schools Swimming Competition 2025-2026 ● 2025-26年度賽馬會五人足球盃 – 足球挑戰 日(學校組)…<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</span></li><li>全港精英跳繩比賽2026 暨 香港代表隊選拔<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</span></li></ul></div><div class="award-cat-group" data-award-cat="STEAM"><div class="award-cat-head"><span class="tag blue">STEAM</span><span class="cell-meta">2 筆</span></div><ul class="award-lines"><li>4 Highlights of Non-academic Awards obtained by students of Logos Academy in 2025-2026 .<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.2）</span></li><li>HKDSE Performance: The percentage of candidates attaining Level 4 or above in the HKDSE exceeded the territory-wide Hong Kong average by a significa…<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.9）</span></li></ul></div><div class="award-cat-group" data-award-cat="其他"><div class="award-cat-head"><span class="tag ">其他</span><span class="cell-meta">8 筆</span></div><ul class="award-lines"><li>2025-2026 周年報告載有公開試及各項校際冠亞季軍總表</li><li>20% of FS1 students and 97.<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.10）</span></li><li>3 Conclusion Over the past reporting cycle, the school has demonstrated a proactive and strategic commitment to enhancing academic excellence, insti…<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.24）</span></li><li>2026 Harvard Prize Book<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.49）</span></li><li>總得獎人次 293次 (祗計算冠、亜、及季軍) — 193次 (祗計算優等或以上) — 28次 (祗計算冠、亜及季軍或相同等 — 96次 (祗計算冠、亜及季軍或相同等<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</span></li><li>以上衹計算獲取：冠、亞及季軍 或 優等、甲等、乙等 或首三名之內的獎項。<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</span></li><li>(祗計算冠、亜、及季軍)<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</span></li><li>(祗計算冠、亜及季軍或相同等<span class="award-cite">（2025-2026｜Logos Academy Annual School Report 2025-2026.pdf p.50）</span></li></ul></div>
   </section>
 
   <footer>

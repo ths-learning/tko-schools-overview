@@ -749,7 +749,21 @@
           "source_file": "202526年度學校報告.pdf",
           "page": 30
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "整體合格率按年 +10%",
+          "9 科合格率上升"
+        ],
+        "details": [
+          "整體合格率較去年上升約 10 個百分點，優良率亦大幅上升。",
+          "核心科目（中文、英文、數學、公社）表現均較去年明顯提升；選修科以資訊及通訊科技（ICT）表現最突出。",
+          "合共 9 科合格率高於去年，符合本地學士及副學位課程入學要求的學生比例同步提升。"
+        ],
+        "source": "202526年度學校報告.pdf (p.5, p.15)"
+      }
     },
     {
       "slug": "school_02",
@@ -1443,7 +1457,21 @@
           "source_file": "全份_2025-2026_School Report-呈文.pdf",
           "page": 46
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE（部分卷別）",
+        "key_metrics": [
+          "英文增潤班 100% 達 Lv2+",
+          "89% 達 Lv3+"
+        ],
+        "details": [
+          "中六英文科演說及語文拔尖／增潤班學生於文憑試相關卷別 96%–100% 取得 Level 2 或以上，89% 取得 Level 3 或以上。",
+          "約 98% 中六學生完成 Wiseman DSE 自學閱讀計劃（8/10 練習）。",
+          "註：現有報告未獨立刊載全校 DSE 總合格率／升學率總表。"
+        ],
+        "source": "全份_2025-2026_School Report-呈文.pdf (p.60, p.64)"
+      }
     },
     {
       "slug": "school_03",
@@ -1907,7 +1935,21 @@
           "source_file": "2526 School Report.pdf",
           "page": 60
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "111 個 5*／5**",
+          "47 人奪多科 5 級或以上"
+        ],
+        "details": [
+          "學生共考獲 111 個 Level 5* 及 Level 5**，整體 5/5*/5** 比率高於全港水平。",
+          "尖子表現突出：1 名學生考獲 7 科 5**、1 名考獲 5 科 5**、1 名考獲 3 科 5**。",
+          "合共 47 名學生考獲 2 科或以上 5*/5**，或 3 科或以上 5 級或以上成績。"
+        ],
+        "source": "2526 School Report.pdf (p.11)"
+      }
     },
     {
       "slug": "school_04",
@@ -2098,7 +2140,20 @@
           "source_file": "2025-26-School-Report-compressed.pdf",
           "page": 6
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE & IBDP",
+        "key_metrics": [
+          "雙軌 DSE + IBDP",
+          "附全港 5+ 對照圖"
+        ],
+        "details": [
+          "2025-2026 學校報告刊載 HKDSE 各科 Level 5+ 比率與全港考生對照圖（涵蓋中、英、數、物、化、生、M2、經濟、地理、中史）。",
+          "同頁亦附 2026 IBDP 7 分比率與全球平均對照圖（原圖為圖表形式，建議點擊原檔查閱各科精確百分比）。"
+        ],
+        "source": "2025-26-School-Report-compressed.pdf (p.16–17)"
+      }
     },
     {
       "slug": "school_05",
@@ -2244,7 +2299,16 @@
         "公民": [],
         "其他": []
       },
-      "awards_records": []
+      "awards_records": [],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_06",
@@ -2434,7 +2498,16 @@
           "source_file": "2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf",
           "page": 21
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_07",
@@ -2633,7 +2706,16 @@
         "公民": [],
         "其他": []
       },
-      "awards_records": []
+      "awards_records": [],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_08",
@@ -3184,7 +3266,21 @@
           "source_file": "周年校務計劃(26-27年度).pdf",
           "page": 16
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "94% 繼續升學",
+          "65% 入讀學位／副學位"
+        ],
+        "details": [
+          "應屆畢業生共 94% 繼續升學，其中 65% 成功入讀學位或副學位課程。",
+          "入讀本地學士學位課程比率連續三年上升；入讀副學位比率較往年大幅上升 16 個百分點。",
+          "部分學科優良率達 76%，並連續有學生透過「學校推薦直接錄取計劃（SNDAS）」入讀大學。"
+        ],
+        "source": "周年校務報告(25-26年度).pdf (p.12)"
+      }
     },
     {
       "slug": "school_09",
@@ -3791,7 +3887,22 @@
           "source_file": "03_xue_xiao_bao_gao_2025-2026.pdf",
           "page": 55
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "35 個 5**/5*",
+          "117 個 5+",
+          "聯招學士 78.7%"
+        ],
+        "details": [
+          "共考獲 35 個 5**/5*、117 個 5 級或以上及 279 個 4 級或以上成績。",
+          "經大學聯招（JUPAS）入讀本地資助學士學位共 48 人（78.7%），包括港大 6 人、中大 5 人、科大 6 人、理大 8 人、城大 4 人、浸大 2 人、教大 1 人、嶺大 1 人及 SSSDP 15 人。",
+          "另有 1 人（1.6%）入讀內地學士學位課程。"
+        ],
+        "source": "03_xue_xiao_bao_gao_2025-2026.pdf (p.41–42)"
+      }
     },
     {
       "slug": "school_10",
@@ -3992,7 +4103,16 @@
         "公民": [],
         "其他": []
       },
-      "awards_records": []
+      "awards_records": [],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_11",
@@ -4334,7 +4454,16 @@
         "公民": [],
         "其他": []
       },
-      "awards_records": []
+      "awards_records": [],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_12",
@@ -4480,7 +4609,16 @@
           "source_file": "LWLSSG_plan_2025-2026_v3.pdf",
           "page": 4
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_13",
@@ -4726,7 +4864,16 @@
           "source_file": "2026-2027 學校周年計劃.pdf",
           "page": 3
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_14",
@@ -4874,7 +5021,16 @@
         "公民": [],
         "其他": []
       },
-      "awards_records": []
+      "awards_records": [],
+      "hkdse": {
+        "has_data": false,
+        "year": "—",
+        "key_metrics": [],
+        "details": [
+          "現有已下載公開文件未載有文憑試（HKDSE）成績數據。"
+        ],
+        "source": ""
+      }
     },
     {
       "slug": "school_15",
@@ -5483,7 +5639,22 @@
           "source_file": "Annual_School_Report_2526.pdf",
           "page": 38
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "332A2: 92.3%",
+          "JUPAS 學士 89.3%",
+          "整體優良率 71.2%"
+        ],
+        "details": [
+          "92.3% 學生達本地資助學士學位一般入學要求（332A2），遠高於全港日校考生平均（42.6%）。",
+          "99.0% 學生達本地副學位課程一般入學要求；89.3% 經 JUPAS 獲學士學位取錄。",
+          "整體優良率達 71.2%；英國語文科優良率達 67.6%（逾全港平均兩倍）。"
+        ],
+        "source": "Annual_School_Report_2526.pdf (p.19)"
+      }
     },
     {
       "slug": "school_16",
@@ -5808,7 +5979,20 @@
           "source_file": "Logos Academy Annual School Report 2025-2026.pdf",
           "page": 50
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "Lv4+ 顯著高於全港",
+          "大學取錄率持續上升"
+        ],
+        "details": [
+          "核心科及選修科考獲 Level 4 或以上比率均顯著高於全港平均水平。",
+          "大學取錄率逆市持續上升，表現穩健。"
+        ],
+        "source": "Logos Academy Annual School Report 2025-2026.pdf (p.9)"
+      }
     },
     {
       "slug": "school_17",
@@ -6425,7 +6609,21 @@
           "source_file": "8e503f2e0f6f4bcbba677964eda9b65f.pdf",
           "page": 73
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "9 科達標率高於全港",
+          "10 科達標率逾 80%"
+        ],
+        "details": [
+          "2026 文憑試各科合格率理想，合共 9 科達標率高於全港平均水平。",
+          "超過 80% 達標率的科目達 10 科。",
+          "另設有 GCSE、GCE AS-Level 及 GCE A-Level 中文科考試支援非華語學生，合格率維持穩定。"
+        ],
+        "source": "8e503f2e0f6f4bcbba677964eda9b65f.pdf (p.66)"
+      }
     },
     {
       "slug": "school_18",
@@ -6936,7 +7134,18 @@
           "source_file": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf",
           "page": 20
         }
-      ]
+      ],
+      "hkdse": {
+        "has_data": true,
+        "year": "2026 HKDSE",
+        "key_metrics": [
+          "BAFS・視藝 Lv2+ 高於全港"
+        ],
+        "details": [
+          "2026 文憑試應考科目中，考獲 2 級或以上百分率高於全港水平的科目包括企業、會計與財務概論（商業管理）及視覺藝術科。"
+        ],
+        "source": "2025-2026_xue_xiao_zhou_nian_bao_gao_.pdf (p.17)"
+      }
     }
   ]
 }

@@ -192,6 +192,35 @@ tbody tr:hover { background: #f8fafc; }
 }
 .cell-list li:last-child { margin-bottom: 0; }
 .cell-src { font-size: 0.74rem; color: var(--muted); margin-top: 2px; word-break: break-all; }
+
+/* Awards grouped cleanly with one award per line */
+.award-cat-group {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--line);
+}
+.award-cat-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.award-cat-head {
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.award-lines {
+  margin: 0;
+  padding-left: 18px;
+}
+.award-lines li {
+  margin-bottom: 5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.award-lines li:last-child { margin-bottom: 0; }
+.award-cite {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-left: 4px;
+}
 .cell-meta { font-size: 0.78rem; color: var(--muted); }
 .nowrap { white-space: nowrap; }
 
@@ -314,7 +343,10 @@ footer {
 <body>
 <nav class="school-nav">
   <div class="school-nav-inner">
-    <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+    <div class="nav-group">
+      <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+      <a class="nav-btn" href="../HKDSE_Results.html">各校文憑試成績</a>
+    </div>
     <div class="nav-group">
       <a class="nav-btn" href="./school_03.html" title="保良局羅氏基金中學">← 上一校</a>
       <a class="nav-btn" href="./school_05.html" title="啓思中學">下一校 →</a>
@@ -376,8 +408,8 @@ footer {
   </section>
 
   <section class="panel">
-    <h2>2025-2026 獲獎紀錄（按類別）</h2>
-    <ul class="clean-list"><li><span class="tag blue">藝術</span> 國家遺產及熊貓藝術大賽地區獲獎作品</li><li><span class="tag blue">STEAM</span> The Visual Arts lessons integrated national pride, local cultural heritage, and modern artistic innovation into the curriculum and co-curricular pro…（2025-2026｜2025-26-School-Report-compressed.pdf p.6）</li><li><span class="tag blue">公民</span> 粵港澳姊妹學校相關賽事香港區優異獎（Merit Award）</li></ul>
+    <h2>2025-2026 獲獎紀錄（按類別分行）</h2>
+    <div class="award-cat-group" data-award-cat="藝術"><div class="award-cat-head"><span class="tag ">藝術</span><span class="cell-meta">1 筆</span></div><ul class="award-lines"><li>國家遺產及熊貓藝術大賽地區獲獎作品</li></ul></div><div class="award-cat-group" data-award-cat="STEAM"><div class="award-cat-head"><span class="tag blue">STEAM</span><span class="cell-meta">1 筆</span></div><ul class="award-lines"><li>The Visual Arts lessons integrated national pride, local cultural heritage, and modern artistic innovation into the curriculum and co-curricular pro…<span class="award-cite">（2025-2026｜2025-26-School-Report-compressed.pdf p.6）</span></li></ul></div><div class="award-cat-group" data-award-cat="公民"><div class="award-cat-head"><span class="tag teal">公民</span><span class="cell-meta">1 筆</span></div><ul class="award-lines"><li>粵港澳姊妹學校相關賽事香港區優異獎（Merit Award）</li></ul></div>
   </section>
 
   <footer>

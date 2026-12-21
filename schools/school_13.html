@@ -192,6 +192,35 @@ tbody tr:hover { background: #f8fafc; }
 }
 .cell-list li:last-child { margin-bottom: 0; }
 .cell-src { font-size: 0.74rem; color: var(--muted); margin-top: 2px; word-break: break-all; }
+
+/* Awards grouped cleanly with one award per line */
+.award-cat-group {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--line);
+}
+.award-cat-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.award-cat-head {
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.award-lines {
+  margin: 0;
+  padding-left: 18px;
+}
+.award-lines li {
+  margin-bottom: 5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.award-lines li:last-child { margin-bottom: 0; }
+.award-cite {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-left: 4px;
+}
 .cell-meta { font-size: 0.78rem; color: var(--muted); }
 .nowrap { white-space: nowrap; }
 
@@ -314,7 +343,10 @@ footer {
 <body>
 <nav class="school-nav">
   <div class="school-nav-inner">
-    <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+    <div class="nav-group">
+      <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+      <a class="nav-btn" href="../HKDSE_Results.html">各校文憑試成績</a>
+    </div>
     <div class="nav-group">
       <a class="nav-btn" href="./school_12.html" title="景嶺書院">← 上一校</a>
       <a class="nav-btn" href="./school_14.html" title="萬鈞匯知中學">下一校 →</a>
@@ -376,8 +408,8 @@ footer {
   </section>
 
   <section class="panel">
-    <h2>2025-2026 獲獎紀錄（按類別）</h2>
-    <ul class="clean-list"><li><span class="tag blue">體育</span> 女子排球隊、獨木舟隊、乒乓球隊於校外賽事屢獲佳績</li><li><span class="tag blue">藝術</span> 英文話劇學會、象棋隊於校際活動表現優異</li><li><span class="tag blue">音樂</span> 合唱團於校外音樂賽事表現傑出</li><li><span class="tag blue">公民</span> 推動社區可持續發展成效顯著，獲香港環境及生態相關機構嘉許；本學年學生更積極走入社區宣揚可持續發展訊息，成效顯著，本校榮獲香港環境及生（2025-2026｜2025-2026 學校周年報告.pdf p.9）</li><li><span class="tag blue">其他</span> 鞏固學習習慣 2.4 跟進學生學習經歷問卷，於各科目會議有更深 入討論和反思，讓各科目學與教更聚焦於建立 不同的學習習慣和策略。 2.5 透過自主學習策略及比賽，讓同學了解及運用 不同學習策略。 ● 透過早會、週會及班主任課提高同學對學習 習慣建立的意識，教導同學整理筆記、製作 溫習時間表及其他…（2026-2027｜2026-2027 學校周年計劃.pdf p.3）</li></ul>
+    <h2>2025-2026 獲獎紀錄（按類別分行）</h2>
+    <div class="award-cat-group" data-award-cat="體育"><div class="award-cat-head"><span class="tag teal">體育</span><span class="cell-meta">1 筆</span></div><ul class="award-lines"><li>女子排球隊、獨木舟隊、乒乓球隊於校外賽事屢獲佳績</li></ul></div><div class="award-cat-group" data-award-cat="藝術"><div class="award-cat-head"><span class="tag ">藝術</span><span class="cell-meta">1 筆</span></div><ul class="award-lines"><li>英文話劇學會、象棋隊於校際活動表現優異</li></ul></div><div class="award-cat-group" data-award-cat="音樂"><div class="award-cat-head"><span class="tag ">音樂</span><span class="cell-meta">1 筆</span></div><ul class="award-lines"><li>合唱團於校外音樂賽事表現傑出</li></ul></div><div class="award-cat-group" data-award-cat="公民"><div class="award-cat-head"><span class="tag teal">公民</span><span class="cell-meta">2 筆</span></div><ul class="award-lines"><li>推動社區可持續發展成效顯著，獲香港環境及生態相關機構嘉許</li><li>本學年學生更積極走入社區宣揚可持續發展訊息，成效顯著，本校榮獲香港環境及生<span class="award-cite">（2025-2026｜2025-2026 學校周年報告.pdf p.9）</span></li></ul></div><div class="award-cat-group" data-award-cat="其他"><div class="award-cat-head"><span class="tag ">其他</span><span class="cell-meta">1 筆</span></div><ul class="award-lines"><li>鞏固學習習慣 2.4 跟進學生學習經歷問卷，於各科目會議有更深 入討論和反思，讓各科目學與教更聚焦於建立 不同的學習習慣和策略。 2.5 透過自主學習策略及比賽，讓同學了解及運用 不同學習策略。 ● 透過早會、週會及班主任課提高同學對學習 習慣建立的意識，教導同學整理筆記、製作 溫習時間表及其他…<span class="award-cite">（2026-2027｜2026-2027 學校周年計劃.pdf p.3）</span></li></ul></div>
   </section>
 
   <footer>

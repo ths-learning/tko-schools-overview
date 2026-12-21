@@ -192,6 +192,35 @@ tbody tr:hover { background: #f8fafc; }
 }
 .cell-list li:last-child { margin-bottom: 0; }
 .cell-src { font-size: 0.74rem; color: var(--muted); margin-top: 2px; word-break: break-all; }
+
+/* Awards grouped cleanly with one award per line */
+.award-cat-group {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--line);
+}
+.award-cat-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.award-cat-head {
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.award-lines {
+  margin: 0;
+  padding-left: 18px;
+}
+.award-lines li {
+  margin-bottom: 5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.award-lines li:last-child { margin-bottom: 0; }
+.award-cite {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-left: 4px;
+}
 .cell-meta { font-size: 0.78rem; color: var(--muted); }
 .nowrap { white-space: nowrap; }
 
@@ -314,7 +343,10 @@ footer {
 <body>
 <nav class="school-nav">
   <div class="school-nav-inner">
-    <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+    <div class="nav-group">
+      <a class="nav-btn primary" href="../TKO_Schools_Overview.html">← 跨校一覽表</a>
+      <a class="nav-btn" href="../HKDSE_Results.html">各校文憑試成績</a>
+    </div>
     <div class="nav-group">
       <a class="nav-btn" href="./school_05.html" title="啓思中學">← 上一校</a>
       <a class="nav-btn" href="./school_07.html" title="威靈頓教育機構張沛松紀念中學">下一校 →</a>
@@ -376,8 +408,8 @@ footer {
   </section>
 
   <section class="panel">
-    <h2>2025-2026 獲獎紀錄（按類別）</h2>
-    <ul class="clean-list"><li><span class="tag blue">語言</span> Prizes for Reading Scheme and Programme — To reinforce the reading culture in school — ‧ All students Sept 2026 – July 2027 — Students complete the…（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.21）；Prizes for Reading（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.21）</li><li><span class="tag blue">其他</span> The school introduces award opportunities for students, such as “Academic Award Scheme: mortar board sticker”.（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）；The school introduces award（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）；“Academic Award Scheme: mortar（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）；Term and End-of-Term Prize-Giving（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）</li></ul>
+    <h2>2025-2026 獲獎紀錄（按類別分行）</h2>
+    <div class="award-cat-group" data-award-cat="語言"><div class="award-cat-head"><span class="tag blue">語言</span><span class="cell-meta">2 筆</span></div><ul class="award-lines"><li>Prizes for Reading Scheme and Programme — To reinforce the reading culture in school — ‧ All students Sept 2026 – July 2027 — Students complete the…<span class="award-cite">（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.21）</span></li><li>Prizes for Reading<span class="award-cite">（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.21）</span></li></ul></div><div class="award-cat-group" data-award-cat="其他"><div class="award-cat-head"><span class="tag ">其他</span><span class="cell-meta">4 筆</span></div><ul class="award-lines"><li>The school introduces award opportunities for students, such as “Academic Award Scheme: mortar board sticker”.<span class="award-cite">（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）</span></li><li>The school introduces award<span class="award-cite">（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）</span></li><li>“Academic Award Scheme: mortar<span class="award-cite">（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）</span></li><li>Term and End-of-Term Prize-Giving<span class="award-cite">（2026-2027｜2026-2027_AnnualSchoolPlan-_20261020_IMC-approved-version.pdf p.6）</span></li></ul></div>
   </section>
 
   <footer>
